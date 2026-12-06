@@ -7,7 +7,7 @@
 
 <title>Happy Tour to Georgia | Discover Georgia</title>
 
-<meta name="description" content="Discover Georgia with Happy Tour to Georgia. Explore Mtskheta, the Caucasus Mountains, Georgian culture, heritage and unforgettable travel experiences.">
+<meta name="description" content="Discover Georgia with Happy Tour to Georgia. Explore Mtskheta, the Caucasus Mountains, Georgian culture, heritage and personalized travel experiences.">
 
 <meta name="theme-color" content="#173b38">
 
@@ -17,7 +17,8 @@
   --deep: #102b29;
   --gold: #c9a66b;
   --cream: #f5f1e8;
-  --white: #fff;
+  --white: #ffffff;
+  --text: #43524c;
 }
 
 * {
@@ -31,7 +32,7 @@ html { scroll-behavior: smooth; }
 body {
   font-family: Georgia, "Times New Roman", serif;
   background: var(--cream);
-  color: #354440;
+  color: var(--text);
   line-height: 1.7;
 }
 
@@ -40,7 +41,7 @@ a { text-decoration: none; }
 header {
   background: var(--deep);
   color: white;
-  padding: 14px 5%;
+  padding: 13px 5%;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -50,35 +51,44 @@ header {
 }
 
 .brand {
-  display: flex;
-  align-items: center;
-  gap: 13px;
-}
-
-.brand-name {
-  font-size: 21px;
-  line-height: 1.2;
-  letter-spacing: 1.5px;
   color: white;
+  font-size: 22px;
+  letter-spacing: 2px;
+  line-height: 1.25;
 }
 
-.brand-name span {
+.brand span {
   display: block;
   color: var(--gold);
-  font-size: 16px;
+  font-size: 15px;
+  letter-spacing: 4px;
 }
+
+nav {
+  display: flex;
+  gap: 23px;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  font-size: 14px;
+  transition: .3s;
+}
+
+nav a:hover { color: var(--gold); }
 
 .partner {
   display: flex;
   align-items: center;
   gap: 10px;
   border-left: 1px solid rgba(255,255,255,.3);
-  padding-left: 15px;
+  padding-left: 16px;
 }
 
 .partner img {
-  width: 48px;
-  height: 48px;
+  width: 47px;
+  height: 47px;
   object-fit: contain;
   border-radius: 50%;
   background: var(--green);
@@ -96,21 +106,8 @@ header {
   font-size: 12px;
 }
 
-nav {
-  display: flex;
-  gap: 22px;
-  align-items: center;
-}
-
-nav a {
-  color: white;
-  font-size: 14px;
-}
-
-nav a:hover { color: var(--gold); }
-
 .hero {
-  min-height: 680px;
+  min-height: 690px;
   background:
     linear-gradient(
       90deg,
@@ -118,16 +115,17 @@ nav a:hover { color: var(--gold); }
       rgba(10,32,30,.35),
       rgba(10,32,30,.08)
     ),
-    url("./Screenshot_20261130_091925_ChatGPT.jpg")
+    url("./Screenshot_20261204_224628_Facebook.jpg")
     center/cover no-repeat;
-
   display: flex;
   align-items: center;
   padding: 80px 9%;
   color: white;
 }
 
-.hero-content { max-width: 760px; }
+.hero-content {
+  max-width: 780px;
+}
 
 .eyebrow {
   color: var(--gold);
@@ -139,7 +137,7 @@ nav a:hover { color: var(--gold); }
 .hero h1 {
   font-size: clamp(43px, 7vw, 76px);
   line-height: 1.1;
-  margin: 25px 0;
+  margin: 24px 0;
   font-weight: normal;
 }
 
@@ -147,8 +145,8 @@ nav a:hover { color: var(--gold); }
 
 .hero p {
   font-size: 19px;
-  max-width: 580px;
-  margin-bottom: 35px;
+  max-width: 570px;
+  margin-bottom: 32px;
 }
 
 .button {
@@ -156,11 +154,11 @@ nav a:hover { color: var(--gold); }
   background: var(--gold);
   color: var(--deep);
   padding: 14px 29px;
-  font-size: 14px;
-  letter-spacing: 1px;
-  font-weight: bold;
   border: none;
   border-radius: 3px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  font-weight: bold;
   cursor: pointer;
   transition: .3s;
 }
@@ -174,7 +172,7 @@ section { padding: 80px 8%; }
 
 .section-heading {
   text-align: center;
-  max-width: 750px;
+  max-width: 760px;
   margin: 0 auto 45px;
 }
 
@@ -185,7 +183,7 @@ section { padding: 80px 8%; }
 }
 
 .section-heading h2 {
-  font-size: clamp(29px, 4vw, 43px);
+  font-size: clamp(30px, 4vw, 44px);
   color: var(--green);
   font-weight: normal;
   margin: 12px 0;
@@ -224,8 +222,9 @@ section { padding: 80px 8%; }
 
 .tour-card img {
   width: 100%;
-  height: 250px;
+  height: 245px;
   object-fit: cover;
+  display: block;
 }
 
 .tour-info { padding: 25px; }
@@ -246,8 +245,8 @@ section { padding: 80px 8%; }
   display: inline-block;
   margin-top: 17px;
   color: #9c753b;
-  font-weight: bold;
   font-size: 13px;
+  font-weight: bold;
 }
 
 .experience {
@@ -349,6 +348,7 @@ section { padding: 80px 8%; }
   color: var(--green);
   font-size: 13px;
   letter-spacing: 1px;
+  transition: .3s;
 }
 
 .ecosystem-links a:hover {
@@ -391,8 +391,8 @@ footer strong { color: var(--gold); }
 }
 
 @media(max-width: 480px) {
-  .brand-name { font-size: 16px; }
-  .brand-name span { font-size: 13px; }
+  .brand { font-size: 17px; }
+  .brand span { font-size: 12px; }
 
   .partner small { display: none; }
 
@@ -408,10 +408,8 @@ footer strong { color: var(--gold); }
 <header>
 
   <a class="brand" href="#home">
-    <div class="brand-name">
-      HAPPY TOUR
-      <span>TO GEORGIA</span>
-    </div>
+    HAPPY TOUR
+    <span>TO GEORGIA</span>
   </a>
 
   <nav>
@@ -426,7 +424,7 @@ footer strong { color: var(--gold); }
      target="_blank" rel="noopener">
 
     <img
-      src="./Screenshot_20261204_224628_Facebook.jpg"
+      src="./Screenshot_20261130_091925_ChatGPT.jpg"
       alt="Two Roots logo">
 
     <div>
@@ -441,7 +439,6 @@ footer strong { color: var(--gold); }
 <main>
 
 <section class="hero" id="home">
-
   <div class="hero-content">
 
     <div class="eyebrow">Welcome to Georgia</div>
@@ -461,7 +458,6 @@ footer strong { color: var(--gold); }
     </a>
 
   </div>
-
 </section>
 
 <section class="intro">
@@ -495,27 +491,24 @@ footer strong { color: var(--gold); }
   <div class="tour-grid">
 
     <article class="tour-card">
-
       <img
-        src="./Screenshot_20261130_091925_ChatGPT.jpg"
-        alt="Mtskheta panoramic landscape">
+        src="./Screenshot_20261204_224628_Facebook.jpg"
+        alt="Georgia panoramic landscape">
 
       <div class="tour-info">
         <h3>Mtskheta & Heritage</h3>
         <p>
-          Discover historic Mtskheta, Georgian
+          Discover historic Mtskheta, ancient
           architecture, cultural landmarks and heritage.
         </p>
         <a href="#booking">REQUEST INFORMATION →</a>
       </div>
-
     </article>
 
     <article class="tour-card">
-
       <img
         src="https://images.unsplash.com/photo-1569383746724-6f1b882b8f46?w=1000"
-        alt="Caucasus mountains">
+        alt="Caucasus mountain landscape">
 
       <div class="tour-info">
         <h3>Caucasus & Mountains</h3>
@@ -525,14 +518,12 @@ footer strong { color: var(--gold); }
         </p>
         <a href="#booking">REQUEST INFORMATION →</a>
       </div>
-
     </article>
 
     <article class="tour-card">
-
       <img
         src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000"
-        alt="Georgian hospitality">
+        alt="Travel and hospitality">
 
       <div class="tour-info">
         <h3>Culture & Hospitality</h3>
@@ -542,11 +533,9 @@ footer strong { color: var(--gold); }
         </p>
         <a href="#booking">REQUEST INFORMATION →</a>
       </div>
-
     </article>
 
   </div>
-
 </section>
 
 <section class="experience" id="about">
@@ -595,18 +584,18 @@ footer strong { color: var(--gold); }
   <form class="booking-form" id="tourForm">
 
     <input id="name"
-           type="text"
-           placeholder="Your full name"
-           required>
+      type="text"
+      placeholder="Your full name"
+      required>
 
     <input id="email"
-           type="email"
-           placeholder="Your email address"
-           required>
+      type="email"
+      placeholder="Your email address"
+      required>
 
     <input id="date"
-           type="date"
-           aria-label="Preferred travel date">
+      type="date"
+      aria-label="Preferred travel date">
 
     <select id="travelers">
       <option value="">Number of travelers</option>
@@ -688,11 +677,9 @@ footer strong { color: var(--gold); }
 </main>
 
 <footer>
-
   <p>© 2026 <strong>Happy Tour to Georgia</strong></p>
   <p>Discover Georgia • Experience Hospitality</p>
   <p>Two Roots • Chargali Legacy</p>
-
 </footer>
 
 <script>
