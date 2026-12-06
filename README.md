@@ -2,7 +2,7 @@
 
 **Two Roots Travel Georgia** is a multilingual travel and hospitality web platform introducing international visitors to Georgia's nature, heritage, culture, and bespoke 1- and 2-day travel experiences — available in **English**, **Georgian (ქართული)**, **Russian (Русский)**, and **Arabic (العربية)** with full right-to-left (`RTL`) support. Every guest is served exclusively by local staff (**local guide, local driver, and local host**) in a genuinely Georgian and traditional atmosphere.
 
-🌐 **Live Website:** [https://chargalilegacy.github.io/Happy-Tour-to-Georgia-/](https://chargalilegacy.github.io/Happy-Tour-to-Georgia-/)
+🌐 **Live Website:** [https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/](https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/)
 
 ---
 
@@ -17,7 +17,7 @@
   - **Bespoke Horseback Expedition:** Custom-planned horseback riding across mountain ridges, forest trails, and valleys at the guest's pace (1–2 days).
 - **Routes, Gallery & Lightbox:** Includes *Mtskheta & Heritage*, *Caucasus & Mountains*, and *Culture & Hospitality*, plus an interactive visual gallery with full-screen Lightbox preview.
 - **Direct WhatsApp Inquiry Form:** Builds a localized message with travelers count, chosen experience, duration (`1 Day` / `2 Days` / `Multi-Day / Custom`), travel date, and notes, opening WhatsApp (`+995 599 426 782`).
-- **Connected Brand Ecosystem:** Links directly to **Two Roots Natakhtari** and **Chargali Legacy**, alongside **Two Roots Mtskheta**.
+- **Connected Brand Ecosystem:** Connects **Two Roots Travel Georgia** with **Two Roots Natakhtari**, **Two Roots Mtskheta**, and **Chargali Legacy**.
 
 ---
 
