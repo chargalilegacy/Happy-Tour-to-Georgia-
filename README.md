@@ -1,6 +1,6 @@
-# Happy Tour to Georgia
+# Two Roots Travel Georgia
 
-**Happy Tour to Georgia** is a multilingual travel and hospitality web platform introducing international visitors to Georgia's nature, heritage, culture, and bespoke 1- and 2-day travel experiences — available in **English**, **Georgian (ქართული)**, **Russian (Русский)**, and **Arabic (العربية)** with full right-to-left (`RTL`) support. Every guest is served exclusively by local staff (**local guide, local driver, and local host**) in a genuinely Georgian and traditional atmosphere.
+**Two Roots Travel Georgia** is a multilingual travel and hospitality web platform introducing international visitors to Georgia's nature, heritage, culture, and bespoke 1- and 2-day travel experiences — available in **English**, **Georgian (ქართული)**, **Russian (Русский)**, and **Arabic (العربية)** with full right-to-left (`RTL`) support. Every guest is served exclusively by local staff (**local guide, local driver, and local host**) in a genuinely Georgian and traditional atmosphere.
 
 🌐 **Live Website:** [https://chargalilegacy.github.io/Happy-Tour-to-Georgia-/](https://chargalilegacy.github.io/Happy-Tour-to-Georgia-/)
 
@@ -17,25 +17,25 @@
   - **Bespoke Horseback Expedition:** Custom-planned horseback riding across mountain ridges, forest trails, and valleys at the guest's pace (1–2 days).
 - **Routes, Gallery & Lightbox:** Includes *Mtskheta & Heritage*, *Caucasus & Mountains*, and *Culture & Hospitality*, plus an interactive visual gallery with full-screen Lightbox preview.
 - **Direct WhatsApp Inquiry Form:** Builds a localized message with travelers count, chosen experience, duration (`1 Day` / `2 Days` / `Multi-Day / Custom`), travel date, and notes, opening WhatsApp (`+995 599 426 782`).
-- **Connected Brand Ecosystem:** Links directly to **Two Roots** and **Chargali Legacy**.
+- **Connected Brand Ecosystem:** Links directly to **Two Roots Natakhtari** and **Chargali Legacy**, alongside **Two Roots Mtskheta**.
 
 ---
 
 ## 📁 Media & File Structure
 
 ```text
-Happy-Tour-to-Georgia-/
+Two-Roots-Travel-Georgia/
 ├── index.html                                    # Single-page app, styles, 4-language dictionary, lightbox & WhatsApp script
 ├── README.md                                     # Repository documentation
 ├── Screenshot_20261130_091925_ChatGPT.jpg        # 1) Corner cover logo / small emblem
-├── Screenshot_20261204_224628_Facebook.jpg       # 2) Happy Travel logo / Jvari Monastery over Mtskheta & Aragvi-Mtkvari confluence
+├── Screenshot_20261204_224628_Facebook.jpg       # 2) Jvari Monastery over Mtskheta & Aragvi-Mtkvari confluence
 ├── file_1792875184538.png                        # 3) Guest hotel accommodation / check-in
-├── file_000000006a5482119e5a596666886808.png     # 4) Happy Travel promotional render with Old Tbilisi views
+├── file_000000006a5482119e5a596666886808.png     # 4) Promotional render with Old Tbilisi views
 ├── Screenshot_20261201_192622_Gallery.jpg        # 5) Helicopter on the Caucasus peak
 ├── 4.jpg                                         # 6) Pshavi, Chargali & the world of Vazha-Pshavela
 ├── file_0000000013508211b295951615f49ad7.png     # 7) Museum wall with Tamara Razikashvili genealogy
 ├── Screenshot_20261106_164300_ChatGPT.jpg        # 8) View from the Caucasus mountains
 ├── file_00000000d518820e9dc464b24bda4ee4.png     # 9) Regional traditional Supra & wine
-├── file_0000000063d4821195e5cd40c747a1d5.png     # 10) Horseback expedition in the mountains
-├── file_0000000014408211b33bac4432c295f6.png     # 11) Extreme & rafting on the Aragvi River
+├── file_0000000014408211b33bac4432c295f6.png     # 10) Extreme & rafting on the Aragvi River
+├── file_0000000063d4821195e5cd40c747a1d5.png     # 11) Horseback expedition in the mountains
 └── file_00000000d86c8211b409cdc9969d0029.png     # 12) Farewell send-off at Tbilisi Airport
