@@ -1,0 +1,795 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Tour to Georgia | Discover Georgia</title>
+
+<meta name="description" content="Discover Georgia with Happy Tour to Georgia. Explore Mtskheta, the Caucasus Mountains, Georgian culture and unforgettable travel experiences.">
+
+<meta name="theme-color" content="#173b38">
+
+<style>
+:root {
+  --green: #173b38;
+  --deep: #102b29;
+  --gold: #c9a66b;
+  --cream: #f5f1e8;
+  --white: #fff;
+  --text: #354440;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--cream);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+}
+
+header {
+  background: var(--deep);
+  color: white;
+  padding: 15px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  position: relative;
+  z-index: 10;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.brand-icon {
+  width: 47px;
+  height: 47px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--gold);
+  font-size: 25px;
+}
+
+.brand-name {
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 1.5px;
+  color: white;
+}
+
+.brand-name span {
+  display: block;
+  color: var(--gold);
+  font-size: 16px;
+}
+
+.partner {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  border-left: 1px solid rgba(255,255,255,.25);
+  padding-left: 18px;
+}
+
+.partner img {
+  width: 43px;
+  height: 43px;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.partner small {
+  display: block;
+  color: #e5d4b3;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.partner strong {
+  color: white;
+  font-size: 12px;
+}
+
+nav {
+  display: flex;
+  gap: 23px;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.hero {
+  min-height: 690px;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(10,32,30,.78),
+      rgba(10,32,30,.35),
+      rgba(10,32,30,.08)
+    ),
+    url("./mtskheta-panorama.jpg") center/cover no-repeat;
+
+  display: flex;
+  align-items: center;
+  padding: 80px 9%;
+  color: white;
+}
+
+.hero-content {
+  max-width: 760px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  letter-spacing: 5px;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(43px, 7vw, 78px);
+  line-height: 1.08;
+  margin: 25px 0;
+  font-weight: normal;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  font-size: 19px;
+  max-width: 580px;
+  margin-bottom: 35px;
+}
+
+.button {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--deep);
+  padding: 14px 29px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  font-weight: bold;
+  border-radius: 3px;
+  transition: .3s;
+  border: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: white;
+  transform: translateY(-2px);
+}
+
+section {
+  padding: 85px 8%;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 50px;
+}
+
+.section-heading small {
+  color: #a27d42;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  font-size: clamp(29px, 4vw, 43px);
+  color: var(--green);
+  font-weight: normal;
+  margin: 12px 0;
+}
+
+.section-heading p {
+  color: #707b75;
+}
+
+.intro {
+  text-align: center;
+  background: white;
+}
+
+.intro-text {
+  max-width: 850px;
+  margin: auto;
+  font-size: 19px;
+}
+
+.tours {
+  background: var(--cream);
+}
+
+.tour-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.tour-card {
+  background: white;
+  overflow: hidden;
+  border-radius: 5px;
+  box-shadow: 0 8px 25px rgba(0,0,0,.07);
+  transition: .3s;
+}
+
+.tour-card:hover {
+  transform: translateY(-6px);
+}
+
+.tour-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.tour-info {
+  padding: 25px;
+}
+
+.tour-info h3 {
+  color: var(--green);
+  font-size: 23px;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+.tour-info p {
+  font-size: 15px;
+  color: #66736d;
+}
+
+.tour-info a {
+  display: inline-block;
+  margin-top: 17px;
+  color: #9c753b;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.experience {
+  background: var(--green);
+  color: white;
+  text-align: center;
+}
+
+.experience h2 {
+  font-size: 39px;
+  font-weight: normal;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.experience p {
+  max-width: 800px;
+  margin: auto;
+  color: #e0e8e2;
+  font-size: 18px;
+}
+
+.values {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+  margin-top: 45px;
+}
+
+.value {
+  padding: 25px;
+  border: 1px solid rgba(255,255,255,.25);
+}
+
+.value h3 {
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.booking {
+  background: white;
+}
+
+.booking-form {
+  max-width: 680px;
+  margin: auto;
+  display: grid;
+  gap: 15px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #d9ded9;
+  border-radius: 3px;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+}
+
+.booking-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.contact {
+  background: #eae5da;
+  text-align: center;
+}
+
+.contact h2 {
+  color: var(--green);
+  font-size: 36px;
+  font-weight: normal;
+}
+
+.contact p {
+  margin: 12px 0;
+}
+
+.contact a {
+  color: #926c35;
+  font-weight: bold;
+}
+
+.ecosystem {
+  background: white;
+  text-align: center;
+}
+
+.ecosystem-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.ecosystem-links a {
+  border: 1px solid var(--gold);
+  padding: 15px 28px;
+  color: var(--green);
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.ecosystem-links a:hover {
+  background: var(--green);
+  color: white;
+}
+
+footer {
+  background: var(--deep);
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+  font-size: 13px;
+}
+
+footer strong {
+  color: var(--gold);
+}
+
+@media(max-width: 850px) {
+  header {
+    flex-wrap: wrap;
+  }
+
+  nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .partner {
+    margin-left: auto;
+  }
+
+  .hero {
+    min-height: 570px;
+    padding: 65px 7%;
+  }
+
+  .tour-grid,
+  .values {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width: 480px) {
+  .brand-name {
+    font-size: 16px;
+  }
+
+  .brand-name span {
+    font-size: 13px;
+  }
+
+  .partner small {
+    display: none;
+  }
+
+  .partner strong {
+    font-size: 10px;
+  }
+
+  .hero h1 {
+    font-size: 43px;
+  }
+
+  section {
+    padding: 60px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+  <a class="brand" href="#home">
+    <div class="brand-icon">⌁</div>
+    <div class="brand-name">
+      HAPPY TOUR
+      <span>TO GEORGIA</span>
+    </div>
+  </a>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#tours">Experiences</a>
+    <a href="#about">About</a>
+    <a href="#booking">Contact</a>
+  </nav>
+
+  <a class="partner"
+     href="https://two-roots-mtskheta.github.io/two-roots-natakhtari/"
+     target="_blank" rel="noopener">
+
+    <img src="./two-roots-logo.jpg"
+         alt="Two Roots logo">
+
+    <div>
+      <small>BRAND ECOSYSTEM</small>
+      <strong>TWO ROOTS</strong>
+    </div>
+  </a>
+
+</header>
+
+<main>
+
+<section class="hero" id="home">
+
+  <div class="hero-content">
+
+    <div class="eyebrow">
+      Welcome to Georgia
+    </div>
+
+    <h1>
+      Discover Georgia.<br>
+      <span>Experience Something Special.</span>
+    </h1>
+
+    <p>
+      Mountains, culture, history and unforgettable
+      journeys through the heart of the Caucasus.
+    </p>
+
+    <a href="#booking" class="button">
+      PLAN YOUR JOURNEY →
+    </a>
+
+  </div>
+
+</section>
+
+<section class="intro">
+
+  <div class="section-heading">
+    <small>Our Destination</small>
+    <h2>Georgia — A World of Experiences</h2>
+  </div>
+
+  <div class="intro-text">
+    Discover a country where ancient history,
+    breathtaking landscapes and genuine hospitality
+    come together. From historic Mtskheta to the
+    majestic Caucasus Mountains, Georgia offers
+    experiences worth remembering.
+  </div>
+
+</section>
+
+<section class="tours" id="tours">
+
+  <div class="section-heading">
+    <small>Explore With Us</small>
+    <h2>Discover Your Georgia</h2>
+    <p>
+      Explore different sides of Georgia and
+      contact us to plan your preferred journey.
+    </p>
+  </div>
+
+  <div class="tour-grid">
+
+    <article class="tour-card">
+      <img
+        src="./mtskheta-panorama.jpg"
+        alt="Panoramic view of Mtskheta and river">
+
+      <div class="tour-info">
+        <h3>Mtskheta & Heritage</h3>
+        <p>
+          Discover historic places, Georgian
+          architecture, traditions and heritage.
+        </p>
+        <a href="#booking">REQUEST INFORMATION →</a>
+      </div>
+    </article>
+
+    <article class="tour-card">
+      <img
+        src="https://images.unsplash.com/photo-1569383746724-6f1b882b8f46?w=1000"
+        alt="Caucasus mountains">
+
+      <div class="tour-info">
+        <h3>Caucasus & Mountains</h3>
+        <p>
+          Explore Georgia's remarkable mountain
+          landscapes and natural beauty.
+        </p>
+        <a href="#booking">REQUEST INFORMATION →</a>
+      </div>
+    </article>
+
+    <article class="tour-card">
+      <img
+        src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000"
+        alt="Travel hospitality experience">
+
+      <div class="tour-info">
+        <h3>Culture & Hospitality</h3>
+        <p>
+          Experience Georgian culture, local
+          hospitality and memorable journeys.
+        </p>
+        <a href="#booking">REQUEST INFORMATION →</a>
+      </div>
+    </article>
+
+  </div>
+
+</section>
+
+<section class="experience" id="about">
+
+  <h2>More Than a Journey</h2>
+
+  <p>
+    Happy Tour to Georgia is dedicated to introducing
+    international visitors to the beauty, identity
+    and hospitality of Georgia.
+    Every journey begins with discovering what
+    makes this country special.
+  </p>
+
+  <div class="values">
+
+    <div class="value">
+      <h3>Nature</h3>
+      <p>Mountains, rivers and extraordinary landscapes.</p>
+    </div>
+
+    <div class="value">
+      <h3>Heritage</h3>
+      <p>History, traditions and cultural identity.</p>
+    </div>
+
+    <div class="value">
+      <h3>Experience</h3>
+      <p>Personalized travel planning and discovery.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="booking" id="booking">
+
+  <div class="section-heading">
+    <small>Start Planning</small>
+    <h2>Plan Your Journey to Georgia</h2>
+    <p>
+      Tell us your travel preferences.
+      We will be happy to receive your inquiry.
+    </p>
+  </div>
+
+  <form class="booking-form" id="tourForm">
+
+    <input id="name"
+           type="text"
+           placeholder="Your full name"
+           required>
+
+    <input id="email"
+           type="email"
+           placeholder="Your email address"
+           required>
+
+    <input id="date"
+           type="date"
+           aria-label="Preferred travel date">
+
+    <select id="travelers">
+      <option value="">Number of travelers</option>
+      <option>1–2</option>
+      <option>3–5</option>
+      <option>6–10</option>
+      <option>More than 10</option>
+    </select>
+
+    <select id="tour">
+      <option value="">Preferred experience</option>
+      <option>Mtskheta & Heritage</option>
+      <option>Caucasus & Mountains</option>
+      <option>Culture & Hospitality</option>
+      <option>Custom Journey</option>
+    </select>
+
+    <textarea id="message"
+      placeholder="Tell us about your plans, interests or questions"></textarea>
+
+    <button type="submit" class="button">
+      SEND YOUR INQUIRY VIA WHATSAPP
+    </button>
+
+  </form>
+
+</section>
+
+<section class="contact">
+
+  <h2>Let's Connect</h2>
+
+  <p>
+    We look forward to welcoming you to Georgia.
+  </p>
+
+  <p>
+    WhatsApp:
+    <a href="https://wa.me/995599426782">
+      +995 599 426 782
+    </a>
+  </p>
+
+  <p>
+    Email:
+    <a href="mailto:tworoots.mtskheta@gmail.com">
+      tworoots.mtskheta@gmail.com
+    </a>
+  </p>
+
+</section>
+
+<section class="ecosystem">
+
+  <div class="section-heading">
+    <small>Connected Vision</small>
+    <h2>Part of a Georgian Brand Ecosystem</h2>
+    <p>
+      Three independent directions connected
+      through a shared vision of Georgian
+      hospitality, heritage and development.
+    </p>
+  </div>
+
+  <div class="ecosystem-links">
+
+    <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari/"
+       target="_blank" rel="noopener">
+      TWO ROOTS
+    </a>
+
+    <a href="https://chargali-legacy.blogspot.com/?m=1"
+       target="_blank" rel="noopener">
+      CHARGALI LEGACY
+    </a>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+
+  <p>
+    © 2026 <strong>Happy Tour to Georgia</strong>
+  </p>
+
+  <p>
+    Discover Georgia • Experience Hospitality
+  </p>
+
+  <p>
+    Two Roots • Chargali Legacy
+  </p>
+
+</footer>
+
+<script>
+
+document.getElementById("tourForm")
+.addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  const name = document.getElementById("name").value;
+  const email = document.getElementById("email").value;
+  const date = document.getElementById("date").value;
+  const travelers = document.getElementById("travelers").value;
+  const tour = document.getElementById("tour").value;
+  const message = document.getElementById("message").value;
+
+  const text = [
+    "Hello Happy Tour to Georgia!",
+    "",
+    "Name: " + name,
+    "Email: " + email,
+    "Travel date: " + date,
+    "Travelers: " + travelers,
+    "Preferred experience: " + tour,
+    "Message: " + message
+  ].join("\n");
+
+  const url =
+    "https://wa.me/995599426782?text=" +
+    encodeURIComponent(text);
+
+  window.open(url, "_blank");
+
+});
+
+</script>
+
+</body>
+</html>
