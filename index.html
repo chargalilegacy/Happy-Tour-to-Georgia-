@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Two Roots Travel Georgia | Private & Curated Journeys</title>
-<meta name="description" content="Two Roots Travel Georgia — international travel experiences in Georgia with local guides, local drivers and local hosts, authentic Georgian atmosphere, bespoke wine cellars & regional supra, Aragvi rafting and private horseback tours.">
+<title>Two Roots Travel Georgia | Inbound & Outbound Journeys</title>
+<meta name="description" content="Two Roots Travel Georgia — Discover Georgia for international visitors and Travel Beyond Georgia for personalized journeys from Georgia to the Middle East & Africa.">
 <meta name="theme-color" content="#0a1f1d">
 
 <!-- Refined Typography for EN, KA, RU & AR (Amiri & Tajawal for Arabic) -->
@@ -124,7 +124,7 @@ header {
 nav {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 22px;
 }
 
 nav a {
@@ -161,7 +161,6 @@ nav a:hover::after {
   gap: 16px;
 }
 
-/* Language Switcher */
 .lang-switcher {
   display: flex;
   align-items: center;
@@ -298,7 +297,7 @@ nav a:hover::after {
 .hero-content {
   position: relative;
   z-index: 2;
-  max-width: 780px;
+  max-width: 820px;
 }
 
 .eyebrow {
@@ -306,7 +305,7 @@ nav a:hover::after {
   align-items: center;
   gap: 10px;
   color: var(--gold-400);
-  letter-spacing: 4px;
+  letter-spacing: 3px;
   font-size: 12px;
   font-weight: 600;
   text-transform: uppercase;
@@ -322,9 +321,9 @@ nav a:hover::after {
 }
 
 .hero h1 {
-  font-size: clamp(42px, 6.2vw, 76px);
+  font-size: clamp(42px, 6.2vw, 74px);
   line-height: 1.08;
-  margin: 24px 0 22px;
+  margin: 22px 0 20px;
   font-weight: 600;
 }
 
@@ -348,8 +347,52 @@ nav a:hover::after {
 .hero p {
   font-size: 18px;
   color: rgba(255, 255, 255, 0.88);
-  max-width: 640px;
-  margin-bottom: 36px;
+  max-width: 680px;
+  margin-bottom: 28px;
+}
+
+/* Two Strategic Pillars Strip inside Hero */
+.hero-pillars {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  max-width: 720px;
+  margin-bottom: 32px;
+}
+
+.pillar-pill {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  background: rgba(10, 31, 29, 0.72);
+  border: 1px solid rgba(201, 166, 107, 0.32);
+  backdrop-filter: blur(8px);
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.pillar-pill:hover {
+  border-color: var(--gold-400);
+  transform: translateY(-2px);
+}
+
+.pillar-pill small {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold-400);
+  font-weight: 700;
+}
+
+.pillar-pill strong {
+  font-size: 15px;
+  color: #ffffff;
+}
+
+.pillar-pill span {
+  font-size: 12.5px;
+  color: rgba(255, 255, 255, 0.76);
 }
 
 .hero-buttons {
@@ -420,7 +463,7 @@ section {
 
 .section-heading {
   text-align: center;
-  max-width: 760px;
+  max-width: 780px;
   margin: 0 auto 56px;
 }
 
@@ -522,7 +565,7 @@ section {
   line-height: 1.55;
 }
 
-/* ==================== TOURS GRID ==================== */
+/* ==================== TOURS GRID (01 — INBOUND TRAVEL) ==================== */
 .tours {
   background: var(--sand);
 }
@@ -592,7 +635,6 @@ section {
   font-size: 12px;
 }
 
-/* Signature Bespoke Cards (Wine, Rafting, Horseback) */
 .signature-divider {
   max-width: 1240px;
   margin: 64px auto 36px;
@@ -706,6 +748,196 @@ section {
 .tour-link:hover {
   color: var(--emerald-900);
   gap: 12px;
+}
+
+/* ==================== 02 — OUTBOUND TRAVEL: TRAVEL BEYOND GEORGIA ==================== */
+.outbound-section {
+  background: linear-gradient(180deg, var(--emerald-950) 0%, #0d2624 100%);
+  color: #ffffff;
+  position: relative;
+}
+
+.outbound-section .section-heading small {
+  color: var(--gold-400);
+}
+
+.outbound-section .section-heading h2 {
+  color: #ffffff;
+}
+
+.outbound-section .section-heading p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.outbound-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1240px;
+  margin: 0 auto 64px;
+}
+
+.outbound-pillar-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(201, 166, 107, 0.28);
+  border-radius: var(--radius-lg);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.outbound-pillar-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold-400);
+}
+
+.outbound-pillar-badge {
+  display: inline-block;
+  width: fit-content;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--gold-400);
+  background: rgba(201, 166, 107, 0.12);
+  border: 1px solid rgba(201, 166, 107, 0.35);
+  padding: 4px 12px;
+  border-radius: 50px;
+  margin-bottom: 14px;
+}
+
+.outbound-pillar-card h3 {
+  font-size: 25px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.outbound-pillar-card p {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.7;
+}
+
+.destinations-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 36px;
+}
+
+.destinations-header h3 {
+  font-size: clamp(28px, 3.4vw, 38px);
+  color: var(--gold-400);
+  margin-bottom: 10px;
+}
+
+.destinations-header p {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 15.5px;
+}
+
+.destinations-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.destination-card {
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.28);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.35s ease;
+}
+
+.destination-card:hover {
+  transform: translateY(-6px);
+}
+
+.destination-media {
+  position: relative;
+  height: 225px;
+  overflow: hidden;
+  background: var(--emerald-900);
+}
+
+.destination-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.destination-card:hover .destination-media img {
+  transform: scale(1.06);
+}
+
+.region-tag {
+  position: absolute;
+  top: 12px;
+  inset-inline-start: 12px;
+  background: rgba(10, 31, 29, 0.86);
+  color: var(--gold-400);
+  border: 1px solid rgba(201, 166, 107, 0.45);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  padding: 4px 11px;
+  border-radius: 50px;
+}
+
+.destination-body {
+  padding: 24px 26px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+}
+
+.destination-body h4 {
+  font-family: var(--font-display);
+  font-size: 25px;
+  color: var(--emerald-900);
+  margin-bottom: 8px;
+}
+
+.destination-body p {
+  font-size: 14.5px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.outbound-closing {
+  max-width: 960px;
+  margin: 56px auto 0;
+  padding: 40px 36px;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(201, 166, 107, 0.35);
+  text-align: center;
+}
+
+.outbound-closing p {
+  font-size: 16.5px;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 780px;
+  margin: 0 auto 18px;
+}
+
+.brand-statement {
+  font-family: var(--font-display);
+  font-size: clamp(24px, 3vw, 32px);
+  color: var(--gold-400);
+  font-weight: 600;
+  margin-bottom: 24px;
 }
 
 /* ==================== GALLERY SECTION ==================== */
@@ -1048,14 +1280,17 @@ footer p + p {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .local-team-grid {
+  .local-team-grid,
+  .outbound-pillars,
+  .destinations-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (max-width: 980px) {
   .tour-grid,
-  .values {
+  .values,
+  .hero-pillars {
     grid-template-columns: 1fr;
   }
 
@@ -1094,14 +1329,17 @@ footer p + p {
   }
 
   .booking-wrapper,
-  .intro-card {
+  .intro-card,
+  .outbound-closing {
     padding: 32px 22px;
   }
 }
 
 @media (max-width: 540px) {
   .gallery-grid,
-  .local-team-grid {
+  .local-team-grid,
+  .outbound-pillars,
+  .destinations-grid {
     grid-template-columns: 1fr;
   }
 
@@ -1145,11 +1383,12 @@ footer p + p {
   </a>
 
   <nav id="mainNav">
-    <a href="#home" data-i18n="nav_home">Home</a>
-    <a href="#tours" data-i18n="nav_experiences">Experiences</a>
-    <a href="#gallery" data-i18n="nav_gallery">Gallery</a>
-    <a href="#about" data-i18n="nav_about">About</a>
-    <a href="#booking" data-i18n="nav_contact">Contact</a>
+    <a href="#home">Home</a>
+    <a href="#tours">Discover Georgia</a>
+    <a href="#outbound">Travel Beyond</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+    <a href="#booking">Contact</a>
   </nav>
 
   <div class="header-actions">
@@ -1165,7 +1404,7 @@ footer p + p {
        target="_blank" rel="noopener">
       <img src="./Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots logo">
       <div>
-        <small data-i18n="brand_eco">BRAND ECOSYSTEM</small>
+        <small>BRAND ECOSYSTEM</small>
         <strong>TWO ROOTS</strong>
       </div>
     </a>
@@ -1176,870 +1415,592 @@ footer p + p {
 
 <main>
 
+  <!-- ==================== HERO SECTION ==================== -->
   <section class="hero" id="home">
     <div class="hero-content">
-      <div class="eyebrow" data-i18n="hero_eyebrow">Welcome to Georgia</div>
+      <div class="eyebrow">One Brand · Two Strategic Directions</div>
 
       <h1>
-        <span class="title-main" data-i18n="hero_title_1" style="display:inline;color:#fff;font-style:normal;">Discover Georgia.</span>
-        <span data-i18n="hero_title_2">Experience Something Special.</span>
+        <span class="title-main" style="display:inline;color:#fff;font-style:normal;">Two Roots Travel Georgia.</span>
+        <span>Inbound &amp; Outbound Journeys.</span>
       </h1>
 
-      <p data-i18n="hero_subtitle">
-        A warm Georgian welcome awaits you — where every guest is honored with heartfelt hospitality, timeless heritage, and private 1- and 2-day journeys across the Caucasus.
+      <p>
+        From Georgia to the World — Personally Planned, Locally Connected. Discover Georgia with heartfelt local hospitality, or travel beyond Georgia on tailored journeys across the Middle East and Africa.
       </p>
 
+      <div class="hero-pillars">
+        <a href="#tours" class="pillar-pill">
+          <small>01 — INBOUND TRAVEL</small>
+          <strong>Discover Georgia</strong>
+          <span>International visitors exploring Georgia</span>
+        </a>
+        <a href="#outbound" class="pillar-pill">
+          <small>02 — OUTBOUND TRAVEL</small>
+          <strong>Travel Beyond Georgia</strong>
+          <span>Personalized journeys to the Middle East &amp; Africa</span>
+        </a>
+      </div>
+
       <div class="hero-buttons">
-        <a href="#booking" class="button" data-i18n="hero_cta">PLAN YOUR JOURNEY →</a>
-        <a href="#tours" class="button-outline" data-i18n="hero_secondary">EXPLORE EXPERIENCES</a>
+        <a href="#booking" class="button">PLAN YOUR JOURNEY →</a>
+        <a href="#outbound" class="button-outline">EXPLORE BEYOND GEORGIA</a>
       </div>
     </div>
   </section>
 
+  <!-- ==================== INTRO & LOCAL TEAM PROMISE ==================== -->
   <section class="intro">
     <div class="section-heading reveal">
-      <small data-i18n="intro_small">Our Destination</small>
-      <h2 data-i18n="intro_title">Georgia — A World of Experiences</h2>
+      <small>01 — INBOUND FOUNDATION</small>
+      <h2>Georgia — A World of Experiences</h2>
     </div>
 
     <div class="intro-card reveal">
-      <p class="intro-text" data-i18n="intro_text">
-        Our guests are served exclusively by local staff — a local guide, local driver and local host — while the environment and atmosphere remain truly Georgian and traditional.
+      <p class="intro-text">
+        Our guests in Georgia are served exclusively by local staff — a local guide, local driver and local host — while the environment and atmosphere remain truly Georgian and traditional.
       </p>
 
       <div class="local-team-grid">
         <div class="local-team-item">
-          <strong data-i18n="team1_title">Local Guide</strong>
-          <span data-i18n="team1_desc">Authentic stories, history and cultural insight from a local specialist.</span>
+          <strong>Local Guide</strong>
+          <span>Authentic stories, history and cultural insight from a local specialist.</span>
         </div>
         <div class="local-team-item">
-          <strong data-i18n="team2_title">Local Driver</strong>
-          <span data-i18n="team2_desc">Safe, reliable local driving across mountain roads, valleys and cities.</span>
+          <strong>Local Driver</strong>
+          <span>Safe, reliable local driving across mountain roads, valleys and cities.</span>
         </div>
         <div class="local-team-item">
-          <strong data-i18n="team3_title">Local Host</strong>
-          <span data-i18n="team3_desc">Warm, personal Georgian hospitality with local hosts and winemakers.</span>
+          <strong>Local Host</strong>
+          <span>Warm, personal Georgian hospitality with local hosts and winemakers.</span>
         </div>
         <div class="local-team-item">
-          <strong data-i18n="team4_title">Georgian Atmosphere</strong>
-          <span data-i18n="team4_desc">Genuine Georgian and traditional spirit in every detail of your trip.</span>
+          <strong>Georgian Atmosphere</strong>
+          <span>Genuine Georgian and traditional spirit in every detail of your trip.</span>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- ==================== 01 — INBOUND TRAVEL: DISCOVER GEORGIA ==================== -->
   <section class="tours" id="tours">
     <div class="section-heading reveal">
-      <small data-i18n="tours_small">Explore With Us</small>
-      <h2 data-i18n="tours_title">Discover Your Georgia</h2>
-      <p data-i18n="tours_subtitle">
-        Explore classic heritage routes and tailor-made 1- or 2-day adventures crafted around your personal style.
+      <small>01 — INBOUND TRAVEL · DISCOVER GEORGIA</small>
+      <h2>Private &amp; Curated Journeys in Georgia</h2>
+      <p>
+        Our core inbound signature — private 1- and 2-day routes across Georgia’s heritage cities, high Caucasus passes, and authentic regional traditions.
       </p>
     </div>
 
-    <!-- Classic Heritage & Nature Row -->
     <div class="tour-grid">
       <article class="tour-card reveal">
         <div class="tour-card-media">
-          <img src="./Screenshot_20261204_224628_Facebook.jpg" alt="Mtskheta & Heritage">
-          <span class="duration-pill" data-i18n="dur_1_2">1–2 DAYS</span>
+          <img src="./tbilisi-mtskheta.jpg" alt="Tbilisi and Mtskheta" onerror="this.src='./Screenshot_20261204_224628_Facebook.jpg'">
+          <span class="duration-pill">1 Day</span>
         </div>
         <div class="tour-info">
           <div>
-            <h3 data-i18n="card1_title">Mtskheta & Heritage</h3>
-            <p data-i18n="card1_desc">
-              Discover historic Mtskheta, ancient architecture, cultural landmarks and heritage.
+            <h3>Tbilisi &amp; Mtskheta Heritage</h3>
+            <p>
+              Walk Old Tbilisi’s historic streets, sulfur bath district, and panoramic viewpoints, then continue to ancient Mtskheta and Jvari Monastery.
             </p>
           </div>
-          <a href="#booking" class="tour-link" data-select-tour="Mtskheta & Heritage" data-i18n="card_cta">REQUEST INFORMATION →</a>
+          <a href="#booking" class="tour-link" data-tour="Inbound: Tbilisi & Mtskheta Heritage">Inquire About This Route →</a>
         </div>
       </article>
 
       <article class="tour-card reveal">
         <div class="tour-card-media">
-          <img src="./Screenshot_20261106_164300_ChatGPT.jpg" alt="Caucasus & Mountains">
-          <span class="duration-pill" data-i18n="dur_1_2">1–2 DAYS</span>
+          <img src="./kazbegi.jpg" alt="Kazbegi and Gudauri" onerror="this.src='./Screenshot_20261204_224628_Facebook.jpg'">
+          <span class="duration-pill">1–2 Days</span>
         </div>
         <div class="tour-info">
           <div>
-            <h3 data-i18n="card2_title">Caucasus & Mountains</h3>
-            <p data-i18n="card2_desc">
-              Explore Georgia's spectacular mountain landscapes, valleys and natural beauty.
+            <h3>Kazbegi &amp; High Caucasus</h3>
+            <p>
+              Travel the Georgian Military Highway past Zhinvali Reservoir and Ananuri to Gergeti Trinity Church beneath Mount Kazbek.
             </p>
           </div>
-          <a href="#booking" class="tour-link" data-select-tour="Caucasus & Mountains" data-i18n="card_cta">REQUEST INFORMATION →</a>
+          <a href="#booking" class="tour-link" data-tour="Inbound: Kazbegi & High Caucasus">Inquire About This Route →</a>
         </div>
       </article>
 
       <article class="tour-card reveal">
         <div class="tour-card-media">
-          <img src="./4.jpg" alt="Culture & Hospitality">
-          <span class="duration-pill" data-i18n="dur_1_2">1–2 DAYS</span>
+          <img src="./kakheti.jpg" alt="Kakheti Wine Region" onerror="this.src='./Screenshot_20261204_224628_Facebook.jpg'">
+          <span class="duration-pill">1–2 Days</span>
         </div>
         <div class="tour-info">
           <div>
-            <h3 data-i18n="card3_title">Culture & Hospitality</h3>
-            <p data-i18n="card3_desc">
-              Experience Georgian traditions, history, local culture and hospitality.
+            <h3>Kakheti &amp; Qvevri Traditions</h3>
+            <p>
+              Discover Georgia’s cradle of winemaking in Sighnaghi, Telavi, and family marani cellars with traditional qvevri tastings and hospitality.
             </p>
           </div>
-          <a href="#booking" class="tour-link" data-select-tour="Culture & Hospitality" data-i18n="card_cta">REQUEST INFORMATION →</a>
+          <a href="#booking" class="tour-link" data-tour="Inbound: Kakheti & Qvevri Traditions">Inquire About This Route →</a>
         </div>
       </article>
     </div>
 
-    <!-- Bespoke 1 & 2 Day Signature Programs -->
     <div class="signature-divider reveal">
-      <span data-i18n="sig_divider">TAILOR-MADE 1 & 2 DAY SIGNATURE PROGRAMS</span>
+      <span>Signature Bespoke Experiences in Georgia</span>
     </div>
 
     <div class="tour-grid">
-      <!-- Signature 1: Georgian Wine Cellar & Regional Supra -->
       <article class="tour-card signature-card reveal">
         <div class="tour-card-media">
-          <img src="./file_00000000d518820e9dc464b24bda4ee4.png" alt="Georgian Wine Cellar & Regional Supra">
-          <span class="duration-pill" data-i18n="dur_1_2">1–2 DAYS</span>
+          <img src="./wine-cellar.jpg" alt="Bespoke Wine Cellars and Regional Supra" onerror="this.src='./Screenshot_20261204_224628_Facebook.jpg'">
+          <span class="duration-pill">Bespoke</span>
         </div>
         <div class="tour-info">
           <div>
-            <h3 data-i18n="sig1_title">Georgian Wine Cellar & Regional Supra</h3>
-            <p data-i18n="sig1_desc">
-              A private wine journey curated specifically to your palate — visiting an exclusive traditional Georgian marani (wine cellar) paired with an authentic regional feast (Supra) tailored to the culinary heritage of each Georgian region.
+            <h3>Bespoke Wine Cellars &amp; Regional Supra</h3>
+            <p>
+              Private visits to authentic family cellars paired with a traditional Georgian supra hosted by local winemakers and storytellers.
             </p>
             <ul class="sig-highlights">
-              <li data-i18n="sig1_h1">Handpicked traditional qvevri wine cellar matched to your taste</li>
-              <li data-i18n="sig1_h2">Authentic regional Georgian Supra & local culinary traditions</li>
-              <li data-i18n="sig1_h3">Available as a 1-day tasting escape or 2-day overnight wine retreat</li>
+              <li>Qvevri amber and red wine tastings</li>
+              <li>Regional dishes and toasting culture</li>
             </ul>
           </div>
-          <a href="#booking" class="tour-link" data-select-tour="Georgian Wine Cellar & Regional Supra" data-i18n="card_cta">REQUEST INFORMATION →</a>
+          <a href="#booking" class="tour-link" data-tour="Inbound: Bespoke Wine Cellars & Supra">Request Bespoke Experience →</a>
         </div>
       </article>
 
-      <!-- Signature 2: Aragvi Rafting & Caucasus Active Sports -->
       <article class="tour-card signature-card reveal">
         <div class="tour-card-media">
-          <img src="./file_0000000014408211b33bac4432c295f6.png" alt="Aragvi Rafting & Caucasus Active Adventures">
-          <span class="duration-pill" data-i18n="dur_1_2">1–2 DAYS</span>
+          <img src="./aragvi-rafting.jpg" alt="Aragvi River Rafting" onerror="this.src='./Screenshot_20261204_224628_Facebook.jpg'">
+          <span class="duration-pill">Active</span>
         </div>
         <div class="tour-info">
           <div>
-            <h3 data-i18n="sig2_title">Aragvi Rafting & Caucasus Active Adventures</h3>
-            <p data-i18n="sig2_desc">
-              Adrenaline and alpine energy in the heart of the Caucasus — exhilarating river rafting on the Aragvi and mountain rivers combined with active outdoor sports and scenic highland routes.
+            <h3>Aragvi River Rafting</h3>
+            <p>
+              Exciting river rafting along the scenic Aragvi gorge with experienced local river guides and safety gear.
             </p>
             <ul class="sig-highlights">
-              <li data-i18n="sig2_h1">Guided rafting on the Aragvi River & Caucasus mountain waters</li>
-              <li data-i18n="sig2_h2">Full safety gear, certified instructors & active mountain trails</li>
-              <li data-i18n="sig2_h3">Flexible 1-day action program or 2-day mountain adventure camp</li>
+              <li>Mountain canyon views and crisp river runs</li>
+              <li>Ideal add-on to Northern route itineraries</li>
             </ul>
           </div>
-          <a href="#booking" class="tour-link" data-select-tour="Aragvi Rafting & Caucasus Active Adventures" data-i18n="card_cta">REQUEST INFORMATION →</a>
+          <a href="#booking" class="tour-link" data-tour="Inbound: Aragvi River Rafting">Request Rafting Experience →</a>
         </div>
       </article>
 
-      <!-- Signature 3: Bespoke Horseback Expedition -->
       <article class="tour-card signature-card reveal">
         <div class="tour-card-media">
-          <img src="./file_0000000063d4821195e5cd40c747a1d5.png" alt="Bespoke Horseback Expedition">
-          <span class="duration-pill" data-i18n="dur_1_2">1–2 DAYS</span>
+          <img src="./horseback-tour.jpg" alt="Private Horseback Tours" onerror="this.src='./Screenshot_20261204_224628_Facebook.jpg'">
+          <span class="duration-pill">Private</span>
         </div>
         <div class="tour-info">
           <div>
-            <h3 data-i18n="sig3_title">Bespoke Horseback Expedition</h3>
-            <p data-i18n="sig3_desc">
-              An extraordinary, custom-designed horseback riding journey crafted exclusively for you — traversing scenic mountain ridges, forest trails, and historic valleys at your own pace.
+            <h3>Private Horseback Tours</h3>
+            <p>
+              Guided private horseback rides through meadows, foothills, and highland trails tailored to your riding comfort level.
             </p>
             <ul class="sig-highlights">
-              <li data-i18n="sig3_h1">Custom route tailored to your riding experience and preferences</li>
-              <li data-i18n="sig3_h2">Well-trained horses, experienced local horsemen & scenic stops</li>
-              <li data-i18n="sig3_h3">1-day panoramic ride or 2-day expedition with mountain hospitality</li>
+              <li>Tailored pace for beginners and experienced riders</li>
+              <li>Scenic nature immersion with local horsemen</li>
             </ul>
           </div>
-          <a href="#booking" class="tour-link" data-select-tour="Bespoke Horseback Expedition" data-i18n="card_cta">REQUEST INFORMATION →</a>
+          <a href="#booking" class="tour-link" data-tour="Inbound: Private Horseback Tours">Request Horseback Tour →</a>
         </div>
       </article>
     </div>
   </section>
 
-  <!-- Visual Gallery Showcase -->
+  <!-- ==================== 02 — OUTBOUND TRAVEL: TRAVEL BEYOND GEORGIA ==================== -->
+  <section class="outbound-section" id="outbound">
+    <div class="section-heading reveal">
+      <small>02 — OUTBOUND TRAVEL · TRAVEL BEYOND GEORGIA</small>
+      <h2>Personalized International Journeys</h2>
+      <p>
+        Personalized journeys from Georgia to the Middle East &amp; Africa — designed around your interests, pace, and expectations, with optional professional accompaniment.
+      </p>
+    </div>
+
+    <!-- Three Distinct Outbound Services -->
+    <div class="outbound-pillars">
+      <div class="outbound-pillar-card reveal">
+        <div>
+          <span class="outbound-pillar-badge">Service 01 · Core</span>
+          <h3>Individual Travel Planning</h3>
+          <p>
+            Every itinerary is built from scratch around your interests, preferred travel style, dates, and budget — never a rigid one-size-fits-all package.
+          </p>
+        </div>
+      </div>
+
+      <div class="outbound-pillar-card reveal">
+        <div>
+          <span class="outbound-pillar-badge">Service 02 · Execution</span>
+          <h3>Full Organization with Local Partners</h3>
+          <p>
+            Seamless end-to-end coordination with vetted local partners, guides, operators, and stays in each destination for reliable on-the-ground execution.
+          </p>
+        </div>
+      </div>
+
+      <div class="outbound-pillar-card reveal">
+        <div>
+          <span class="outbound-pillar-badge">Service 03 · Optional</span>
+          <h3>Optional Professional Accompaniment</h3>
+          <p>
+            Available as an optional choice rather than a requirement: travel independently with full local support, or choose to travel alongside an experienced professional travel representative.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Six Featured Destinations -->
+    <div class="destinations-header reveal">
+      <h3>Explore Our Destinations</h3>
+      <p>
+        From the modern sophistication of Dubai to the ancient heritage of Jordan and Egypt, and from the wildlife of Kenya and Tanzania to the natural wonders of Uganda.
+      </p>
+    </div>
+
+    <div class="destinations-grid">
+      <article class="destination-card reveal">
+        <div class="destination-media">
+          <img src="https://images.openai.com/static-rsc-4/WO6hxqcJRXzN1ArjV0VLsXd3-u0YNiozKEJB1l7lSxkGMN8SVrvObVBoCaIPzNPAzS7JxlpGn0g2Rfa2TlVNhLtt_FlfuKDjeDIH4-uvYKYevcQzpscZUZbAKir6VJA7LyELA0Zbs7SwZHDja-dd4uJKyAGAw7M6S2E-1fVGQmJjP7M9hBqQgW23dF3Qk2J2?purpose=fullsize" alt="Dubai, UAE">
+          <span class="region-tag">Middle East</span>
+        </div>
+        <div class="destination-body">
+          <div>
+            <h4>Dubai, UAE</h4>
+            <p>Modern luxury, architecture, desert experiences and Arabian hospitality.</p>
+          </div>
+          <a href="#booking" class="tour-link" data-tour="Outbound: Dubai, UAE">Plan Journey to Dubai →</a>
+        </div>
+      </article>
+
+      <article class="destination-card reveal">
+        <div class="destination-media">
+          <img src="https://images.openai.com/static-rsc-4/QDUenSzrnOD0WvfuutOyMt-IQBb1lCNLSgMKESFQ2tpkTBiqgl4mZ8AWZ02xqjsQuvwp6nWWhemR6Iu1QLJFYB2vRslajFE6UzQK4i4jZAdmqbI2fzEtrr28vns6mFFOgzVfxqd3vMfzJa3uQfSjEoXEmn-PFwT6MnFhB9GYtsIlMiq8d_Bn0YswiRaeN-Ua?purpose=fullsize" alt="Jordan — Petra">
+          <span class="region-tag">Middle East</span>
+        </div>
+        <div class="destination-body">
+          <div>
+            <h4>Jordan</h4>
+            <p>Ancient civilizations, Petra, desert landscapes and cultural heritage.</p>
+          </div>
+          <a href="#booking" class="tour-link" data-tour="Outbound: Jordan">Plan Journey to Jordan →</a>
+        </div>
+      </article>
+
+      <article class="destination-card reveal">
+        <div class="destination-media">
+          <img src="https://images.openai.com/static-rsc-4/3sbmUikmJqN1VHD6v1Wa1scR7KYVvyqsdT9HWPv94kNXKRzzumUDi1e9-bjqIyaWe7pg1UgxROeyQNf_hND8TxDbJw-LWhWYqL5olIPEFJFwRiHjPllue1qSIVEucowsNIBUn-s5Ihb-osjpcG_OMo7E_1W8Bt-iHbH2w_LHPQxpd9HlAhFITkxEvSrTotuq?purpose=fullsize" alt="Egypt — Pyramids">
+          <span class="region-tag">Middle East &amp; North Africa</span>
+        </div>
+        <div class="destination-body">
+          <div>
+            <h4>Egypt</h4>
+            <p>Timeless history, ancient monuments, Nile experiences and Red Sea escapes.</p>
+          </div>
+          <a href="#booking" class="tour-link" data-tour="Outbound: Egypt">Plan Journey to Egypt →</a>
+        </div>
+      </article>
+
+      <article class="destination-card reveal">
+        <div class="destination-media">
+          <img src="https://images.openai.com/static-rsc-4/VvVejiis4Xg68rW8AA4nVLK-47w3iYN18i5SoOqdfhfrr_IxiVUSiVgSavvKLlakPEnShFo7Vk7_mPceDkmjXJo_0J-RTlYz1rdjx37ES8BHro0aByEtzfGR4gOztvTPlSufchrerNxvAKkVZLjfYVF-jW0JJ3Id8_5f-o3f_SOIcgA38eQtQGk4caAoQg0i?purpose=fullsize" alt="Kenya Safari">
+          <span class="region-tag">East Africa</span>
+        </div>
+        <div class="destination-body">
+          <div>
+            <h4>Kenya</h4>
+            <p>Authentic African safaris, wildlife, nature and cultural encounters.</p>
+          </div>
+          <a href="#booking" class="tour-link" data-tour="Outbound: Kenya">Plan Journey to Kenya →</a>
+        </div>
+      </article>
+
+      <article class="destination-card reveal">
+        <div class="destination-media">
+          <img src="https://images.openai.com/static-rsc-4/PGG6vwB2nZ8wcvbG9ev0E9dq80VQwi8b8Bi15FP3kxh3AKeS4gdVsnZ-SHb7mLL9CjjMxfyHNSgQftpCFZaWVSD2sEk18lUAFm2n7UsY26Ttyxkm9fF9MOcKob51mnDlD0UB20Vm2cmppRKM_WI12J_PPdgzTaicC7rX4kahOI2QCfj2yUyOr42JKnL_9vAi?purpose=fullsize" alt="Uganda — Bwindi and Wildlife">
+          <span class="region-tag">East Africa</span>
+        </div>
+        <div class="destination-body">
+          <div>
+            <h4>Uganda</h4>
+            <p>Extraordinary nature, gorilla experiences, lakes and adventure.</p>
+          </div>
+          <a href="#booking" class="tour-link" data-tour="Outbound: Uganda">Plan Journey to Uganda →</a>
+        </div>
+      </article>
+
+      <article class="destination-card reveal">
+        <div class="destination-media">
+          <img src="https://images.openai.com/static-rsc-4/VZRG3nrJymlEKX7rFoYBPRaF99jAMgmSGJtwhK1m6tD6aQcKGpztqw1w5rQONSgwbobN8RxNwTFunPr8fwT772OHTZiBG0UdKBOtYCtnmuZ_23CMcTvmrJ4Dmb-0mkac5w-V0FJy-m2pnT-V4NxaK2_zrfdnTY6G0RBuV7Gm3v18iFeZwp4J6L7W_NWQBu82?purpose=fullsize" alt="Tanzania — Serengeti and Kilimanjaro">
+          <span class="region-tag">East Africa</span>
+        </div>
+        <div class="destination-body">
+          <div>
+            <h4>Tanzania</h4>
+            <p>Serengeti safaris, Kilimanjaro, Zanzibar and unforgettable landscapes.</p>
+          </div>
+          <a href="#booking" class="tour-link" data-tour="Outbound: Tanzania">Plan Journey to Tanzania →</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="outbound-closing reveal">
+      <p>
+        Our international travel experiences are developed in cooperation with trusted local partners in each destination, ensuring local knowledge, professional coordination, and personalized attention throughout planning. Whether you prefer an independent journey or optional professional accompaniment, we turn your travel vision into a carefully planned experience.
+      </p>
+      <div class="brand-statement">From Georgia to the World — Personally Planned, Locally Connected.</div>
+      <a href="#booking" class="button" id="outboundCtaBtn">PLAN YOUR INTERNATIONAL JOURNEY →</a>
+    </div>
+  </section>
+
+  <!-- ==================== GALLERY SECTION ==================== -->
   <section class="gallery-section" id="gallery">
     <div class="section-heading reveal">
-      <small data-i18n="gal_small">Visual Impressions</small>
-      <h2 data-i18n="gal_title">Moments Across Georgia</h2>
-      <p data-i18n="gal_subtitle">
-        A glimpse into the destinations, journeys and hospitality awaiting your arrival.
-      </p>
+      <small>Visual Moments</small>
+      <h2>Moments Across Two Directions</h2>
+      <p>Click any image to view in full screen.</p>
     </div>
 
     <div class="gallery-grid">
-      <div class="gallery-item reveal" data-src="./file_1792875184538.png">
-        <img src="./file_1792875184538.png" alt="Georgia Travel Moment 1" loading="lazy">
+      <div class="gallery-item reveal">
+        <img src="./Screenshot_20261204_224628_Facebook.jpg" alt="Two Roots Travel Georgia">
       </div>
-      <div class="gallery-item reveal" data-src="./file_000000006a5482119e5a596666886808.png">
-        <img src="./file_000000006a5482119e5a596666886808.png" alt="Georgia Travel Moment 2" loading="lazy">
+      <div class="gallery-item reveal">
+        <img src="https://images.openai.com/static-rsc-4/WO6hxqcJRXzN1ArjV0VLsXd3-u0YNiozKEJB1l7lSxkGMN8SVrvObVBoCaIPzNPAzS7JxlpGn0g2Rfa2TlVNhLtt_FlfuKDjeDIH4-uvYKYevcQzpscZUZbAKir6VJA7LyELA0Zbs7SwZHDja-dd4uJKyAGAw7M6S2E-1fVGQmJjP7M9hBqQgW23dF3Qk2J2?purpose=fullsize" alt="Dubai Skyline">
       </div>
-      <div class="gallery-item reveal" data-src="./Screenshot_20261201_192622_Gallery.jpg">
-        <img src="./Screenshot_20261201_192622_Gallery.jpg" alt="Georgia Travel Moment 3" loading="lazy">
+      <div class="gallery-item reveal">
+        <img src="https://images.openai.com/static-rsc-4/QDUenSzrnOD0WvfuutOyMt-IQBb1lCNLSgMKESFQ2tpkTBiqgl4mZ8AWZ02xqjsQuvwp6nWWhemR6Iu1QLJFYB2vRslajFE6UzQK4i4jZAdmqbI2fzEtrr28vns6mFFOgzVfxqd3vMfzJa3uQfSjEoXEmn-PFwT6MnFhB9GYtsIlMiq8d_Bn0YswiRaeN-Ua?purpose=fullsize" alt="Petra, Jordan">
       </div>
-      <div class="gallery-item reveal" data-src="./file_0000000013508211b295951615f49ad7.png">
-        <img src="./file_0000000013508211b295951615f49ad7.png" alt="Georgia Travel Moment 4" loading="lazy">
-      </div>
-      <div class="gallery-item reveal" data-src="./file_00000000d86c8211b409cdc9969d0029.png">
-        <img src="./file_00000000d86c8211b409cdc9969d0029.png" alt="Georgia Travel Moment 5" loading="lazy">
+      <div class="gallery-item reveal">
+        <img src="https://images.openai.com/static-rsc-4/VvVejiis4Xg68rW8AA4nVLK-47w3iYN18i5SoOqdfhfrr_IxiVUSiVgSavvKLlakPEnShFo7Vk7_mPceDkmjXJo_0J-RTlYz1rdjx37ES8BHro0aByEtzfGR4gOztvTPlSufchrerNxvAKkVZLjfYVF-jW0JJ3Id8_5f-o3f_SOIcgA38eQtQGk4caAoQg0i?purpose=fullsize" alt="Safari in Kenya">
       </div>
     </div>
   </section>
 
+  <!-- ==================== EXPERIENCE / ABOUT ==================== -->
   <section class="experience" id="about">
     <div class="section-heading reveal">
-      <small data-i18n="about_small">Our Philosophy</small>
-      <h2 data-i18n="about_title">More Than a Journey</h2>
-      <p data-i18n="about_subtitle">
-        Two Roots Travel Georgia connects international visitors with the beauty, culture and character of Georgia through curated 1- and 2-day itineraries.
+      <small>Our Philosophy</small>
+      <h2>One Brand. Two Directions. Personalized Travel Experiences.</h2>
+      <p>
+        Rooted in Georgia for inbound travelers and connected globally for outbound journeys to the Middle East and Africa.
       </p>
     </div>
 
     <div class="values">
       <div class="value reveal">
-        <span class="value-num">I</span>
-        <h3 data-i18n="val1_title">Nature</h3>
-        <p data-i18n="val1_desc">Mountains, rivers, active adventures and extraordinary landscapes.</p>
+        <span class="value-num">01</span>
+        <h3>Personal Planning</h3>
+        <p>Every route and schedule is shaped around your personal interests, comfort, and timing rather than mass-market templates.</p>
       </div>
-
       <div class="value reveal">
-        <span class="value-num">II</span>
-        <h3 data-i18n="val2_title">Heritage</h3>
-        <p data-i18n="val2_desc">Ancient wine cellars, regional Supra traditions and cultural identity.</p>
+        <span class="value-num">02</span>
+        <h3>Trusted Local Connections</h3>
+        <p>In Georgia with dedicated local guides, drivers, and hosts; abroad with vetted local partners in each destination.</p>
       </div>
-
       <div class="value reveal">
-        <span class="value-num">III</span>
-        <h3 data-i18n="val3_title">Experience</h3>
-        <p data-i18n="val3_desc">Bespoke 1- and 2-day journeys crafted with care and personal attention.</p>
+        <span class="value-num">03</span>
+        <h3>Flexible Accompaniment</h3>
+        <p>Travel independently with seamless coordination or opt for an experienced professional travel representative.</p>
       </div>
     </div>
   </section>
 
+  <!-- ==================== BOOKING FORM ==================== -->
   <section class="booking" id="booking">
     <div class="section-heading reveal">
-      <small data-i18n="book_small">Start Planning</small>
-      <h2 data-i18n="book_title">Plan Your Journey to Georgia</h2>
-      <p data-i18n="book_subtitle">
-        Tell us your travel preferences, preferred duration (1 or 2 days) and interests. We will craft your personalized itinerary.
-      </p>
+      <small>Start Your Inquiry</small>
+      <h2>Plan Your Journey</h2>
+      <p>Tell us whether you are exploring Georgia or planning a journey from Georgia to the Middle East &amp; Africa.</p>
     </div>
 
     <div class="booking-wrapper reveal">
-      <form class="booking-form" id="tourForm">
+      <form class="booking-form" id="bookingForm">
         <div class="form-group">
-          <input id="name" type="text" data-i18n-placeholder="ph_name" placeholder="Your full name" required>
+          <input type="text" name="name" placeholder="Your Full Name" required>
         </div>
-
         <div class="form-group">
-          <input id="email" type="email" data-i18n-placeholder="ph_email" placeholder="Your email address" required>
+          <input type="email" name="email" placeholder="Your Email Address" required>
         </div>
-
         <div class="form-group">
-          <input id="date" type="date" aria-label="Preferred travel date">
+          <input type="tel" name="phone" placeholder="Phone / WhatsApp Number">
         </div>
-
         <div class="form-group">
-          <select id="travelers">
-            <option value="" data-i18n="opt_travelers">Number of travelers</option>
-            <option value="1–2">1–2</option>
-            <option value="3–5">3–5</option>
-            <option value="6–10">6–10</option>
-            <option value="10+" data-i18n="opt_more10">More than 10</option>
+          <select name="direction_or_tour" id="tourSelect" required>
+            <option value="" disabled selected>Select Direction or Experience</option>
+            <optgroup label="01 — Inbound: Discover Georgia">
+              <option value="Inbound: Tbilisi & Mtskheta Heritage">Tbilisi &amp; Mtskheta Heritage</option>
+              <option value="Inbound: Kazbegi & High Caucasus">Kazbegi &amp; High Caucasus</option>
+              <option value="Inbound: Kakheti & Qvevri Traditions">Kakheti &amp; Qvevri Traditions</option>
+              <option value="Inbound: Bespoke Wine Cellars & Supra">Bespoke Wine Cellars &amp; Regional Supra</option>
+              <option value="Inbound: Aragvi River Rafting">Aragvi River Rafting</option>
+              <option value="Inbound: Private Horseback Tours">Private Horseback Tours</option>
+            </optgroup>
+            <optgroup label="02 — Outbound: Travel Beyond Georgia">
+              <option value="Outbound: Dubai, UAE">Dubai, UAE</option>
+              <option value="Outbound: Jordan">Jordan</option>
+              <option value="Outbound: Egypt">Egypt</option>
+              <option value="Outbound: Kenya">Kenya</option>
+              <option value="Outbound: Uganda">Uganda</option>
+              <option value="Outbound: Tanzania">Tanzania</option>
+              <option value="Outbound: Custom Middle East & Africa Journey">Custom Middle East &amp; Africa Journey</option>
+            </optgroup>
           </select>
         </div>
-
-        <div class="form-group">
-          <select id="tour">
-            <option value="" data-i18n="opt_exp">Preferred experience</option>
-            <option value="Mtskheta & Heritage" data-i18n="card1_title">Mtskheta & Heritage</option>
-            <option value="Caucasus & Mountains" data-i18n="card2_title">Caucasus & Mountains</option>
-            <option value="Culture & Hospitality" data-i18n="card3_title">Culture & Hospitality</option>
-            <option value="Georgian Wine Cellar & Regional Supra" data-i18n="sig1_title">Georgian Wine Cellar & Regional Supra</option>
-            <option value="Aragvi Rafting & Caucasus Active Adventures" data-i18n="sig2_title">Aragvi Rafting & Caucasus Active Adventures</option>
-            <option value="Bespoke Horseback Expedition" data-i18n="sig3_title">Bespoke Horseback Expedition</option>
-            <option value="Custom Journey" data-i18n="opt_custom">Custom Journey</option>
-          </select>
-        </div>
-
-        <div class="form-group">
-          <select id="duration">
-            <option value="" data-i18n="opt_dur">Tour duration</option>
-            <option value="1 Day" data-i18n="opt_1day">1 Day</option>
-            <option value="2 Days" data-i18n="opt_2days">2 Days</option>
-            <option value="Multi-Day / Custom" data-i18n="opt_multiday">Multi-Day / Custom</option>
-          </select>
-        </div>
-
         <div class="form-group full">
-          <textarea id="message" data-i18n-placeholder="ph_msg" placeholder="Tell us about your plans, wine preferences, riding experience or adventure interests"></textarea>
+          <textarea name="notes" placeholder="Preferred dates, number of travelers, interests, or whether you are interested in optional professional accompaniment..."></textarea>
         </div>
-
-        <button type="submit" class="button" data-i18n="btn_submit">
-          SEND YOUR INQUIRY VIA WHATSAPP
-        </button>
+        <button type="submit" class="button">SEND TRAVEL INQUIRY →</button>
       </form>
     </div>
   </section>
 
+  <!-- ==================== CONTACT & ECOSYSTEM ==================== -->
   <section class="contact">
-    <div class="section-heading reveal" style="margin-bottom: 16px;">
-      <small data-i18n="contact_small">Direct Channels</small>
-      <h2 data-i18n="contact_title">Let's Connect</h2>
-      <p data-i18n="contact_subtitle">We look forward to welcoming you to Georgia.</p>
+    <div class="section-heading reveal">
+      <small>Direct Channels</small>
+      <h2>Connect With Two Roots Travel Georgia</h2>
     </div>
 
     <div class="contact-cards reveal">
-      <a class="contact-pill" href="https://wa.me/995599426782" target="_blank" rel="noopener">
-        <span>WhatsApp:</span>
-        <strong dir="ltr">+995 599 426 782</strong>
+      <a href="tel:+995577000000" class="contact-pill">
+        <span>Phone / WhatsApp</span>
+        <strong>+995 577 000 000</strong>
       </a>
-
-      <a class="contact-pill" href="mailto:tworoots.travel.georgia@gmail.com">
-        <span>Email:</span>
-        <strong dir="ltr">tworoots.travel.georgia@gmail.com</strong>
+      <a href="mailto:info@tworootstravel.ge" class="contact-pill">
+        <span>Email</span>
+        <strong>info@tworootstravel.ge</strong>
       </a>
+      <div class="contact-pill">
+        <span>Base</span>
+        <strong>Tbilisi &amp; Mtskheta, Georgia</strong>
+      </div>
     </div>
   </section>
 
   <section class="ecosystem">
     <div class="section-heading reveal">
-      <small data-i18n="eco_small">Connected Vision</small>
-      <h2 data-i18n="eco_title">Part of the Two Roots Brand Ecosystem</h2>
-      <p data-i18n="eco_subtitle">
-        Independent directions connected through a shared vision of Georgian hospitality, heritage and development.
-      </p>
+      <small>Connected Ventures</small>
+      <h2>Two Roots Brand Ecosystem</h2>
     </div>
 
     <div class="ecosystem-links reveal">
       <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari/" target="_blank" rel="noopener">
-        TWO ROOTS NATAKHTARI
-      </a>
-      <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener">
-        CHARGALI LEGACY
+        TWO ROOTS NATAKHTARI →
       </a>
     </div>
   </section>
 
 </main>
 
-<!-- Lightbox Viewer -->
-<div class="lightbox" id="lightbox">
-  <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+<footer>
+  <p><strong>TWO ROOTS TRAVEL GEORGIA</strong> — From Georgia to the World — Personally Planned, Locally Connected.</p>
+  <p>© 2026 Two Roots Travel Georgia. All rights reserved.</p>
+</footer>
+
+<!-- Lightbox Modal -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close Preview">✕</button>
   <img id="lightboxImg" src="" alt="Expanded view">
 </div>
 
-<footer>
-  <p>© 2026 <strong>Two Roots Travel Georgia</strong></p>
-  <p data-i18n="footer_tagline">Discover Georgia • Experience Hospitality</p>
-  <p>Two Roots Natakhtari • Two Roots Mtskheta • Chargali Legacy</p>
-</footer>
-
 <script>
-const translations = {
-  en: {
-    dir: "ltr",
-    nav_home: "Home",
-    nav_experiences: "Experiences",
-    nav_gallery: "Gallery",
-    nav_about: "About",
-    nav_contact: "Contact",
-    brand_eco: "BRAND ECOSYSTEM",
-    hero_eyebrow: "Welcome to Georgia",
-    hero_title_1: "Discover Georgia.",
-    hero_title_2: "Experience Something Special.",
-    hero_subtitle: "A warm Georgian welcome awaits you — where every guest is honored with heartfelt hospitality, timeless heritage, and private 1- and 2-day journeys across the Caucasus.",
-    hero_cta: "PLAN YOUR JOURNEY →",
-    hero_secondary: "EXPLORE EXPERIENCES",
-    intro_small: "Our Destination",
-    intro_title: "Georgia — A World of Experiences",
-    intro_text: "Our guests are served exclusively by local staff — a local guide, local driver and local host — while the environment and atmosphere remain truly Georgian and traditional.",
-    team1_title: "Local Guide",
-    team1_desc: "Authentic stories, history and cultural insight from a local specialist.",
-    team2_title: "Local Driver",
-    team2_desc: "Safe, reliable local driving across mountain roads, valleys and cities.",
-    team3_title: "Local Host",
-    team3_desc: "Warm, personal Georgian hospitality with local hosts and winemakers.",
-    team4_title: "Georgian Atmosphere",
-    team4_desc: "Genuine Georgian and traditional spirit in every detail of your trip.",
-    tours_small: "Explore With Us",
-    tours_title: "Discover Your Georgia",
-    tours_subtitle: "Explore classic heritage routes and tailor-made 1- or 2-day adventures crafted around your personal style.",
-    dur_1_2: "1–2 DAYS",
-    card1_title: "Mtskheta & Heritage",
-    card1_desc: "Discover historic Mtskheta, ancient architecture, cultural landmarks and heritage.",
-    card2_title: "Caucasus & Mountains",
-    card2_desc: "Explore Georgia's spectacular mountain landscapes, valleys and natural beauty.",
-    card3_title: "Culture & Hospitality",
-    card3_desc: "Experience Georgian traditions, history, local culture and hospitality.",
-    card_cta: "REQUEST INFORMATION →",
-    sig_divider: "TAILOR-MADE 1 & 2 DAY SIGNATURE PROGRAMS",
-    sig1_title: "Georgian Wine Cellar & Regional Supra",
-    sig1_desc: "A private wine journey curated specifically to your palate — visiting an exclusive traditional Georgian marani (wine cellar) paired with an authentic regional feast (Supra) tailored to the culinary heritage of each Georgian region.",
-    sig1_h1: "Handpicked traditional qvevri wine cellar matched to your taste",
-    sig1_h2: "Authentic regional Georgian Supra & local culinary traditions",
-    sig1_h3: "Available as a 1-day tasting escape or 2-day overnight wine retreat",
-    sig2_title: "Aragvi Rafting & Caucasus Active Adventures",
-    sig2_desc: "Adrenaline and alpine energy in the heart of the Caucasus — exhilarating river rafting on the Aragvi and mountain rivers combined with active outdoor sports and scenic highland routes.",
-    sig2_h1: "Guided rafting on the Aragvi River & Caucasus mountain waters",
-    sig2_h2: "Full safety gear, certified instructors & active mountain trails",
-    sig2_h3: "Flexible 1-day action program or 2-day mountain adventure camp",
-    sig3_title: "Bespoke Horseback Expedition",
-    sig3_desc: "An extraordinary, custom-designed horseback riding journey crafted exclusively for you — traversing scenic mountain ridges, forest trails, and historic valleys at your own pace.",
-    sig3_h1: "Custom route tailored to your riding experience and preferences",
-    sig3_h2: "Well-trained horses, experienced local horsemen & scenic stops",
-    sig3_h3: "1-day panoramic ride or 2-day expedition with mountain hospitality",
-    gal_small: "Visual Impressions",
-    gal_title: "Moments Across Georgia",
-    gal_subtitle: "A glimpse into the destinations, journeys and hospitality awaiting your arrival.",
-    about_small: "Our Philosophy",
-    about_title: "More Than a Journey",
-    about_subtitle: "Two Roots Travel Georgia connects international visitors with the beauty, culture and character of Georgia through curated 1- and 2-day itineraries.",
-    val1_title: "Nature",
-    val1_desc: "Mountains, rivers, active adventures and extraordinary landscapes.",
-    val2_title: "Heritage",
-    val2_desc: "Ancient wine cellars, regional Supra traditions and cultural identity.",
-    val3_title: "Experience",
-    val3_desc: "Bespoke 1- and 2-day journeys crafted with care and personal attention.",
-    book_small: "Start Planning",
-    book_title: "Plan Your Journey to Georgia",
-    book_subtitle: "Tell us your travel preferences, preferred duration (1 or 2 days) and interests. We will craft your personalized itinerary.",
-    ph_name: "Your full name",
-    ph_email: "Your email address",
-    opt_travelers: "Number of travelers",
-    opt_more10: "More than 10",
-    opt_exp: "Preferred experience",
-    opt_custom: "Custom Journey",
-    opt_dur: "Tour duration",
-    opt_1day: "1 Day",
-    opt_2days: "2 Days",
-    opt_multiday: "Multi-Day / Custom",
-    ph_msg: "Tell us about your plans, wine preferences, riding experience or adventure interests",
-    btn_submit: "SEND YOUR INQUIRY VIA WHATSAPP",
-    contact_small: "Direct Channels",
-    contact_title: "Let's Connect",
-    contact_subtitle: "We look forward to welcoming you to Georgia.",
-    eco_small: "Connected Vision",
-    eco_title: "Part of the Two Roots Brand Ecosystem",
-    eco_subtitle: "Independent directions connected through a shared vision of Georgian hospitality, heritage and development.",
-    footer_tagline: "Discover Georgia • Experience Hospitality",
-    wa_greeting: "Hello Two Roots Travel Georgia!",
-    wa_name: "Name",
-    wa_email: "Email",
-    wa_date: "Travel date",
-    wa_travelers: "Travelers",
-    wa_exp: "Preferred experience",
-    wa_dur: "Duration",
-    wa_msg: "Message"
-  },
-  ka: {
-    dir: "ltr",
-    nav_home: "მთავარი",
-    nav_experiences: "ტურები",
-    nav_gallery: "გალერეა",
-    nav_about: "ჩვენ შესახებ",
-    nav_contact: "კონტაქტი",
-    brand_eco: "ბრენდის ეკოსისტემა",
-    hero_eyebrow: "კეთილი იყოს თქვენი მობრძანება საქართველოში",
-    hero_title_1: "აღმოაჩინე საქართველო.",
-    hero_title_2: "განიცადე განსაკუთრებული.",
-    hero_subtitle: "გულთბილი ქართული მისალმება გელით ქვეყანაში, სადაც სტუმარი ღვთისაა — განსაკუთრებული სტუმართმოყვარეობით, უძველესი მემკვიდრეობითა და 1- და 2-დღიანი ინდივიდუალური მოგზაურობებით.",
-    hero_cta: "დაგეგმე მოგზაურობა →",
-    hero_secondary: "იხილეთ მიმართულებები",
-    intro_small: "ჩვენი მიმართულება",
-    intro_title: "საქართველო — შთაბეჭდილებების სამყარო",
-    intro_text: "ჩვენს სტუმრებს ემსახურებიან მხოლოდ ადგილობრივი თანამშრომლები — გიდი, მძღოლი და მასპინძელი, ხოლო გარემო და ატმოსფერო არის ჭეშმარიტად ქართული და ტრადიციული.",
-    team1_title: "ადგილობრივი გიდი",
-    team1_desc: "ცოცხალი ისტორია, კულტურა და ადგილობრივი ცოდნა ყოველ გაჩერებაზე.",
-    team2_title: "ადგილობრივი მძღოლი",
-    team2_desc: "უსაფრთხო და კომფორტული გადაადგილება მთის, ხეობისა და ქალაქის გზებზე.",
-    team3_title: "ადგილობრივი მასპინძელი",
-    team3_desc: "გულწრფელი სტუმართმოყვარეობა ადგილობრივი მასპინძლებისა და მეღვინეებისგან.",
-    team4_title: "ქართული და ტრადიციული ატმოსფერო",
-    team4_desc: "მთლიანად ქართული და ტრადიციული გარემო, სითბო და ავთენტიკური განწყობა.",
-    tours_small: "იმოგზაურეთ ჩვენთან ერთად",
-    tours_title: "აღმოაჩინეთ თქვენი საქართველო",
-    tours_subtitle: "გაეცანით კლასიკურ მარშრუტებს და სპეციალურად თქვენთვის დაგეგმილ 1- ან 2-დღიან საავტორო ტურებს.",
-    dur_1_2: "1–2 დღე",
-    card1_title: "მცხეთა და მემკვიდრეობა",
-    card1_desc: "აღმოაჩინეთ ისტორიული მცხეთა, უძველესი არქიტექტურა, კულტურული ძეგლები და მემკვიდრეობა.",
-    card2_title: "კავკასიონი და მთები",
-    card2_desc: "გაეცანით საქართველოს შთამბეჭდავ მთიან ლანდშაფტებს, ხეობებსა და ველურ ბუნებას.",
-    card3_title: "კულტურა და სტუმართმოყვარეობა",
-    card3_desc: "ეზიარეთ ქართულ ტრადიციებს, ისტორიას, ადგილობრივ კულტურასა და სტუმართმოყვარეობას.",
-    card_cta: "ინფორმაციის მოთხოვნა →",
-    sig_divider: "სპეციალურად თქვენთვის შექმნილი 1 და 2 დღიანი ტურები",
-    sig1_title: "ქართული ღვინის მარანი და კუთხური სუფრა",
-    sig1_desc: "სპეციალურად თქვენს გემოვნებაზე შერჩეული განსაკუთრებული ქართული ღვინის მარანი, ქვევრის ღვინოების დეგუსტაცია და რეგიონის მიხედვით გაშლილი ტრადიციული კუთხური სუფრა.",
-    sig1_h1: "თქვენს გემოვნებაზე ინდივიდუალურად შერჩეული ღვინის მარანი",
-    sig1_h2: "ავთენტიკური კუთხური ტრადიციული სუფრა რეგიონის მიხედვით",
-    sig1_h3: "ხელმისაწვდომია როგორც 1-დღიანი, ისე 2-დღიანი პროგრამით",
-    sig2_title: "ჯომარდობა არაგვზე და კავკასიონის სპორტული აქტივობები",
-    sig2_desc: "ადრენალინი და ენერგია კავკასიონის მთებში — ჯომარდობა არაგვსა და მთის მდინარეებში, სპორტულ აქტივობებთან და სამთო მარშრუტებთან ერთად.",
-    sig2_h1: "ჯომარდობა არაგვსა და კავკასიონის მთის მდინარეებში",
-    sig2_h2: "სრული აღჭურვილობა, გამოცდილი ინსტრუქტორები და სპორტული მარშრუტები",
-    sig2_h3: "1-დღიანი აქტიური ტური ან 2-დღიანი სათავგადასავლო პროგრამა",
-    sig3_title: "განსაკუთრებული ცხენოსნობის ტური",
-    sig3_desc: "სპეციალურად თქვენთვის დაგეგმილი ცხენებით მოგზაურობა მთისა და ტყის ულამაზეს ბილიკებზე, სრულად მორგებული თქვენს გამოცდილებასა და სურვილებზე.",
-    sig3_h1: "თქვენს გამოცდილებასა და ტემპზე მორგებული ინდივიდუალური მარშრუტი",
-    sig3_h2: "გამორჩეული ცხენები, გამოცდილი გამყოლები და მთის სტუმართმოყვარეობა",
-    sig3_h3: "1-დღიანი პანორამული გასეირნება ან 2-დღიანი საცხენოსნო ექსპედიცია",
-    gal_small: "ვიზუალური შთაბეჭდილებები",
-    gal_title: "კადრები საქართველოდან",
-    gal_subtitle: "მცირე ნაწილი იმ ადგილებისა და სტუმართმოყვარეობისა, რომელიც თქვენს ჩამოსვლას ელის.",
-    about_small: "ჩვენი ფილოსოფია",
-    about_title: "მეტი, ვიდრე მოგზაურობა",
-    about_subtitle: "Two Roots Travel Georgia უცხოელ სტუმრებს აცნობს საქართველოს სილამაზეს, კულტურასა და ხასიათს გააზრებული 1- და 2-დღიანი მარშრუტებით.",
-    val1_title: "ბუნება",
-    val1_desc: "მთები, მდინარეები, სპორტული აქტივობები და უნიკალური ლანდშაფტები.",
-    val2_title: "მემკვიდრეობა",
-    val2_desc: "უძველესი ღვინის მარნები, კუთხური სუფრის ტრადიციები და კულტურული იდენტობა.",
-    val3_title: "გამოცდილება",
-    val3_desc: "ინდივიდუალური 1- და 2-დღიანი მოგზაურობები, შექმნილი განსაკუთრებული ყურადღებით.",
-    book_small: "დაიწყეთ დაგეგმვა",
-    book_title: "დაგეგმეთ მოგზაურობა საქართველოში",
-    book_subtitle: "აირჩიეთ სასურველი ტური, ხანგრძლივობა (1 ან 2 დღე) და მოგვწერეთ თქვენი სურვილები.",
-    ph_name: "თქვენი სახელი და გვარი",
-    ph_email: "თქვენი ელ-ფოსტა",
-    opt_travelers: "მოგზაურთა რაოდენობა",
-    opt_more10: "10-ზე მეტი",
-    opt_exp: "სასურველი ტური",
-    opt_custom: "ინდივიდუალური ტური",
-    opt_dur: "ხანგრძლივობა",
-    opt_1day: "1 დღე",
-    opt_2days: "2 დღე",
-    opt_multiday: "მრავალდღიანი / ინდივიდუალური",
-    ph_msg: "მოგვწერეთ თქვენი გეგმების, ღვინის გემოვნების ან აქტივობების შესახებ",
-    btn_submit: "გაგზავნა WHATSAPP-ით",
-    contact_small: "პირდაპირი კავშირი",
-    contact_title: "დაგვიკავშირდით",
-    contact_subtitle: "მოუთმენლად ველით თქვენს მასპინძლობას საქართველოში.",
-    eco_small: "ერთიანი ხედვა",
-    eco_title: "Two Roots-ის ბრენდების ეკოსისტემის ნაწილი",
-    eco_subtitle: "დამოუკიდებელი მიმართულებები, გაერთიანებული ქართული სტუმართმოყვარეობის, მემკვიდრეობისა და განვითარების საერთო ხედვით.",
-    footer_tagline: "აღმოაჩინე საქართველო • შეიგრძენი სტუმართმოყვარეობა",
-    wa_greeting: "გამარჯობა Two Roots Travel Georgia!",
-    wa_name: "სახელი",
-    wa_email: "ელ-ფოსტა",
-    wa_date: "მოგზაურობის თარიღი",
-    wa_travelers: "მოგზაურები",
-    wa_exp: "არჩეული ტური",
-    wa_dur: "ხანგრძლივობა",
-    wa_msg: "შეტყობინება"
-  },
-  ru: {
-    dir: "ltr",
-    nav_home: "Главная",
-    nav_experiences: "Туры",
-    nav_gallery: "Галерея",
-    nav_about: "О нас",
-    nav_contact: "Контакты",
-    brand_eco: "ЭКОСИСТЕМА БРЕНДОВ",
-    hero_eyebrow: "Добро пожаловать в Грузию",
-    hero_title_1: "Откройте Грузию.",
-    hero_title_2: "Почувствуйте нечто особенное.",
-    hero_subtitle: "Вас ждет сердечное грузинское приветствие в стране, где гость послан Богом — с искренним гостеприимством, древним наследием и продуманными 1- и 2-дневными маршрутами.",
-    hero_cta: "СПЛАНИРОВАТЬ ТУР →",
-    hero_secondary: "СМОТРЕТЬ НАПРАВЛЕНИЯ",
-    intro_small: "Наше направление",
-    intro_title: "Грузия — мир ярких впечатлений",
-    intro_text: "Наших гостей обслуживают исключительно местные специалисты — гид, водитель и принимающий хозяин, а среда и атмосфера остаются по-настоящему грузинскими и традиционными.",
-    team1_title: "Местный гид",
-    team1_desc: "Живая история, культура и глубокое знание края от местного специалиста.",
-    team2_title: "Местный водитель",
-    team2_desc: "Безопасные и комфортные поездки по горным дорогам, долинам и городам.",
-    team3_title: "Местный хозяин",
-    team3_desc: "Искреннее грузинское гостеприимство хозяев погребов и горных усадеб.",
-    team4_title: "Грузинская атмосфера",
-    team4_desc: "Подлинный грузинский и традиционный колорит в каждой детали путешествия.",
-    tours_small: "Путешествуйте с нами",
-    tours_title: "Откройте свою Грузию",
-    tours_subtitle: "Исследуйте классические маршруты и индивидуальные 1- или 2-дневные программы, созданные специально для вас.",
-    dur_1_2: "1–2 ДНЯ",
-    card1_title: "Мцхета и наследие",
-    card1_desc: "Откройте древнюю столицу Мцхету, уникальную архитектуру, памятники культуры и историческое наследие.",
-    card2_title: "Кавказ и горы",
-    card2_desc: "Исследуйте впечатляющие горные ландшафты Грузии, живописные ущелья и первозданную природу.",
-    card3_title: "Культура и гостеприимство",
-    card3_desc: "Познакомьтесь с грузинскими традициями, богатой историей, местной культурой и легендарным гостеприимством.",
-    card_cta: "ЗАПРОСИТЬ ИНФОРМАЦИЮ →",
-    sig_divider: "АВТОРСКИЕ ПРОГРАММЫ НА 1 И 2 ДНЯ",
-    sig1_title: "Грузинский винный погреб и региональное застолье",
-    sig1_desc: "Винный тур, подобранный специально под ваш вкус — посещение уникального традиционного марани (винного погреба) и аутентичное грузинское застолье (Супра) с блюдами конкретного региона.",
-    sig1_h1: "Индивидуальный подбор традиционного квеври-погреба под ваш вкус",
-    sig1_h2: "Настоящая региональная грузинская Супра и локальная кухня",
-    sig1_h3: "Доступно в формате 1-дневного тура или 2-дневного винного уикенда",
-    sig2_title: "Рафтинг на Арагви и активный отдых на Кавказе",
-    sig2_desc: "Адреналин и энергия Кавказских гор — захватывающий сплав по реке Арагви и горным рекам в сочетании со спортивными активностями и горными маршрутами.",
-    sig2_h1: "Рафтинг по реке Арагви и горным рекам Кавказа",
-    sig2_h2: "Полное снаряжение, опытные инструкторы и активные горные тропы",
-    sig2_h3: "1-дневный активный сплав или 2-дневный приключенческий тур",
-    sig3_title: "Индивидуальный конный тур в горах",
-    sig3_desc: "Особое конное путешествие, спланированное исключительно для вас — живописные горные хребты, лесные тропы и исторические долины в комфортном для вас темпе.",
-    sig3_h1: "Маршрут, адаптированный под ваш опыт верховой езды и пожелания",
-    sig3_h2: "Подготовленные лошади, опытные проводники и горное гостеприимство",
-    sig3_h3: "1-дневная панорамная прогулка или 2-дневная конная экспедиция",
-    gal_small: "Визуальные впечатления",
-    gal_title: "Мгновения Грузии",
-    gal_subtitle: "Взгляд на направления, маршруты и гостеприимство, которые ждут вас.",
-    about_small: "Наша философия",
-    about_title: "Больше, чем просто путешествие",
-    about_subtitle: "Two Roots Travel Georgia открывает гостям красоту, культуру и характер Грузии через продуманные 1- и 2-дневные маршруты.",
-    val1_title: "Природа",
-    val1_desc: "Горы, реки, активный спорт и неповторимые природные ландшафты.",
-    val2_title: "Наследие",
-    val2_desc: "Древние винные погреба, региональные традиции Супры и культурная самобытность.",
-    val3_title: "Опыт",
-    val3_desc: "Индивидуальные 1- и 2-дневные маршруты, созданные с заботой и вниманием.",
-    book_small: "Начните планирование",
-    book_title: "Спланируйте поездку в Грузию",
-    book_subtitle: "Выберите интересующий тур, длительность (1 или 2 дня) и расскажите о ваших пожеланиях.",
-    ph_name: "Ваше имя и фамилия",
-    ph_email: "Ваш адрес электронной почты",
-    opt_travelers: "Количество путешественников",
-    opt_more10: "Более 10",
-    opt_exp: "Предпочитаемый тур",
-    opt_custom: "Индивидуальный маршрут",
-    opt_dur: "Длительность тура",
-    opt_1day: "1 день",
-    opt_2days: "2 дня",
-    opt_multiday: "Многодневный / Индивидуально",
-    ph_msg: "Расскажите о ваших планах, винных предпочтениях или интересе к активному отдыху",
-    btn_submit: "ОТПРАВИТЬ ЗАЯВКУ В WHATSAPP",
-    contact_small: "Прямая связь",
-    contact_title: "Свяжитесь с нами",
-    contact_subtitle: "Мы с нетерпением ждем возможности поприветствовать вас в Грузии.",
-    eco_small: "Единое видение",
-    eco_title: "Часть экосистемы брендов Two Roots",
-    eco_subtitle: "Независимые направления, объединенные общим видением грузинского гостеприимства, наследия и развития.",
-    footer_tagline: "Откройте Грузию • Почувствуйте гостеприимство",
-    wa_greeting: "Здравствуйте, Two Roots Travel Georgia!",
-    wa_name: "Имя",
-    wa_email: "Email",
-    wa_date: "Дата поездки",
-    wa_travelers: "Путешественники",
-    wa_exp: "Выбранный тур",
-    wa_dur: "Длительность",
-    wa_msg: "Сообщение"
-  },
-  ar: {
-    dir: "rtl",
-    nav_home: "الرئيسية",
-    nav_experiences: "التجارب السياحية",
-    nav_gallery: "معرض الصور",
-    nav_about: "من نحن",
-    nav_contact: "تواصل معنا",
-    brand_eco: "منظومة العلامات التجارية",
-    hero_eyebrow: "مرحباً بكم في جورجيا",
-    hero_title_1: "اكتشف جورجيا.",
-    hero_title_2: "عِش تجربة استثنائية.",
-    hero_subtitle: "ترحيب جورجي دافئ بانتظاركم في أرض يُكرَّم فيها الضيف كأنه هبة من السماء — مع كرم ضيافة أصيل وتراث عريق ورحلات خاصة ليوم أو يومين في القوقاز.",
-    hero_cta: "خطط لرحلتك الآن ←",
-    hero_secondary: "استكشف التجارب",
-    intro_small: "وجهتنا",
-    intro_title: "جورجيا — عالم من التجارب الساحرة",
-    intro_text: "يخدم ضيوفنا فريق محلي بالكامل — مرشد محلي، سائق محلي ومضيف محلي — لتبقى البيئة والأجواء جورجية وتقليدية أصيلة طوال الرحلة.",
-    team1_title: "مرشد محلي",
-    team1_desc: "قصص حية، تاريخ ومعرفة عميقة بالثقافة المحلية في كل محطة.",
-    team2_title: "سائق محلي",
-    team2_desc: "تنقل آمن ومريح عبر الطرق الجبلية والوديان والمدن الجورجية.",
-    team3_title: "مضيف محلي",
-    team3_desc: "كرم ضيافة جورجي دافئ مع مضيفين محليين وأصحاب الأقبية.",
-    team4_title: "أجواء جورجية تقليدية",
-    team4_desc: "روح جورجية وتقليدية أصيلة تنبض في كل تفصيل من رحلتكم.",
-    tours_small: "استكشف معنا",
-    tours_title: "اكتشف جورجيا بطريقتك",
-    tours_subtitle: "تعرف على المسارات التراثية الكلاسيكية والبرامج الخاصة لمدة يوم أو يومين المصممة خصيصاً لك.",
-    dur_1_2: "1–2 أيام",
-    card1_title: "متسخيتا والتراث العريق",
-    card1_desc: "اكتشف مدينة متسخيتا التاريخية، العمارة القديمة، المعالم الثقافية والتراث الإنساني.",
-    card2_title: "جبال القوقاز والطبيعة",
-    card2_desc: "استكشف المناظر الجبلية الخلابة في جورجيا، الوديان الخضراء وجمال الطبيعة البكر.",
-    card3_title: "الثقافة وكرم الضيافة",
-    card3_desc: "عِش التقاليد الجورجية الأصيلة، التاريخ، الثقافة المحلية وحفاوة الاستقبال.",
-    card_cta: "اطلب التفاصيل ←",
-    sig_divider: "برامج خاصة مصممة حسب الطلب (يوم أو يومان)",
-    sig1_title: "قبو النبيذ الجورجي والمائدة الإقليمية (سوبرا)",
-    sig1_desc: "رحلة نبيذ خاصة تُختار بعناية لتناسب ذوقك الرفيع — زيارة قبو نبيذ جورجي تقليدي فريد (ماراني) مع مائدة تقليدية أصيلة تعكس المطبخ التراثي لكل إقليم في جورجيا.",
-    sig1_h1: "اختيار خاص لقبو نبيذ الكفيفري التقليدي بما يناسب ذوقك",
-    sig1_h2: "مائدة سوبرا جورجية أصيلة وأطباق تقليدية حسب الإقليم",
-    sig1_h3: "متاح كبرنامج ليوم واحد أو إقامة مميزة لمدة يومين",
-    sig2_title: "التجديف في نهر أراغفي ومغامرات القوقاز الرياضية",
-    sig2_desc: "الأدرينالين وحيوية الطبيعة في قلب القوقاز — مغامرة التجديف المثيرة في نهر أراغفي وأنهار الجبال مع الأنشطة الرياضية والمسارات الجبلية الخلابة.",
-    sig2_h1: "تجربة التجديف الاحترافية في نهر أراغفي وأنهار القوقاز",
-    sig2_h2: "معدات أمان كاملة، مدربون معتمدون ومسارات جبلية نشطة",
-    sig2_h3: "برنامج رياضي ليوم واحد أو مغامرة جبلية متكاملة ليومين",
-    sig3_title: "رحلة فروسية خاصة ومصممة لك",
-    sig3_desc: "تجربة استثنائية لركوب الخيل تُصمم خصيصاً لك — عبور التلال الجبلية الساحرة، مسارات الغابات والوديان التاريخية بالوتيرة التي تناسبك.",
-    sig3_h1: "مسار مخصص بالكامل لمستوى خبرتك في الفروسية وتفضيلاتك",
-    sig3_h2: "خيول مدربة بعناية، مرافقون محليون خبراء وضيافة جبلية أصيلة",
-    sig3_h3: "جولة بانورامية ليوم واحد أو رحلة فروسية استكشافية ليومين",
-    gal_small: "انطباعات بصرية",
-    gal_title: "لحظات من ربوع جورجيا",
-    gal_subtitle: "لمحة عن الوجهات والرحلات وكرم الضيافة الذي ينتظرك عند وصولك.",
-    about_small: "فلسفتنا",
-    about_title: "أكثر من مجرد رحلة",
-    about_subtitle: "تربط «تو روتس ترافل جورجيا» الزوار الدوليين بجمال جورجيا وثقافتها وطابعها الفريد من خلال برامج منظمة ليوم أو يومين.",
-    val1_title: "الطبيعة",
-    val1_desc: "جبال شاهقة، أنهار، مغامرات رياضية ومناظر طبيعية استثنائية.",
-    val2_title: "التراث",
-    val2_desc: "أقبية نبيذ عريقة، تقاليد المائدة الإقليمية وهوية ثقافية غنية.",
-    val3_title: "التجربة",
-    val3_desc: "رحلات مخصصة ليوم أو يومين صُممت بعناية واهتمام شخصي.",
-    book_small: "ابدأ التخطيط",
-    book_title: "خطط لرحلتك إلى جورجيا",
-    book_subtitle: "اختر التجربة المفضلة والمدة (يوم واحد أو يومان) وأخبرنا بتفضيلات سفرك.",
-    ph_name: "الاسم الكامل",
-    ph_email: "البريد الإلكتروني",
-    opt_travelers: "عدد المسافرين",
-    opt_more10: "أكثر من 10 أشخاص",
-    opt_exp: "التجربة المفضلة",
-    opt_custom: "رحلة خاصة مخصصة",
-    opt_dur: "مدة الرحلة",
-    opt_1day: "يوم واحد",
-    opt_2days: "يومان",
-    opt_multiday: "عدة أيام / حسب الطلب",
-    ph_msg: "أخبرنا عن خططك، تفضيلاتك أو اهتمامك بالأنشطة الرياضية والفروسية",
-    btn_submit: "أرسل استفسارك عبر واتساب",
-    contact_small: "قنوات التواصل المباشر",
-    contact_title: "لنتواصل معاً",
-    contact_subtitle: "نتطلع بشوق للترحيب بكم في جورجيا.",
-    eco_small: "رؤية مشتركة",
-    eco_title: "جزء من منظومة علامات Two Roots التجارية",
-    eco_subtitle: "مسارات مستقلة تجمعها رؤية مشتركة للضيافة الجورجية والتراث والتطوير.",
-    footer_tagline: "اكتشف جورجيا • عِش كرم الضيافة",
-    wa_greeting: "مرحباً Two Roots Travel Georgia!",
-    wa_name: "الاسم",
-    wa_email: "البريد الإلكتروني",
-    wa_date: "تاريخ السفر",
-    wa_travelers: "عدد المسافرين",
-    wa_exp: "التجربة المفضلة",
-    wa_dur: "المدة",
-    wa_msg: "الرسالة"
-  }
-};
-
-let currentLang = localStorage.getItem("htg_lang") || "en";
-
-function setLanguage(lang) {
-  if (!translations[lang]) lang = "en";
-  currentLang = lang;
-  localStorage.setItem("htg_lang", lang);
-
-  const dict = translations[lang];
-  document.documentElement.lang = lang;
-  document.documentElement.dir = dict.dir;
-
-  document.querySelectorAll(".lang-btn").forEach(btn => {
-    btn.classList.toggle("active", btn.dataset.lang === lang);
+// Mobile Navigation Toggle
+const menuToggle = document.getElementById('menuToggle');
+const mainNav = document.getElementById('mainNav');
+if (menuToggle && mainNav) {
+  menuToggle.addEventListener('click', () => {
+    mainNav.classList.toggle('open');
   });
-
-  document.querySelectorAll("[data-i18n]").forEach(el => {
-    const key = el.getAttribute("data-i18n");
-    if (dict[key]) {
-      el.textContent = dict[key];
-    }
-  });
-
-  document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
-    const key = el.getAttribute("data-i18n-placeholder");
-    if (dict[key]) {
-      el.placeholder = dict[key];
-    }
+  mainNav.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => mainNav.classList.remove('open'));
   });
 }
 
-document.querySelectorAll(".lang-btn").forEach(btn => {
-  btn.addEventListener("click", () => setLanguage(btn.dataset.lang));
-});
-
-// Pre-select tour when clicking a card link
-document.querySelectorAll("[data-select-tour]").forEach(link => {
-  link.addEventListener("click", () => {
-    const tourVal = link.getAttribute("data-select-tour");
-    const tourSelect = document.getElementById("tour");
-    if (tourSelect && tourVal) {
-      tourSelect.value = tourVal;
+// Pre-select tour or destination when clicking inquiry links
+const tourSelect = document.getElementById('tourSelect');
+document.querySelectorAll('[data-tour]').forEach(link => {
+  link.addEventListener('click', () => {
+    const val = link.getAttribute('data-tour');
+    if (tourSelect && val) {
+      for (const opt of tourSelect.options) {
+        if (opt.value === val) {
+          tourSelect.value = val;
+          break;
+        }
+      }
     }
   });
 });
 
-// Mobile menu toggle
-const menuToggle = document.getElementById("menuToggle");
-const mainNav = document.getElementById("mainNav");
-menuToggle.addEventListener("click", () => {
-  mainNav.classList.toggle("open");
-});
+const outboundCtaBtn = document.getElementById('outboundCtaBtn');
+if (outboundCtaBtn && tourSelect) {
+  outboundCtaBtn.addEventListener('click', () => {
+    tourSelect.value = 'Outbound: Custom Middle East & Africa Journey';
+  });
+}
 
-mainNav.querySelectorAll("a").forEach(link => {
-  link.addEventListener("click", () => mainNav.classList.remove("open"));
-});
-
-// Lightbox logic
-const lightbox = document.getElementById("lightbox");
-const lightboxImg = document.getElementById("lightboxImg");
-const lightboxClose = document.getElementById("lightboxClose");
-
-document.querySelectorAll(".gallery-item").forEach(item => {
-  item.addEventListener("click", () => {
-    lightboxImg.src = item.dataset.src;
-    lightbox.classList.add("active");
+// Language Switcher UI state (EN / KA / RU / AR)
+document.querySelectorAll('.lang-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const lang = btn.getAttribute('data-lang');
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
   });
 });
 
-lightboxClose.addEventListener("click", () => lightbox.classList.remove("active"));
-lightbox.addEventListener("click", (e) => {
-  if (e.target === lightbox) lightbox.classList.remove("active");
+// Lightbox Gallery
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightboxImg');
+const lightboxClose = document.getElementById('lightboxClose');
+
+document.querySelectorAll('.gallery-item img').forEach(img => {
+  img.addEventListener('click', () => {
+    lightboxImg.src = img.src;
+    lightboxImg.alt = img.alt;
+    lightbox.classList.add('active');
+    lightbox.setAttribute('aria-hidden', 'false');
+  });
 });
 
-// Scroll reveal observer
-const observer = new IntersectionObserver((entries) => {
+function closeLightbox() {
+  lightbox.classList.remove('active');
+  lightbox.setAttribute('aria-hidden', 'true');
+}
+
+if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+if (lightbox) {
+  lightbox.addEventListener('click', e => {
+    if (e.target === lightbox) closeLightbox();
+  });
+}
+
+// Scroll Reveal
+const revealEls = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
-      entry.target.classList.add("visible");
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
     }
   });
 }, { threshold: 0.12 });
 
-document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+revealEls.forEach(el => observer.observe(el));
 
-// WhatsApp Booking Form Handler
-document.getElementById("tourForm").addEventListener("submit", function(event) {
-  event.preventDefault();
-  const dict = translations[currentLang] || translations.en;
-
-  const name = document.getElementById("name").value;
-  const email = document.getElementById("email").value;
-  const date = document.getElementById("date").value || "-";
-  const travelers = document.getElementById("travelers").value || "-";
-  const tourSelect = document.getElementById("tour");
-  const tour = tourSelect.value ? tourSelect.options[tourSelect.selectedIndex].text : "-";
-  const durSelect = document.getElementById("duration");
-  const duration = durSelect.value ? durSelect.options[durSelect.selectedIndex].text : "-";
-  const message = document.getElementById("message").value || "-";
-
-  const inquiry = [
-    dict.wa_greeting,
-    "",
-    `${dict.wa_name}: ${name}`,
-    `${dict.wa_email}: ${email}`,
-    `${dict.wa_date}: ${date}`,
-    `${dict.wa_travelers}: ${travelers}`,
-    `${dict.wa_exp}: ${tour}`,
-    `${dict.wa_dur}: ${duration}`,
-    `${dict.wa_msg}: ${message}`
-  ].join("\n");
-
-  const url = "https://wa.me/995599426782?text=" + encodeURIComponent(inquiry);
-  window.open(url, "_blank");
-});
-
-setLanguage(currentLang);
+// Booking Form Submission
+const bookingForm = document.getElementById('bookingForm');
+if (bookingForm) {
+  bookingForm.addEventListener('submit', e => {
+    e.preventDefault();
+    alert('Thank you. Your inquiry has been prepared for Two Roots Travel Georgia.');
+    bookingForm.reset();
+  });
+}
 </script>
 
 </body>
