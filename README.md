@@ -5,14 +5,14 @@
 
 ## Overview
 
-**Two Roots Travel Georgia** is a dual-direction private travel and destination management platform uniting two strategic pillars under one brand:
+**Two Roots Travel Georgia** is a dual-direction private travel and destination management platform uniting two strategic pillars under one brand and ecosystem:
 
 1. **01 — Inbound Travel (`Discover Georgia`)**: Curated private journeys in Georgia for international visitors, delivered exclusively by local Georgian staff (local guide, local driver, and local host) in an authentic traditional atmosphere.
 2. **02 — Outbound Travel (`Travel Beyond Georgia`)**: Personalized international travel planning from Georgia to selected destinations across the Middle East and Africa, developed in cooperation with vetted local partners and offering optional professional travel accompaniment.
 
 ---
 
-## Strategic Brand Architecture
+## Strategic Brand Structure
 
 ### 01 — Inbound Travel: Discover Georgia
 * **Core Focus**: Private 1- and 2-day heritage, mountain, wine, and active journeys across Georgia.
@@ -45,24 +45,27 @@
 
 ---
 
+## Direct Contact & One Ecosystem
+
+* **WhatsApp**: `+995599426782`
+* **Email**: `tworoots.travel.georgia@gmail.com`
+* **One Ecosystem**:
+  * [Chargali Legacy](https://chargali-legacy.blogspot.com/?m=1)
+  * [Two Roots Natakhtari Intl](https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/)
+
+---
+
 ## Technical Features & Structure
 
 * **Single-File Web Application (`index.html`)**: Clean HTML5, CSS3, and vanilla JavaScript ready for static hosting or GitHub Pages.
 * **4-Language Localization (`EN`, `ქარ`, `РУС`, `عربي`)**:
-  * Full dictionary binding (`data-i18n`, `data-i18n-placeholder`, and `data-i18n-label`) across navigation, hero pillars, inbound/outbound sections, booking form, and footer.
+  * Full dictionary binding (`data-i18n`, `data-i18n-placeholder`, and `data-i18n-label`) across navigation, hero pillars, inbound/outbound sections, booking & contact form, and footer.
   * Automatic RTL layout (`dir="rtl"`) and Arabic typography (`Amiri` & `Tajawal`) when `عربي` is selected.
   * Persistent language preference saved via `localStorage`.
-* **Interactive UX**:
-  * Scroll progress indicator, compact sticky glassmorphism header, mobile navigation drawer, and back-to-top button.
-  * Direct inquiry routing that pre-selects the chosen route or destination inside the booking form.
-  * Full-screen gallery lightbox with click-outside and `Escape` key support.
-
----
-
-## Brand Ecosystem
-
-* **Two Roots Travel Georgia** — Inbound & Outbound Private Travel
-* **Two Roots Natakhtari** — [Ecosystem Portal](https://two-roots-mtskheta.github.io/two-roots-natakhtari/)
+* **Booking, Contact & Quick Messaging**:
+  * Booking & contact form with automatic pre-selection of any clicked inbound route or outbound destination.
+  * Direct **WhatsApp message** action (`https://wa.me/995599426782`) and **Email connection** action (`mailto:tworoots.travel.georgia@gmail.com`) formatted with the user's form inputs.
+  * Full-screen gallery lightbox modal, scroll progress indicator, compact glassmorphism header, mobile navigation drawer, and back-to-top button.
 
 ---
 
