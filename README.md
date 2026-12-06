@@ -6,35 +6,35 @@
 
 ---
 
-## ✨ Key Features
+## 📁 Repository Media Structure
 
-- **4-Language Instant Switcher (`EN` / `ქარ` / `РУС` / `عربي`):** Translates navigation, headings, tour cards, signature programs, local team highlights, gallery section, form fields, duration options, and the generated WhatsApp inquiry message, saving the selected language in `localStorage`.
-- **Full Arabic RTL & Refined Script Support:** Automatically switches page direction (`dir="rtl"`) and applies `Amiri` (display) and `Tajawal` (body) typography when Arabic is selected, alongside `Cormorant Garamond`, `Plus Jakarta Sans`, and `Noto Sans Georgian`.
-- **Local Team & Traditional Georgian Atmosphere:** Dedicated section highlighting service by a **Local Guide**, **Local Driver**, and **Local Host** in a genuinely Georgian and traditional setting.
-- **Signature 1 & 2 Day Programs:**
-  - **Georgian Wine Cellar & Regional Supra:** Private wine cellars (*marani*) curated to the guest's palate paired with authentic regional *Supra* feasts (1–2 days).
-  - **Aragvi Rafting & Caucasus Active Adventures:** River rafting on the Aragvi and Caucasus mountain waters combined with active mountain routes (1–2 days).
-  - **Bespoke Horseback Expedition:** Custom-planned horseback journeys tailored to the rider's experience and pace across mountain and valley trails (1–2 days).
-- **Curated Routes & Interactive Gallery:** Includes *Mtskheta & Heritage*, *Caucasus & Mountains*, and *Culture & Hospitality*, plus a 4-item visual gallery with full-screen Lightbox preview.
-- **Direct WhatsApp Booking Integration:** Captures preferred experience, tour duration (`1 Day` / `2 Days` / `Multi-Day / Custom`), travel dates, and guest notes, sending a localized inquiry straight to WhatsApp (`+995 599 426 782`).
-- **Connected Brand Ecosystem:** Links directly to **Two Roots** and **Chargali Legacy**.
+1. `Screenshot_20261130_091925_ChatGPT.jpg` — Corner cover logo / small emblem
+2. `Screenshot_20261204_224628_Facebook.jpg` — Happy Travel logo / view from Jvari Monastery over Mtskheta and the Aragvi–Mtkvari confluence (Hero & route card)
+3. `file_1792875184538.png` — Guest hotel accommodation / check-in (Gallery)
+4. `file_000000006a5482119e5a596666886808.png` — Happy Travel promotional render with Old Tbilisi views (Gallery)
+5. `Screenshot_20261201_192622_Gallery.jpg` — Helicopter on the peak of the Caucasus (Gallery)
+6. `4.jpg` — Pshavi, Chargali & the world of Vazha-Pshavela (Route card)
+7. `file_0000000013508211b295951615f49ad7.png` — Museum wall with Tamara Razikashvili genealogy (Gallery)
+8. `Screenshot_20261106_164300_ChatGPT.jpg` — View from the Caucasus mountains (Route card)
+9. `file_00000000d518820e9dc464b24bda4ee4.png` — Regional traditional Supra and wine (Signature card)
+10. `file_0000000014408211b33bac4432c295f6.png` — Horseback riding in the mountains (Signature card)
+11. `file_0000000063d4821195e5cd40c747a1d5.png` — Extreme & rafting on the Aragvi River (Signature card)
+12. `file_00000000d86c8211b409cdc9969d0029.png` — Farewell send-off at Tbilisi Airport (Gallery)
 
 ---
 
-## 📁 Project Structure
+## 📞 Contact & Inquiries
 
-```text
-Happy-Tour-to-Georgia-/
-├── index.html                                    # Single-page app, styles, 4-language dictionary, lightbox & WhatsApp script
-├── Screenshot_20261204_224628_Facebook.jpg       # Hero banner & Mtskheta & Heritage card image
-├── Screenshot_20261106_164300_ChatGPT.jpg        # Caucasus & Mountains card image
-├── Screenshot_20261107_095019_Photos.jpg         # Culture & Hospitality card image
-├── Screenshot_20261130_091925_ChatGPT.jpg        # Two Roots brand ecosystem emblem
-├── Screenshot_20261201_192622_Gallery.jpg        # Gallery image
-├── Gemini_Generated_Image_rn9ml9rn9ml9rn9m.jpeg  # Gallery image
-├── file_0000000014408211b33bac4432c295f6.png     # Georgian Wine Cellar & Regional Supra card image
-├── file_0000000063d4821195e5cd40c747a1d5.png     # Aragvi Rafting & Caucasus Active Adventures card image
-├── file_000000006a5482119e5a596666886808.png     # Gallery image
-├── file_00000000d518820e9dc464b24bda4ee4.png     # Bespoke Horseback Expedition card image
-├── file_1792875184538.png                        # Gallery image
-└── README.md                                     # Repository documentation
+- **WhatsApp:** [+995 599 426 782](https://wa.me/995599426782)
+- **Email:** [tworoots.mtskheta@gmail.com](mailto:tworoots.mtskheta@gmail.com)
+
+---
+
+## 🔗 Brand Ecosystem
+
+- [Two Roots](https://two-roots-mtskheta.github.io/two-roots-natakhtari/)
+- [Chargali Legacy](https://chargali-legacy.blogspot.com/?m=1)
+
+---
+
+© 2026 **Happy Tour to Georgia**. All rights reserved.
