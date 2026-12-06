@@ -1,6 +1,6 @@
 # Happy Tour to Georgia
 
-**Happy Tour to Georgia** is a multilingual travel and hospitality web platform introducing international visitors to Georgia's history, culture, nature, and bespoke 1- and 2-day travel experiences — available in **English**, **Georgian (ქართული)**, **Russian (Русский)**, and **Arabic (العربية)** with full right-to-left (`RTL`) support. Every guest is served exclusively by local staff (**local guide, local driver, and local host**) in an authentic Georgian and traditional atmosphere.
+**Happy Tour to Georgia** is a multilingual travel and hospitality web platform introducing international visitors to Georgia's history, culture, nature, and bespoke 1- and 2-day travel experiences — available in **English**, **Georgian (ქართული)**, **Russian (Русский)**, and **Arabic (العربية)** with full right-to-left (`RTL`) support. Guests are served exclusively by local staff (**local guide, local driver, and local host**) in an authentic Georgian and traditional atmosphere.
 
 🌐 **Live Website:** [https://chargalilegacy.github.io/Happy-Tour-to-Georgia-/](https://chargalilegacy.github.io/Happy-Tour-to-Georgia-/)
 
@@ -10,7 +10,7 @@
 
 - **4-Language Instant Switcher (`EN` / `ქარ` / `РУС` / `عربي`):** Translates navigation, headings, tour cards, signature programs, local team highlights, gallery section, form fields, duration options, and the generated WhatsApp inquiry message, saving the selected language in `localStorage`.
 - **Full Arabic RTL & Refined Script Support:** Automatically switches page direction (`dir="rtl"`) and applies `Amiri` (display) and `Tajawal` (body) typography when Arabic is selected, alongside `Cormorant Garamond`, `Plus Jakarta Sans`, and `Noto Sans Georgian`.
-- **Local Team & Traditional Georgian Atmosphere:** Highlights service provided exclusively by local specialists — **Local Guide**, **Local Driver**, and **Local Host** — delivering a genuinely Georgian and traditional atmosphere throughout every trip.
+- **Local Team & Traditional Georgian Atmosphere:** Dedicated section highlighting service by a **Local Guide**, **Local Driver**, and **Local Host** in a genuinely Georgian and traditional setting.
 - **Signature 1 & 2 Day Programs:**
   - **Georgian Wine Cellar & Regional Supra:** Private wine cellars (*marani*) curated to the guest's palate paired with authentic regional *Supra* feasts (1–2 days).
   - **Aragvi Rafting & Caucasus Active Adventures:** River rafting on the Aragvi and Caucasus mountain waters combined with active mountain routes (1–2 days).
