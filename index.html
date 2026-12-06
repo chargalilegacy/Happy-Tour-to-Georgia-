@@ -1,13 +1,11 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
-  <meta name="google-site-verification" content="EKtzLUUIFb171YRPf-fmQpMjeMGwP_SbsoS4cINYA4E" />
-  <meta name="google-site-verification" content="EKtzLUUIFb171YRPf-fmQpMjeMGwP_SbsoS4cINYA4E" />
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Happy Tour to Georgia | Discover Georgia</title>
-<meta name="description" content="International travel experiences in Georgia — private tours, group journeys, cultural heritage, mountain adventures and premium travel services.">
+<title>Happy Tour to Georgia | Private & Curated Journeys</title>
+<meta name="description" content="International travel experiences in Georgia — Mtskheta heritage, bespoke wine cellars & regional supra, Aragvi rafting, private horseback expeditions, and mountain journeys.">
 <meta name="theme-color" content="#0a1f1d">
 
 <!-- Modern Typography for EN, KA, RU & AR -->
@@ -84,10 +82,10 @@ header {
   top: 0;
   inset-inline: 0;
   z-index: 1000;
-  background: rgba(10, 31, 29, 0.88);
+  background: rgba(10, 31, 29, 0.9);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid rgba(201, 166, 107, 0.18);
+  border-bottom: 1px solid rgba(201, 166, 107, 0.2);
   padding: 14px 5%;
   display: flex;
   align-items: center;
@@ -118,7 +116,7 @@ header {
 nav {
   display: flex;
   align-items: center;
-  gap: 26px;
+  gap: 24px;
 }
 
 nav a {
@@ -282,7 +280,7 @@ nav a:hover::after {
 .hero-content {
   position: relative;
   z-index: 2;
-  max-width: 760px;
+  max-width: 780px;
 }
 
 .eyebrow {
@@ -322,7 +320,7 @@ nav a:hover::after {
 .hero p {
   font-size: 18px;
   color: rgba(255, 255, 255, 0.86);
-  max-width: 580px;
+  max-width: 600px;
   margin-bottom: 36px;
 }
 
@@ -387,7 +385,7 @@ section {
 
 .section-heading {
   text-align: center;
-  max-width: 740px;
+  max-width: 760px;
   margin: 0 auto 56px;
 }
 
@@ -498,8 +496,118 @@ section {
   transform: scale(1.06);
 }
 
+.duration-pill {
+  position: absolute;
+  top: 14px;
+  inset-inline-end: 14px;
+  background: rgba(10, 31, 29, 0.85);
+  backdrop-filter: blur(8px);
+  color: var(--gold-400);
+  border: 1px solid rgba(201, 166, 107, 0.45);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 50px;
+}
+
+/* Signature Bespoke Cards (Wine, Rafting, Horseback) */
+.signature-divider {
+  max-width: 1240px;
+  margin: 64px auto 36px;
+  text-align: center;
+}
+
+.signature-divider span {
+  display: inline-block;
+  background: var(--emerald-900);
+  color: var(--gold-400);
+  border: 1px solid var(--gold-500);
+  padding: 7px 22px;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.signature-card {
+  background: linear-gradient(180deg, var(--emerald-950) 0%, var(--emerald-900) 100%);
+  color: #ffffff;
+  border: 1px solid rgba(201, 166, 107, 0.35);
+}
+
+.signature-top {
+  padding: 28px 30px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.sig-index {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 600;
+  color: rgba(201, 166, 107, 0.45);
+  line-height: 1;
+}
+
+.sig-badge {
+  background: rgba(201, 166, 107, 0.14);
+  color: var(--gold-400);
+  border: 1px solid rgba(201, 166, 107, 0.4);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 50px;
+}
+
+.signature-card .tour-info h3 {
+  color: var(--gold-400);
+}
+
+.signature-card .tour-info p {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.sig-highlights {
+  list-style: none;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(201, 166, 107, 0.2);
+  display: grid;
+  gap: 7px;
+}
+
+.sig-highlights li {
+  font-size: 13.5px;
+  color: rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.sig-highlights li::before {
+  content: "✦";
+  color: var(--gold-500);
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+.signature-card .tour-link {
+  color: var(--gold-400);
+}
+
+.signature-card .tour-link:hover {
+  color: #ffffff;
+}
+
 .tour-info {
-  padding: 30px;
+  padding: 28px 30px 30px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -508,8 +616,9 @@ section {
 
 .tour-info h3 {
   color: var(--emerald-900);
-  font-size: 26px;
+  font-size: 25px;
   font-weight: 600;
+  line-height: 1.25;
   margin-bottom: 12px;
 }
 
@@ -706,7 +815,7 @@ section {
 }
 
 .booking-wrapper {
-  max-width: 760px;
+  max-width: 780px;
   margin: 0 auto;
   background: var(--surface);
   padding: 48px;
@@ -1003,7 +1112,7 @@ footer p + p {
       </h1>
 
       <p data-i18n="hero_subtitle">
-        Mountains, culture, history and unforgettable journeys through the heart of the Caucasus.
+        Mountains, private wine cellars, Aragvi rafting, bespoke horseback expeditions and unforgettable journeys through the heart of the Caucasus.
       </p>
 
       <div class="hero-buttons">
@@ -1021,7 +1130,7 @@ footer p + p {
 
     <div class="intro-card reveal">
       <p class="intro-text" data-i18n="intro_text">
-        Discover a country where ancient history, breathtaking landscapes and genuine hospitality come together. From historic Mtskheta to the majestic Caucasus Mountains, Georgia offers experiences worth remembering.
+        Discover a country where ancient history, breathtaking landscapes and genuine hospitality come together. From historic Mtskheta and bespoke family wine cellars to rafting on the Aragvi River and private horseback journeys in the Caucasus Mountains — every experience is tailored to your taste.
       </p>
     </div>
   </section>
@@ -1031,15 +1140,16 @@ footer p + p {
       <small data-i18n="tours_small">Explore With Us</small>
       <h2 data-i18n="tours_title">Discover Your Georgia</h2>
       <p data-i18n="tours_subtitle">
-        Explore different sides of Georgia and contact us to plan your preferred journey.
+        Explore classic heritage routes and tailor-made 1- or 2-day adventures crafted around your personal style.
       </p>
     </div>
 
+    <!-- Classic Heritage & Nature Row -->
     <div class="tour-grid">
-      <!-- Card 1 -->
       <article class="tour-card reveal">
         <div class="tour-card-media">
           <img src="./Screenshot_20261204_224628_Facebook.jpg" alt="Mtskheta & Heritage">
+          <span class="duration-pill" data-i18n="dur_1_2">1–2 DAYS</span>
         </div>
         <div class="tour-info">
           <div>
@@ -1048,14 +1158,14 @@ footer p + p {
               Discover historic Mtskheta, ancient architecture, cultural landmarks and heritage.
             </p>
           </div>
-          <a href="#booking" class="tour-link" data-i18n="card_cta">REQUEST INFORMATION →</a>
+          <a href="#booking" class="tour-link" data-select-tour="Mtskheta & Heritage" data-i18n="card_cta">REQUEST INFORMATION →</a>
         </div>
       </article>
 
-      <!-- Card 2 -->
       <article class="tour-card reveal">
         <div class="tour-card-media">
           <img src="./Screenshot_20261106_164300_ChatGPT.jpg" alt="Caucasus & Mountains">
+          <span class="duration-pill" data-i18n="dur_1_2">1–2 DAYS</span>
         </div>
         <div class="tour-info">
           <div>
@@ -1064,14 +1174,14 @@ footer p + p {
               Explore Georgia's spectacular mountain landscapes, valleys and natural beauty.
             </p>
           </div>
-          <a href="#booking" class="tour-link" data-i18n="card_cta">REQUEST INFORMATION →</a>
+          <a href="#booking" class="tour-link" data-select-tour="Caucasus & Mountains" data-i18n="card_cta">REQUEST INFORMATION →</a>
         </div>
       </article>
 
-      <!-- Card 3 -->
       <article class="tour-card reveal">
         <div class="tour-card-media">
           <img src="./Screenshot_20261107_095019_Photos.jpg" alt="Culture & Hospitality">
+          <span class="duration-pill" data-i18n="dur_1_2">1–2 DAYS</span>
         </div>
         <div class="tour-info">
           <div>
@@ -1080,13 +1190,86 @@ footer p + p {
               Experience Georgian traditions, history, local culture and hospitality.
             </p>
           </div>
-          <a href="#booking" class="tour-link" data-i18n="card_cta">REQUEST INFORMATION →</a>
+          <a href="#booking" class="tour-link" data-select-tour="Culture & Hospitality" data-i18n="card_cta">REQUEST INFORMATION →</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- Bespoke 1 & 2 Day Signature Programs -->
+    <div class="signature-divider reveal">
+      <span data-i18n="sig_divider">TAILOR-MADE 1 & 2 DAY SIGNATURE PROGRAMS</span>
+    </div>
+
+    <div class="tour-grid">
+      <!-- Signature 1: Georgian Wine Cellar & Regional Supra -->
+      <article class="tour-card signature-card reveal">
+        <div class="signature-top">
+          <span class="sig-index">01</span>
+          <span class="sig-badge" data-i18n="dur_1_2">1–2 DAYS</span>
+        </div>
+        <div class="tour-info">
+          <div>
+            <h3 data-i18n="sig1_title">Georgian Wine Cellar & Regional Supra</h3>
+            <p data-i18n="sig1_desc">
+              A private wine journey curated specifically to your palate — visiting an exclusive traditional Georgian marani (wine cellar) paired with an authentic regional feast (Supra) tailored to the culinary heritage of each Georgian region.
+            </p>
+            <ul class="sig-highlights">
+              <li data-i18n="sig1_h1">Handpicked traditional qvevri wine cellar matched to your taste</li>
+              <li data-i18n="sig1_h2">Authentic regional Georgian Supra & local culinary traditions</li>
+              <li data-i18n="sig1_h3">Available as a 1-day tasting escape or 2-day overnight wine retreat</li>
+            </ul>
+          </div>
+          <a href="#booking" class="tour-link" data-select-tour="Georgian Wine Cellar & Regional Supra" data-i18n="card_cta">REQUEST INFORMATION →</a>
+        </div>
+      </article>
+
+      <!-- Signature 2: Aragvi Rafting & Caucasus Active Sports -->
+      <article class="tour-card signature-card reveal">
+        <div class="signature-top">
+          <span class="sig-index">02</span>
+          <span class="sig-badge" data-i18n="dur_1_2">1–2 DAYS</span>
+        </div>
+        <div class="tour-info">
+          <div>
+            <h3 data-i18n="sig2_title">Aragvi Rafting & Caucasus Active Adventures</h3>
+            <p data-i18n="sig2_desc">
+              Adrenaline and alpine energy in the heart of the Caucasus — exhilarating river rafting on the Aragvi and mountain rivers combined with active outdoor sports and scenic highland routes.
+            </p>
+            <ul class="sig-highlights">
+              <li data-i18n="sig2_h1">Guided rafting on the Aragvi River & Caucasus mountain waters</li>
+              <li data-i18n="sig2_h2">Full safety gear, certified instructors & active mountain trails</li>
+              <li data-i18n="sig2_h3">Flexible 1-day action program or 2-day mountain adventure camp</li>
+            </ul>
+          </div>
+          <a href="#booking" class="tour-link" data-select-tour="Aragvi Rafting & Caucasus Active Adventures" data-i18n="card_cta">REQUEST INFORMATION →</a>
+        </div>
+      </article>
+
+      <!-- Signature 3: Bespoke Horseback Expedition -->
+      <article class="tour-card signature-card reveal">
+        <div class="signature-top">
+          <span class="sig-index">03</span>
+          <span class="sig-badge" data-i18n="dur_1_2">1–2 DAYS</span>
+        </div>
+        <div class="tour-info">
+          <div>
+            <h3 data-i18n="sig3_title">Bespoke Horseback Expedition</h3>
+            <p data-i18n="sig3_desc">
+              An extraordinary, custom-designed horseback riding journey crafted exclusively for you — traversing scenic mountain ridges, forest trails, and historic valleys at your own pace.
+            </p>
+            <ul class="sig-highlights">
+              <li data-i18n="sig3_h1">Custom route tailored to your riding experience and preferences</li>
+              <li data-i18n="sig3_h2">Well-trained horses, experienced local horsemen & scenic stops</li>
+              <li data-i18n="sig3_h3">1-day panoramic ride or 2-day expedition with mountain hospitality</li>
+            </ul>
+          </div>
+          <a href="#booking" class="tour-link" data-select-tour="Bespoke Horseback Expedition" data-i18n="card_cta">REQUEST INFORMATION →</a>
         </div>
       </article>
     </div>
   </section>
 
-  <!-- Visual Gallery Showcase (Remaining GitHub Images) -->
+  <!-- Visual Gallery Showcase -->
   <section class="gallery-section" id="gallery">
     <div class="section-heading reveal">
       <small data-i18n="gal_small">Visual Impressions</small>
@@ -1125,19 +1308,19 @@ footer p + p {
       <div class="value reveal">
         <span class="value-num">I</span>
         <h3 data-i18n="val1_title">Nature</h3>
-        <p data-i18n="val1_desc">Mountains, rivers and extraordinary landscapes.</p>
+        <p data-i18n="val1_desc">Mountains, rivers, active adventures and extraordinary landscapes.</p>
       </div>
 
       <div class="value reveal">
         <span class="value-num">II</span>
         <h3 data-i18n="val2_title">Heritage</h3>
-        <p data-i18n="val2_desc">History, traditions and cultural identity.</p>
+        <p data-i18n="val2_desc">Ancient wine cellars, regional Supra traditions and cultural identity.</p>
       </div>
 
       <div class="value reveal">
         <span class="value-num">III</span>
         <h3 data-i18n="val3_title">Experience</h3>
-        <p data-i18n="val3_desc">Personalized travel planning and discovery.</p>
+        <p data-i18n="val3_desc">Bespoke 1- and 2-day travel planning tailored to your personal taste.</p>
       </div>
     </div>
   </section>
@@ -1147,7 +1330,7 @@ footer p + p {
       <small data-i18n="book_small">Start Planning</small>
       <h2 data-i18n="book_title">Plan Your Journey to Georgia</h2>
       <p data-i18n="book_subtitle">
-        Tell us your travel preferences. We will be happy to receive your inquiry.
+        Tell us your travel preferences, preferred duration (1 or 2 days) and interests. We will craft your personalized itinerary.
       </p>
     </div>
 
@@ -1175,18 +1358,30 @@ footer p + p {
           </select>
         </div>
 
-        <div class="form-group full">
+        <div class="form-group">
           <select id="tour">
             <option value="" data-i18n="opt_exp">Preferred experience</option>
             <option value="Mtskheta & Heritage" data-i18n="card1_title">Mtskheta & Heritage</option>
             <option value="Caucasus & Mountains" data-i18n="card2_title">Caucasus & Mountains</option>
             <option value="Culture & Hospitality" data-i18n="card3_title">Culture & Hospitality</option>
+            <option value="Georgian Wine Cellar & Regional Supra" data-i18n="sig1_title">Georgian Wine Cellar & Regional Supra</option>
+            <option value="Aragvi Rafting & Caucasus Active Adventures" data-i18n="sig2_title">Aragvi Rafting & Caucasus Active Adventures</option>
+            <option value="Bespoke Horseback Expedition" data-i18n="sig3_title">Bespoke Horseback Expedition</option>
             <option value="Custom Journey" data-i18n="opt_custom">Custom Journey</option>
           </select>
         </div>
 
+        <div class="form-group">
+          <select id="duration">
+            <option value="" data-i18n="opt_dur">Tour duration</option>
+            <option value="1 Day" data-i18n="opt_1day">1 Day</option>
+            <option value="2 Days" data-i18n="opt_2days">2 Days</option>
+            <option value="Multi-Day / Custom" data-i18n="opt_multiday">Multi-Day / Custom</option>
+          </select>
+        </div>
+
         <div class="form-group full">
-          <textarea id="message" data-i18n-placeholder="ph_msg" placeholder="Tell us about your plans and interests"></textarea>
+          <textarea id="message" data-i18n-placeholder="ph_msg" placeholder="Tell us about your plans, wine preferences, riding experience or adventure interests"></textarea>
         </div>
 
         <button type="submit" class="button" data-i18n="btn_submit">
@@ -1262,15 +1457,16 @@ const translations = {
     hero_eyebrow: "Welcome to Georgia",
     hero_title_1: "Discover Georgia.",
     hero_title_2: "Experience Something Special.",
-    hero_subtitle: "Mountains, culture, history and unforgettable journeys through the heart of the Caucasus.",
+    hero_subtitle: "Mountains, private wine cellars, Aragvi rafting, bespoke horseback expeditions and unforgettable journeys through the heart of the Caucasus.",
     hero_cta: "PLAN YOUR JOURNEY →",
     hero_secondary: "EXPLORE EXPERIENCES",
     intro_small: "Our Destination",
     intro_title: "Georgia — A World of Experiences",
-    intro_text: "Discover a country where ancient history, breathtaking landscapes and genuine hospitality come together. From historic Mtskheta to the majestic Caucasus Mountains, Georgia offers experiences worth remembering.",
+    intro_text: "Discover a country where ancient history, breathtaking landscapes and genuine hospitality come together. From historic Mtskheta and bespoke family wine cellars to rafting on the Aragvi River and private horseback journeys in the Caucasus Mountains — every experience is tailored to your taste.",
     tours_small: "Explore With Us",
     tours_title: "Discover Your Georgia",
-    tours_subtitle: "Explore different sides of Georgia and contact us to plan your preferred journey.",
+    tours_subtitle: "Explore classic heritage routes and tailor-made 1- or 2-day adventures crafted around your personal style.",
+    dur_1_2: "1–2 DAYS",
     card1_title: "Mtskheta & Heritage",
     card1_desc: "Discover historic Mtskheta, ancient architecture, cultural landmarks and heritage.",
     card2_title: "Caucasus & Mountains",
@@ -1278,6 +1474,22 @@ const translations = {
     card3_title: "Culture & Hospitality",
     card3_desc: "Experience Georgian traditions, history, local culture and hospitality.",
     card_cta: "REQUEST INFORMATION →",
+    sig_divider: "TAILOR-MADE 1 & 2 DAY SIGNATURE PROGRAMS",
+    sig1_title: "Georgian Wine Cellar & Regional Supra",
+    sig1_desc: "A private wine journey curated specifically to your palate — visiting an exclusive traditional Georgian marani (wine cellar) paired with an authentic regional feast (Supra) tailored to the culinary heritage of each Georgian region.",
+    sig1_h1: "Handpicked traditional qvevri wine cellar matched to your taste",
+    sig1_h2: "Authentic regional Georgian Supra & local culinary traditions",
+    sig1_h3: "Available as a 1-day tasting escape or 2-day overnight wine retreat",
+    sig2_title: "Aragvi Rafting & Caucasus Active Adventures",
+    sig2_desc: "Adrenaline and alpine energy in the heart of the Caucasus — exhilarating river rafting on the Aragvi and mountain rivers combined with active outdoor sports and scenic highland routes.",
+    sig2_h1: "Guided rafting on the Aragvi River & Caucasus mountain waters",
+    sig2_h2: "Full safety gear, certified instructors & active mountain trails",
+    sig2_h3: "Flexible 1-day action program or 2-day mountain adventure camp",
+    sig3_title: "Bespoke Horseback Expedition",
+    sig3_desc: "An extraordinary, custom-designed horseback riding journey crafted exclusively for you — traversing scenic mountain ridges, forest trails, and historic valleys at your own pace.",
+    sig3_h1: "Custom route tailored to your riding experience and preferences",
+    sig3_h2: "Well-trained horses, experienced local horsemen & scenic stops",
+    sig3_h3: "1-day panoramic ride or 2-day expedition with mountain hospitality",
     gal_small: "Visual Impressions",
     gal_title: "Moments Across Georgia",
     gal_subtitle: "A glimpse into the atmosphere, destinations and hospitality awaiting your arrival.",
@@ -1285,21 +1497,25 @@ const translations = {
     about_title: "More Than a Journey",
     about_subtitle: "Happy Tour to Georgia introduces international visitors to the beauty, identity and hospitality of Georgia. Every journey begins with discovering what makes this country special.",
     val1_title: "Nature",
-    val1_desc: "Mountains, rivers and extraordinary landscapes.",
+    val1_desc: "Mountains, rivers, active adventures and extraordinary landscapes.",
     val2_title: "Heritage",
-    val2_desc: "History, traditions and cultural identity.",
+    val2_desc: "Ancient wine cellars, regional Supra traditions and cultural identity.",
     val3_title: "Experience",
-    val3_desc: "Personalized travel planning and discovery.",
+    val3_desc: "Bespoke 1- and 2-day travel planning tailored to your personal taste.",
     book_small: "Start Planning",
     book_title: "Plan Your Journey to Georgia",
-    book_subtitle: "Tell us your travel preferences. We will be happy to receive your inquiry.",
+    book_subtitle: "Tell us your travel preferences, preferred duration (1 or 2 days) and interests. We will craft your personalized itinerary.",
     ph_name: "Your full name",
     ph_email: "Your email address",
     opt_travelers: "Number of travelers",
     opt_more10: "More than 10",
     opt_exp: "Preferred experience",
     opt_custom: "Custom Journey",
-    ph_msg: "Tell us about your plans and interests",
+    opt_dur: "Tour duration",
+    opt_1day: "1 Day",
+    opt_2days: "2 Days",
+    opt_multiday: "Multi-Day / Custom",
+    ph_msg: "Tell us about your plans, wine preferences, riding experience or adventure interests",
     btn_submit: "SEND YOUR INQUIRY VIA WHATSAPP",
     contact_small: "Direct Channels",
     contact_title: "Let's Connect",
@@ -1314,6 +1530,7 @@ const translations = {
     wa_date: "Travel date",
     wa_travelers: "Travelers",
     wa_exp: "Preferred experience",
+    wa_dur: "Duration",
     wa_msg: "Message"
   },
   ka: {
@@ -1327,15 +1544,16 @@ const translations = {
     hero_eyebrow: "კეთილი იყოს თქვენი მობრძანება საქართველოში",
     hero_title_1: "აღმოაჩინე საქართველო.",
     hero_title_2: "განიცადე განსაკუთრებული.",
-    hero_subtitle: "მთები, კულტურა, ისტორია და დაუვიწყარი მოგზაურობა კავკასიის გულში.",
+    hero_subtitle: "მთები, თქვენს გემოვნებაზე შერჩეული ღვინის მარნები, ჯომარდობა არაგვზე, ინდივიდუალური ცხენოსნობის ტურები და დაუვიწყარი მოგზაურობა კავკასიის გულში.",
     hero_cta: "დაგეგმე მოგზაურობა →",
     hero_secondary: "იხილეთ მიმართულებები",
     intro_small: "ჩვენი მიმართულება",
     intro_title: "საქართველო — შთაბეჭდილებების სამყარო",
-    intro_text: "აღმოაჩინეთ ქვეყანა, სადაც უძველესი ისტორია, თვალწარმტაცი ბუნება და გულწრფელი სტუმართმოყვარეობა ერთიანდება. ისტორიული მცხეთიდან კავკასიონის დიდებულ მთებამდე — საქართველო გთავაზობთ დაუვიწყარ გამოცდილებას.",
+    intro_text: "აღმოაჩინეთ ქვეყანა, სადაც უძველესი ისტორია, თვალწარმტაცი ბუნება და გულწრფელი სტუმართმოყვარეობა ერთიანდება. ისტორიული მცხეთიდან და გამორჩეული ღვინის მარნებიდან — არაგვზე ჯომარდობასა და კავკასიონის მთებში ცხენებით მოგზაურობამდე.",
     tours_small: "იმოგზაურეთ ჩვენთან ერთად",
     tours_title: "აღმოაჩინეთ თქვენი საქართველო",
-    tours_subtitle: "გაეცანით საქართველოს მრავალფეროვან მხარეებს და დაგვიკავშირდით ინდივიდუალური ტურის დასაგეგმად.",
+    tours_subtitle: "გაეცანით კლასიკურ მარშრუტებს და სპეციალურად თქვენთვის დაგეგმილ 1- ან 2-დღიან საავტორო ტურებს.",
+    dur_1_2: "1–2 დღე",
     card1_title: "მცხეთა და მემკვიდრეობა",
     card1_desc: "აღმოაჩინეთ ისტორიული მცხეთა, უძველესი არქიტექტურა, კულტურული ძეგლები და მემკვიდრეობა.",
     card2_title: "კავკასიონი და მთები",
@@ -1343,6 +1561,22 @@ const translations = {
     card3_title: "კულტურა და სტუმართმოყვარეობა",
     card3_desc: "ეზიარეთ ქართულ ტრადიციებს, ისტორიას, ადგილობრივ კულტურასა და სტუმართმოყვარეობას.",
     card_cta: "ინფორმაციის მოთხოვნა →",
+    sig_divider: "სპეციალურად თქვენთვის შექმნილი 1 და 2 დღიანი ტურები",
+    sig1_title: "ქართული ღვინის მარანი და კუთხური სუფრა",
+    sig1_desc: "სპეციალურად თქვენს გემოვნებაზე შერჩეული განსაკუთრებული ქართული ღვინის მარანი, ქვევრის ღვინოების დეგუსტაცია და რეგიონის მიხედვით გაშლილი ტრადიციული კუთხური სუფრა.",
+    sig1_h1: "თქვენს გემოვნებაზე ინდივიდუალურად შერჩეული ღვინის მარანი",
+    sig1_h2: "ავთენტიკური კუთხური ტრადიციული სუფრა რეგიონის მიხედვით",
+    sig1_h3: "ხელმისაწვდომია როგორც 1-დღიანი, ისე 2-დღიანი პროგრამით",
+    sig2_title: "ჯომარდობა არაგვზე და კავკასიონის სპორტული აქტივობები",
+    sig2_desc: "ადრენალინი და ენერგია კავკასიონის მთებში — ჯომარდობა არაგვსა და მთის მდინარეებში, სპორტულ აქტივობებთან და სამთო მარშრუტებთან ერთად.",
+    sig2_h1: "ჯომარდობა არაგვსა და კავკასიონის მთის მდინარეებში",
+    sig2_h2: "სრული აღჭურვილობა, გამოცდილი ინსტრუქტორები და სპორტული მარშრუტები",
+    sig2_h3: "1-დღიანი აქტიური ტური ან 2-დღიანი სათავგადასავლო პროგრამა",
+    sig3_title: "განსაკუთრებული ცხენოსნობის ტური",
+    sig3_desc: "სპეციალურად თქვენთვის დაგეგმილი ცხენებით მოგზაურობა მთისა და ტყის ულამაზეს ბილიკებზე, სრულად მორგებული თქვენს გამოცდილებასა და სურვილებზე.",
+    sig3_h1: "თქვენს გამოცდილებასა და ტემპზე მორგებული ინდივიდუალური მარშრუტი",
+    sig3_h2: "გამორჩეული ცხენები, გამოცდილი გამყოლები და მთის სტუმართმოყვარეობა",
+    sig3_h3: "1-დღიანი პანორამული გასეირნება ან 2-დღიანი საცხენოსნო ექსპედიცია",
     gal_small: "ვიზუალური შთაბეჭდილებები",
     gal_title: "კადრები საქართველოდან",
     gal_subtitle: "გარემო, მიმართულებები და ქართული სტუმართმოყვარეობა, რომელიც გელით.",
@@ -1350,21 +1584,25 @@ const translations = {
     about_title: "მეტი, ვიდრე მოგზაურობა",
     about_subtitle: "Happy Tour to Georgia უცხოელ და ადგილობრივ სტუმრებს აცნობს საქართველოს სილამაზეს, იდენტობასა და სტუმართმოყვარეობას. ყოველი მოგზაურობა იწყება იმის აღმოჩენით, რაც ამ ქვეყანას განსაკუთრებულს ხდის.",
     val1_title: "ბუნება",
-    val1_desc: "მთები, მდინარეები და უნიკალური ლანდშაფტები.",
+    val1_desc: "მთები, მდინარეები, სპორტული აქტივობები და უნიკალური ლანდშაფტები.",
     val2_title: "მემკვიდრეობა",
-    val2_desc: "ისტორია, ტრადიციები და კულტურული იდენტობა.",
+    val2_desc: "უძველესი ღვინის მარნები, კუთხური სუფრის ტრადიციები და კულტურული იდენტობა.",
     val3_title: "გამოცდილება",
-    val3_desc: "პერსონალიზებული ტურების დაგეგმვა და აღმოჩენები.",
+    val3_desc: "თქვენს გემოვნებაზე მორგებული 1- და 2-დღიანი ტურების დაგეგმვა.",
     book_small: "დაიწყეთ დაგეგმვა",
     book_title: "დაგეგმეთ მოგზაურობა საქართველოში",
-    book_subtitle: "გაგვიზიარეთ თქვენი სურვილები და მოხარული ვიქნებით მივიღოთ თქვენი შეკვეთა.",
+    book_subtitle: "აირჩიეთ სასურველი ტური, ხანგრძლივობა (1 ან 2 დღე) და მოგვწერეთ თქვენი სურვილები.",
     ph_name: "თქვენი სახელი და გვარი",
     ph_email: "თქვენი ელ-ფოსტა",
     opt_travelers: "მოგზაურთა რაოდენობა",
     opt_more10: "10-ზე მეტი",
-    opt_exp: "სასურველი მიმართულება",
+    opt_exp: "სასურველი ტური",
     opt_custom: "ინდივიდუალური ტური",
-    ph_msg: "მოგვწერეთ თქვენი გეგმებისა და ინტერესების შესახებ",
+    opt_dur: "ხანგრძლივობა",
+    opt_1day: "1 დღე",
+    opt_2days: "2 დღე",
+    opt_multiday: "მრავალდღიანი / ინდივიდუალური",
+    ph_msg: "მოგვწერეთ თქვენი გეგმების, ღვინის გემოვნების ან აქტივობების შესახებ",
     btn_submit: "გაგზავნა WHATSAPP-ით",
     contact_small: "პირდაპირი კავშირი",
     contact_title: "დაგვიკავშირდით",
@@ -1378,7 +1616,8 @@ const translations = {
     wa_email: "ელ-ფოსტა",
     wa_date: "მოგზაურობის თარიღი",
     wa_travelers: "მოგზაურები",
-    wa_exp: "მიმართულება",
+    wa_exp: "არჩეული ტური",
+    wa_dur: "ხანგრძლივობა",
     wa_msg: "შეტყობინება"
   },
   ru: {
@@ -1392,15 +1631,16 @@ const translations = {
     hero_eyebrow: "Добро пожаловать в Грузию",
     hero_title_1: "Откройте Грузию.",
     hero_title_2: "Почувствуйте нечто особенное.",
-    hero_subtitle: "Горы, культура, история и незабываемые путешествия в самом сердце Кавказа.",
+    hero_subtitle: "Горы, частные винные погреба, рафтинг на Арагви, индивидуальные конные туры и незабываемые путешествия в сердце Кавказа.",
     hero_cta: "СПЛАНИРОВАТЬ ТУР →",
     hero_secondary: "СМОТРЕТЬ НАПРАВЛЕНИЯ",
     intro_small: "Наше направление",
     intro_title: "Грузия — мир ярких впечатлений",
-    intro_text: "Откройте для себя страну, где древняя история, захватывающие дух пейзажи и искреннее гостеприимство сливаются воедино. От исторической Мцхеты до величественных Кавказских гор — Грузия дарит впечатления, которые остаются в сердце.",
+    intro_text: "Откройте для себя страну, где древняя история, захватывающие пейзажи и искреннее гостеприимство сливаются воедино. От исторической Мцхеты и авторских винных погребов до рафтинга по реке Арагви и конных маршрутов в горах Кавказа.",
     tours_small: "Путешествуйте с нами",
     tours_title: "Откройте свою Грузию",
-    tours_subtitle: "Исследуйте разные грани Грузии и свяжитесь с нами для организации индивидуального маршрута.",
+    tours_subtitle: "Исследуйте классические маршруты и индивидуальные 1- или 2-дневные программы, созданные специально для вас.",
+    dur_1_2: "1–2 ДНЯ",
     card1_title: "Мцхета и наследие",
     card1_desc: "Откройте древнюю столицу Мцхету, уникальную архитектуру, памятники культуры и историческое наследие.",
     card2_title: "Кавказ и горы",
@@ -1408,6 +1648,22 @@ const translations = {
     card3_title: "Культура и гостеприимство",
     card3_desc: "Познакомьтесь с грузинскими традициями, богатой историей, местной культурой и легендарным гостеприимством.",
     card_cta: "ЗАПРОСИТЬ ИНФОРМАЦИЮ →",
+    sig_divider: "АВТОРСКИЕ ПРОГРАММЫ НА 1 И 2 ДНЯ",
+    sig1_title: "Грузинский винный погреб и региональное застолье",
+    sig1_desc: "Винный тур, подобранный специально под ваш вкус — посещение уникального традиционного марани (винного погреба) и аутентичное грузинское застолье (Супра) с блюдами конкретного региона.",
+    sig1_h1: "Индивидуальный подбор традиционного квеври-погреба под ваш вкус",
+    sig1_h2: "Настоящая региональная грузинская Супра и локальная кухня",
+    sig1_h3: "Доступно в формате 1-дневного тура или 2-дневного винного уикенда",
+    sig2_title: "Рафтинг на Арагви и активный отдых на Кавказе",
+    sig2_desc: "Адреналин и энергия Кавказских гор — захватывающий сплав по реке Арагви и горным рекам в сочетании со спортивными активностями и горными маршрутами.",
+    sig2_h1: "Рафтинг по реке Арагви и горным рекам Кавказа",
+    sig2_h2: "Полное снаряжение, опытные инструкторы и активные горные тропы",
+    sig2_h3: "1-дневный активный сплав или 2-дневный горный приключенческий тур",
+    sig3_title: "Индивидуальный конный тур в горах",
+    sig3_desc: "Особое конное путешествие, спланированное исключительно для вас — живописные горные хребты, лесные тропы и исторические долины в комфортном для вас темпе.",
+    sig3_h1: "Маршрут, адаптированный под ваш опыт верховой езды и пожелания",
+    sig3_h2: "Подготовленные лошади, опытные проводники и горное гостеприимство",
+    sig3_h3: "1-дневная панорамная прогулка или 2-дневная конная экспедиция",
     gal_small: "Визуальные впечатления",
     gal_title: "Мгновения Грузии",
     gal_subtitle: "Атмосфера, маршруты и грузинское гостеприимство, которые ждут вас.",
@@ -1415,21 +1671,25 @@ const translations = {
     about_title: "Больше, чем просто путешествие",
     about_subtitle: "Happy Tour to Georgia открывает гостям со всего мира красоту, самобытность и гостеприимство Грузии. Каждое путешествие начинается с открытия того, что делает эту страну особенной.",
     val1_title: "Природа",
-    val1_desc: "Горы, реки и неповторимые природные ландшафты.",
+    val1_desc: "Горы, реки, активный спорт и неповторимые природные ландшафты.",
     val2_title: "Наследие",
-    val2_desc: "Многовековая история, традиции и культурная самобытность.",
+    val2_desc: "Древние винные погреба, региональные традиции Супры и культурная самобытность.",
     val3_title: "Опыт",
-    val3_desc: "Индивидуальное планирование маршрутов и уникальные открытия.",
+    val3_desc: "Индивидуальное планирование 1- и 2-дневных маршрутов под ваш вкус.",
     book_small: "Начните планирование",
     book_title: "Спланируйте поездку в Грузию",
-    book_subtitle: "Расскажите о ваших пожеланиях, и мы с радостью подготовим для вас предложение.",
+    book_subtitle: "Выберите интересующий тур, длительность (1 или 2 дня) и расскажите о ваших пожеланиях.",
     ph_name: "Ваше имя и фамилия",
     ph_email: "Ваш адрес электронной почты",
     opt_travelers: "Количество путешественников",
     opt_more10: "Более 10",
     opt_exp: "Предпочитаемый тур",
     opt_custom: "Индивидуальный маршрут",
-    ph_msg: "Расскажите о ваших планах и интересах",
+    opt_dur: "Длительность тура",
+    opt_1day: "1 день",
+    opt_2days: "2 дня",
+    opt_multiday: "Многодневный / Индивидуально",
+    ph_msg: "Расскажите о ваших планах, винных предпочтениях или интересе к активному отдыху",
     btn_submit: "ОТПРАВИТЬ ЗАЯВКУ В WHATSAPP",
     contact_small: "Прямая связь",
     contact_title: "Свяжитесь с нами",
@@ -1444,6 +1704,7 @@ const translations = {
     wa_date: "Дата поездки",
     wa_travelers: "Путешественники",
     wa_exp: "Выбранный тур",
+    wa_dur: "Длительность",
     wa_msg: "Сообщение"
   },
   ar: {
@@ -1457,15 +1718,16 @@ const translations = {
     hero_eyebrow: "مرحباً بكم في جورجيا",
     hero_title_1: "اكتشف جورجيا.",
     hero_title_2: "عِش تجربة استثنائية.",
-    hero_subtitle: "الجبال الشاهقة، الثقافة العريقة، التاريخ، ورحلات لا تُنسى في قلب القوقاز.",
+    hero_subtitle: "الجبال الشاهقة، أقبية النبيذ الجورجية المختارة، التجديف في نهر أراغفي، رحلات الفروسية الخاصة، وتجارب لا تُنسى في قلب القوقاز.",
     hero_cta: "خطط لرحلتك الآن ←",
     hero_secondary: "استكشف التجارب",
     intro_small: "وجهتنا",
     intro_title: "جورجيا — عالم من التجارب الساحرة",
-    intro_text: "اكتشف بلداً يلتقي فيه التاريخ العريق بالمناظر الطبيعية الخلابة وكرم الضيافة الأصيل. من مدينة متسخيتا التاريخية إلى جبال القوقاز المهيبة، تقدم لك جورجيا ذكريات تدوم مدى الحياة.",
+    intro_text: "اكتشف بلداً يلتقي فيه التاريخ العريق بالمناظر الطبيعية الخلابة وكرم الضيافة الأصيل. من مدينة متسخيتا التاريخية وأقبية النبيذ العائلية الفريدة إلى التجديف في نهر أراغفي ورحلات ركوب الخيل الخاصة في جبال القوقاز.",
     tours_small: "استكشف معنا",
     tours_title: "اكتشف جورجيا بطريقتك",
-    tours_subtitle: "تعرف على الجوانب المتنوعة لجورجيا وتواصل معنا لتصميم رحلتك المفضلة.",
+    tours_subtitle: "تعرف على المسارات التراثية الكلاسيكية والبرامج الخاصة لمدة يوم أو يومين المصممة خصيصاً لك.",
+    dur_1_2: "1–2 أيام",
     card1_title: "متسخيتا والتراث العريق",
     card1_desc: "اكتشف مدينة متسخيتا التاريخية، العمارة القديمة، المعالم الثقافية والتراث الإنساني.",
     card2_title: "جبال القوقاز والطبيعة",
@@ -1473,6 +1735,22 @@ const translations = {
     card3_title: "الثقافة وكرم الضيافة",
     card3_desc: "عِش التقاليد الجورجية الأصيلة، التاريخ، الثقافة المحلية وحفاوة الاستقبال.",
     card_cta: "اطلب التفاصيل ←",
+    sig_divider: "برامج خاصة مصممة حسب الطلب (يوم أو يومان)",
+    sig1_title: "قبو النبيذ الجورجي والمائدة الإقليمية (سوبرا)",
+    sig1_desc: "رحلة نبيذ خاصة تُختار بعناية لتناسب ذوقك الرفيع — زيارة قبو نبيذ جورجي تقليدي فريد (ماراني) مع مائدة تقليدية أصيلة تعكس المطبخ التراثي لكل إقليم في جورجيا.",
+    sig1_h1: "اختيار خاص لقبو نبيذ الكفيفري التقليدي بما يناسب ذوقك",
+    sig1_h2: "مائدة سوبرا جورجية أصيلة وأطباق تقليدية حسب الإقليم",
+    sig1_h3: "متاح كبرنامج ليوم واحد أو إقامة مميزة لمدة يومين",
+    sig2_title: "التجديف في نهر أراغفي ومغامرات القوقاز الرياضية",
+    sig2_desc: "الأدرينالين وحيوية الطبيعة في قلب القوقاز — مغامرة التجديف المثيرة في نهر أراغفي وأنهار الجبال مع الأنشطة الرياضية والمسارات الجبلية الخلابة.",
+    sig2_h1: "تجربة التجديف الاحترافية في نهر أراغفي وأنهار القوقاز",
+    sig2_h2: "معدات أمان كاملة، مدربون معتمدون ومسارات جبلية نشطة",
+    sig2_h3: "برنامج رياضي ليوم واحد أو مغامرة جبلية متكاملة ليومين",
+    sig3_title: "رحلة فروسية خاصة ومصممة لك",
+    sig3_desc: "تجربة استثنائية لركوب الخيل تُصمم خصيصاً لك — عبور التلال الجبلية الساحرة، مسارات الغابات والوديان التاريخية بالوتيرة التي تناسبك.",
+    sig3_h1: "مسار مخصص بالكامل لمستوى خبرتك في الفروسية وتفضيلاتك",
+    sig3_h2: "خيول مدربة بعناية، مرافقون محليون خبراء وضيافة جبلية أصيلة",
+    sig3_h3: "جولة بانورامية ليوم واحد أو رحلة فروسية استكشافية ليومين",
     gal_small: "انطباعات بصرية",
     gal_title: "لحظات من ربوع جورجيا",
     gal_subtitle: "لمحة عن الأجواء الساحرة والوجهات وكرم الضيافة الذي ينتظرك عند وصولك.",
@@ -1480,21 +1758,25 @@ const translations = {
     about_title: "أكثر من مجرد رحلة",
     about_subtitle: "تُعرّف «هابي تور إلى جورجيا» الزوار من جميع أنحاء العالم بجمال جورجيا وهويتها وكرم ضيافتها. كل رحلة تبدأ باكتشاف ما يجعل هذا البلد فريداً ومميزاً.",
     val1_title: "الطبيعة",
-    val1_desc: "جبال شاهقة، أنهار ومناظر طبيعية استثنائية.",
+    val1_desc: "جبال شاهقة، أنهار، مغامرات رياضية ومناظر طبيعية استثنائية.",
     val2_title: "التراث",
-    val2_desc: "تاريخ عريق، تقاليد أصيلة وهوية ثقافية غنية.",
+    val2_desc: "أقبية نبيذ عريقة، تقاليد المائدة الإقليمية وهوية ثقافية غنية.",
     val3_title: "التجربة",
-    val3_desc: "تخطيط رحلات مخصصة وتجارب استكشاف فريدة.",
+    val3_desc: "تخطيط رحلات خاصة ليوم أو يومين مصممة حسب ذوقك الشخصي.",
     book_small: "ابدأ التخطيط",
     book_title: "خطط لرحلتك إلى جورجيا",
-    book_subtitle: "أخبرنا بتفضيلات سفرك، وسيسعدنا تلقي استفسارك وتنظيم رحلتك.",
+    book_subtitle: "اختر التجربة المفضلة والمدة (يوم واحد أو يومان) وأخبرنا بتفضيلات سفرك.",
     ph_name: "الاسم الكامل",
     ph_email: "البريد الإلكتروني",
     opt_travelers: "عدد المسافرين",
     opt_more10: "أكثر من 10 أشخاص",
     opt_exp: "التجربة المفضلة",
     opt_custom: "رحلة خاصة مخصصة",
-    ph_msg: "أخبرنا عن خططك واهتماماتك في السفر",
+    opt_dur: "مدة الرحلة",
+    opt_1day: "يوم واحد",
+    opt_2days: "يومان",
+    opt_multiday: "عدة أيام / حسب الطلب",
+    ph_msg: "أخبرنا عن خططك، تفضيلاتك أو اهتمامك بالأنشطة الرياضية والفروسية",
     btn_submit: "أرسل استفسارك عبر واتساب",
     contact_small: "قنوات التواصل المباشر",
     contact_title: "لنتواصل معاً",
@@ -1509,6 +1791,7 @@ const translations = {
     wa_date: "تاريخ السفر",
     wa_travelers: "عدد المسافرين",
     wa_exp: "التجربة المفضلة",
+    wa_dur: "المدة",
     wa_msg: "الرسالة"
   }
 };
@@ -1545,6 +1828,17 @@ function setLanguage(lang) {
 
 document.querySelectorAll(".lang-btn").forEach(btn => {
   btn.addEventListener("click", () => setLanguage(btn.dataset.lang));
+});
+
+// Pre-select tour when clicking a card link
+document.querySelectorAll("[data-select-tour]").forEach(link => {
+  link.addEventListener("click", () => {
+    const tourVal = link.getAttribute("data-select-tour");
+    const tourSelect = document.getElementById("tour");
+    if (tourSelect && tourVal) {
+      tourSelect.value = tourVal;
+    }
+  });
 });
 
 // Mobile menu toggle
@@ -1596,7 +1890,9 @@ document.getElementById("tourForm").addEventListener("submit", function(event) {
   const date = document.getElementById("date").value || "-";
   const travelers = document.getElementById("travelers").value || "-";
   const tourSelect = document.getElementById("tour");
-  const tour = tourSelect.options[tourSelect.selectedIndex]?.text || "-";
+  const tour = tourSelect.value ? tourSelect.options[tourSelect.selectedIndex].text : "-";
+  const durSelect = document.getElementById("duration");
+  const duration = durSelect.value ? durSelect.options[durSelect.selectedIndex].text : "-";
   const message = document.getElementById("message").value || "-";
 
   const inquiry = [
@@ -1607,6 +1903,7 @@ document.getElementById("tourForm").addEventListener("submit", function(event) {
     `${dict.wa_date}: ${date}`,
     `${dict.wa_travelers}: ${travelers}`,
     `${dict.wa_exp}: ${tour}`,
+    `${dict.wa_dur}: ${duration}`,
     `${dict.wa_msg}: ${message}`
   ].join("\n");
 
