@@ -1,41 +1,71 @@
 # Two Roots Travel Georgia
 
-**Two Roots Travel Georgia** is a multilingual travel and hospitality web platform introducing international visitors to Georgia's nature, heritage, culture, and bespoke 1- and 2-day travel experiences — available in **English**, **Georgian (ქართული)**, **Russian (Русский)**, and **Arabic (العربية)** with full right-to-left (`RTL`) support. Every guest is served exclusively by local staff (**local guide, local driver, and local host**) in a genuinely Georgian and traditional atmosphere.
+**One Brand. Two Directions. Personalized Travel Experiences.**  
+*From Georgia to the World — Personally Planned, Locally Connected.*
 
-🌐 **Live Website:** [https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/](https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/)
+## Overview
 
----
+**Two Roots Travel Georgia** is a dual-direction private travel and destination management platform built around two core strategic pillars:
 
-## ✨ Key Features
-
-- **4-Language Instant Switcher (`EN` / `ქარ` / `РУС` / `عربي`):** Translates navigation, headings, route cards, tailor-made 1- and 2-day programs, local team highlights, gallery, form fields, duration options, and the generated WhatsApp inquiry message, saving the selected language in `localStorage`.
-- **Full Arabic RTL & Typography Support:** Automatically switches direction (`dir="rtl"`) and applies `Amiri` and `Tajawal` fonts for Arabic alongside `Cormorant Garamond`, `Plus Jakarta Sans`, and `Noto Sans Georgian`.
-- **Local Guide, Local Driver & Local Host:** Highlights exclusive service by local specialists in an authentic Georgian and traditional setting.
-- **Tailor-Made 1 & 2 Day Signature Programs:**
-  - **Georgian Wine Cellar & Regional Supra:** Private wine cellars (*marani*) curated to the guest's palate paired with a traditional regional *Supra* feast (1–2 days).
-  - **Aragvi Rafting & Caucasus Active Adventures:** River rafting on the Aragvi and Caucasus mountain waters combined with active sports and mountain routes (1–2 days).
-  - **Bespoke Horseback Expedition:** Custom-planned horseback riding across mountain ridges, forest trails, and valleys at the guest's pace (1–2 days).
-- **Routes, Gallery & Lightbox:** Includes *Mtskheta & Heritage*, *Caucasus & Mountains*, and *Culture & Hospitality*, plus an interactive visual gallery with full-screen Lightbox preview.
-- **Direct WhatsApp Inquiry Form:** Builds a localized message with travelers count, chosen experience, duration (`1 Day` / `2 Days` / `Multi-Day / Custom`), travel date, and notes, opening WhatsApp (`+995 599 426 782`).
-- **Connected Brand Ecosystem:** Connects **Two Roots Travel Georgia** with **Two Roots Natakhtari**, **Two Roots Mtskheta**, and **Chargali Legacy**.
+1. **01 — Inbound Travel (`Discover Georgia`)**: Curated private journeys in Georgia for international visitors, delivered exclusively by local Georgian staff (local guide, local driver, and local host) in an authentic traditional atmosphere.
+2. **02 — Outbound Travel (`Travel Beyond Georgia`)**: Personalized international travel planning from Georgia to selected destinations across the Middle East and Africa, built in cooperation with vetted local partners and offering optional professional travel accompaniment.
 
 ---
 
-## 📁 Media & File Structure
+## Strategic Brand Structure
 
-```text
-Two-Roots-Travel-Georgia/
-├── index.html                                    # Single-page app, styles, 4-language dictionary, lightbox & WhatsApp script
-├── README.md                                     # Repository documentation
-├── Screenshot_20261130_091925_ChatGPT.jpg        # 1) Corner cover logo / small emblem
-├── Screenshot_20261204_224628_Facebook.jpg       # 2) Jvari Monastery over Mtskheta & Aragvi-Mtkvari confluence
-├── file_1792875184538.png                        # 3) Guest hotel accommodation / check-in
-├── file_000000006a5482119e5a596666886808.png     # 4) Promotional render with Old Tbilisi views
-├── Screenshot_20261201_192622_Gallery.jpg        # 5) Helicopter on the Caucasus peak
-├── 4.jpg                                         # 6) Pshavi, Chargali & the world of Vazha-Pshavela
-├── file_0000000013508211b295951615f49ad7.png     # 7) Museum wall with Tamara Razikashvili genealogy
-├── Screenshot_20261106_164300_ChatGPT.jpg        # 8) View from the Caucasus mountains
-├── file_00000000d518820e9dc464b24bda4ee4.png     # 9) Regional traditional Supra & wine
-├── file_0000000014408211b33bac4432c295f6.png     # 10) Extreme & rafting on the Aragvi River
-├── file_0000000063d4821195e5cd40c747a1d5.png     # 11) Horseback expedition in the mountains
-└── file_00000000d86c8211b409cdc9969d0029.png     # 12) Farewell send-off at Tbilisi Airport
+### 01 — Inbound Travel: Discover Georgia
+* **Core Focus**: Private 1- and 2-day heritage, mountain, wine, and active journeys across Georgia.
+* **Local Team Promise**:
+  * **Local Guide**: Authentic cultural and historical storytelling by local specialists.
+  * **Local Driver**: Safe, reliable transportation across cities, valleys, and mountain passes.
+  * **Local Host**: Personal Georgian hospitality in family cellars and traditional settings.
+  * **Georgian Atmosphere**: Genuine regional traditions preserved in every detail.
+* **Featured Routes & Bespoke Experiences**:
+  * Tbilisi & Mtskheta Heritage (1 Day)
+  * Kazbegi & High Caucasus (1–2 Days)
+  * Kakheti & Qvevri Traditions (1–2 Days)
+  * Bespoke Wine Cellars & Regional Supra
+  * Aragvi River Rafting
+  * Private Horseback Tours
+
+### 02 — Outbound Travel: Travel Beyond Georgia
+* **Core Focus**: Tailor-made journeys originating from Georgia to the Middle East & Africa.
+* **Three Distinct Service Pillars**:
+  1. **Individual Travel Planning**: Custom itineraries designed around personal interests, pace, schedule, and budget.
+  2. **Full Organization with Local Partners**: End-to-end coordination with carefully selected local operators, guides, and hospitality providers in each destination.
+  3. **Optional Professional Accompaniment**: Flexible choice to travel independently with full local support or alongside an experienced professional travel representative (offered strictly as an optional service).
+* **Featured Destinations**:
+  * **Dubai, UAE** — Modern luxury, architecture, desert experiences, and Arabian hospitality.
+  * **Jordan** — Ancient civilizations, Petra, desert landscapes, and cultural heritage.
+  * **Egypt** — Timeless history, ancient monuments, Nile experiences, and Red Sea escapes.
+  * **Kenya** — Authentic African safaris, wildlife, nature, and cultural encounters.
+  * **Uganda** — Extraordinary nature, mountain gorilla experiences, lakes, and adventure.
+  * **Tanzania** — Serengeti safaris, Mount Kilimanjaro, Zanzibar, and iconic landscapes.
+
+---
+
+## Technical Architecture
+
+* **Single-Page Static Web Application (`index.html`)**: Lightweight, zero-dependency HTML5, CSS3, and vanilla JavaScript implementation ready for GitHub Pages or static hosting.
+* **Design System**:
+  * Palette: Deep Emerald (`#0a1f1d`, `#11302d`), Warm Gold (`#c9a66b`, `#d8b982`), Ivory (`#f8f6f0`), and Sand (`#efeae0`).
+  * Typography: `Cormorant Garamond` for display headings, `Plus Jakarta Sans` & `Noto Sans Georgian` for body copy, and `Amiri` / `Tajawal` for RTL Arabic support.
+* **Interactive Features**:
+  * Responsive glassmorphism navigation header with mobile drawer toggle.
+  * Multi-language direction switcher (`EN`, `ქარ`, `РУС`, `عربي` with automatic `dir="rtl"` handling).
+  * Pre-populated inquiry routing from any Inbound route or Outbound destination card directly into the booking form.
+  * Full-screen image gallery lightbox modal and IntersectionObserver scroll animations.
+
+---
+
+## Brand Ecosystem
+
+* **Two Roots Travel Georgia** — Inbound & Outbound Private Travel
+* **Two Roots Natakhtari** — [Ecosystem Portal](https://two-roots-mtskheta.github.io/two-roots-natakhtari/)
+
+---
+
+## License & Copyright
+
+© 2026 **Two Roots Travel Georgia**. All rights reserved.
