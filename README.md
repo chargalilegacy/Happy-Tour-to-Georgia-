@@ -1,27 +1,27 @@
 
-# HAPPY TOUR TO GEORGIA 🇬🇪
+# 🇬🇪 HAPPY TOUR TO GEORGIA
 
 ### Discover Georgia. Experience Something Special.
 
-Welcome to **Happy Tour to Georgia** — a gateway to discovering the extraordinary beauty, cultural heritage, history and hospitality of Georgia.
+Welcome to **Happy Tour to Georgia** — your gateway to discovering the natural beauty, cultural heritage, history and hospitality of Georgia.
 
-Our mission is to introduce international travelers to Georgia through meaningful travel experiences, cultural discovery and personalized journey planning.
+We aim to connect international travelers with authentic Georgian experiences through cultural discovery, mountain adventures and personalized travel planning.
 
 ---
 
-## 🇬🇪 Discover Georgia
+## 🌍 DISCOVER GEORGIA
 
-Georgia is a country where ancient history meets breathtaking landscapes.
+Georgia is a remarkable destination where ancient traditions meet breathtaking landscapes.
 
-From the historic capital region of Mtskheta to the majestic Caucasus Mountains, Georgia offers unforgettable experiences, remarkable cultural heritage and authentic hospitality.
+From the historic heritage of Mtskheta to the majestic Caucasus Mountains, every journey offers an opportunity to experience something extraordinary.
 
-## 🌍 Our Travel Experiences
+## ✨ OUR TRAVEL EXPERIENCES
 
 ### 1. Mtskheta & Georgian Heritage
-Explore historic Mtskheta, ancient architecture, cultural landmarks and Georgia's rich historical identity.
+Discover historic Mtskheta, ancient architecture, cultural landmarks and Georgia's rich historical identity.
 
 ### 2. Caucasus & Mountain Adventures
-Discover spectacular mountain landscapes, valleys and the natural beauty of the Georgian Caucasus.
+Explore spectacular mountain landscapes, valleys and the natural beauty of the Georgian Caucasus.
 
 ### 3. Culture & Georgian Hospitality
 Experience Georgian traditions, history, local culture and the warmth of Georgian hospitality.
@@ -33,48 +33,51 @@ Plan your journey according to your travel dates, interests and preferred destin
 
 ---
 
-## 📍 Our Destination
+## 📍 OUR DESTINATION
 
 - **Country:** Georgia
 - **Region:** Caucasus
 - **Travel Focus:** Nature | Culture | Heritage | Adventure
 - **Audience:** International Travelers
+- **Travel Services:** Private Tours | Group Journeys | Personalized Experiences
 
 ---
 
-## 📸 Visual Identity & Brand Assets
+## 📸 VISUAL IDENTITY
 
-The project uses original visual materials stored directly in this repository.
+Our visual presentation combines Georgian destination imagery with the identity of our wider brand ecosystem.
 
-### Main Destination Photography
-`Screenshot_20261130_091925_ChatGPT.jpg`
+### Main Destination Image
 
-Used for the main website presentation and destination imagery.
-
-### Two Roots Brand Logo
 `Screenshot_20261204_224628_Facebook.jpg`
 
-Used as a small brand identity element in the website header.
+Used as the main panoramic visual on the website.
+
+### Two Roots Brand Logo
+
+`Screenshot_20261130_091925_ChatGPT.jpg`
+
+Displayed as a supporting brand identity element in the website header.
 
 ---
 
-## 📩 Contact & Travel Inquiries
+## 📩 CONTACT & TRAVEL INQUIRIES
 
 Planning a journey to Georgia?
 
-Contact us to discuss your travel preferences and request information.
+Contact us to discuss your travel preferences, travel dates and group size.
 
 **WhatsApp:** +995 599 426 782
 
 **Email:** tworoots.mtskheta@gmail.com
 
-[Contact us via WhatsApp](https://wa.me/995599426782)
+[Chat with us on WhatsApp](https://wa.me/995599426782)
 
 ---
 
-## 🌳 Part of a Georgian Brand Ecosystem
+## 🌳 PART OF A GEORGIAN BRAND ECOSYSTEM
 
-Happy Tour to Georgia operates as part of a wider Georgian brand ecosystem, alongside two complementary but independently positioned initiatives.
+Happy Tour to Georgia is part of a wider Georgian brand ecosystem consisting of three complementary but independently positioned initiatives.
 
 ### TWO ROOTS
 **Commercial Real Estate Development**
@@ -84,17 +87,22 @@ Commercial real estate development and long-term leasing opportunities in Natakh
 Website:
 https://two-roots-mtskheta.github.io/two-roots-natakhtari/
 
+### HAPPY TOUR TO GEORGIA
+**International Tourism & Travel Experiences**
+
+A tourism initiative introducing international visitors to Georgia's natural landscapes, cultural heritage, history and hospitality.
+
 ### CHARGALI LEGACY
 **Cultural Heritage & Historical Identity**
 
-A cultural and historical heritage initiative dedicated to Georgian identity, ancestry, family history and the legacy of Chargali.
+A cultural and historical initiative dedicated to Georgian identity, ancestry, family history and the legacy of Chargali.
 
 Website:
 https://chargali-legacy.blogspot.com/
 
 ---
 
-## 💻 Website & Technology
+## 💻 WEBSITE & TECHNOLOGY
 
 The website is developed using:
 
@@ -121,22 +129,20 @@ Happy-Tour-to-Georgia-/
 
 ---
 
-## 🎯 Our Vision
+## 🎯 OUR VISION
 
 To present Georgia as an exceptional international travel destination through its natural landscapes, cultural identity, historical heritage and renowned hospitality.
 
-We aim to create meaningful connections between international visitors and the authentic spirit of Georgia.
+We believe that every journey is an opportunity to discover not only a country, but also its people, traditions and spirit.
 
 ---
 
-### HAPPY TOUR TO GEORGIA
+# HAPPY TOUR TO GEORGIA
 
-**Discover the Country. Experience Its Spirit.**
-
----
+### Discover the Country. Experience Its Spirit.
 
 © 2026 Happy Tour to Georgia
 
-Part of a Georgian Brand Ecosystem.
+**Part of a Georgian Brand Ecosystem**
 
-**TWO ROOTS | HAPPY TOUR TO GEORGIA | CHARGALI LEGACY**
+TWO ROOTS | HAPPY TOUR TO GEORGIA | CHARGALI LEGACY
