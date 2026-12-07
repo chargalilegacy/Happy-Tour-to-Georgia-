@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Two Roots Travel Georgia | Inbound &amp; Outbound Journeys</title>
-<meta name="description" content="Two Roots Travel Georgia — Discover Georgia for international visitors and Travel Beyond Georgia for personalized journeys from Georgia to the Middle East & Africa.">
+<title>Two Roots Travel Georgia | Inbound &amp; Outbound Tourism</title>
+<meta name="description" content="Two Roots Travel Georgia — From Georgia to the world — and from the world to Georgia. Inbound Discover Georgia and Outbound Travel Beyond Georgia.">
 <meta name="theme-color" content="#0a1f1d">
 
 <!-- Refined Typography for EN, KA, RU & AR (Amiri & Tajawal for Arabic) -->
@@ -290,22 +290,22 @@ nav a:hover::after {
   background:
     linear-gradient(
       115deg,
-      rgba(10, 31, 29, 0.93) 0%,
-      rgba(10, 31, 29, 0.74) 52%,
-      rgba(10, 31, 29, 0.36) 100%
+      rgba(10, 31, 29, 0.94) 0%,
+      rgba(10, 31, 29, 0.78) 54%,
+      rgba(10, 31, 29, 0.38) 100%
     ),
-    url("./Screenshot_20261204_224628_Facebook.jpg") center/cover no-repeat;
+    url("https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
 }
 
 [dir="rtl"] .hero {
   background:
     linear-gradient(
       245deg,
-      rgba(10, 31, 29, 0.93) 0%,
-      rgba(10, 31, 29, 0.74) 52%,
-      rgba(10, 31, 29, 0.36) 100%
+      rgba(10, 31, 29, 0.94) 0%,
+      rgba(10, 31, 29, 0.78) 54%,
+      rgba(10, 31, 29, 0.38) 100%
     ),
-    url("./Screenshot_20261204_224628_Facebook.jpg") center/cover no-repeat;
+    url("https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
 }
 
 .hero::after {
@@ -345,9 +345,9 @@ nav a:hover::after {
 }
 
 .hero h1 {
-  font-size: clamp(42px, 6.2vw, 74px);
+  font-size: clamp(40px, 6vw, 72px);
   line-height: 1.08;
-  margin: 22px 0 20px;
+  margin: 22px 0 18px;
   font-weight: 600;
 }
 
@@ -359,7 +359,7 @@ nav a:hover::after {
 }
 
 [dir="rtl"] .hero h1 {
-  font-size: clamp(40px, 5.8vw, 68px);
+  font-size: clamp(38px, 5.6vw, 66px);
   line-height: 1.25;
 }
 
@@ -368,10 +368,25 @@ nav a:hover::after {
   font-weight: 700;
 }
 
-.hero p {
-  font-size: 18px;
-  color: rgba(255, 255, 255, 0.88);
-  max-width: 700px;
+.hero-lead {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--gold-400);
+  max-width: 740px;
+  margin-bottom: 12px;
+}
+
+.hero-desc {
+  font-size: 17px;
+  color: rgba(255, 255, 255, 0.92);
+  max-width: 740px;
+  margin-bottom: 12px;
+}
+
+.hero-desc-secondary {
+  font-size: 16.5px;
+  color: rgba(255, 255, 255, 0.84);
+  max-width: 740px;
   margin-bottom: 28px;
 }
 
@@ -389,7 +404,7 @@ nav a:hover::after {
   gap: 4px;
   padding: 15px 18px;
   border-radius: var(--radius-md);
-  background: rgba(10, 31, 29, 0.76);
+  background: rgba(10, 31, 29, 0.78);
   border: 1px solid rgba(201, 166, 107, 0.32);
   backdrop-filter: blur(10px);
   transition: border-color 0.25s ease, transform 0.25s ease, background 0.25s ease;
@@ -695,7 +710,7 @@ section {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
+  object-position: center;
   display: block;
   transition: transform 0.6s ease;
 }
@@ -1066,7 +1081,7 @@ section {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
+  object-position: center;
   display: block;
   transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -1601,7 +1616,8 @@ footer p + p {
     <a class="partner"
        href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/"
        target="_blank" rel="noopener">
-      <img src="./Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots logo">
+      <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=200&q=80"
+           alt="Two Roots Ecosystem">
       <div>
         <small data-i18n="brand_eco">ONE ECOSYSTEM</small>
         <strong>TWO ROOTS</strong>
@@ -1621,11 +1637,19 @@ footer p + p {
 
       <h1>
         <span class="title-main" data-i18n="hero_h1_main" style="display:inline;color:#fff;font-style:normal;">Two Roots Travel Georgia.</span>
-        <span data-i18n="hero_h1_sub">Inbound &amp; Outbound Journeys.</span>
+        <span data-i18n="hero_h1_sub">Inbound &amp; Outbound Tourism.</span>
       </h1>
 
-      <p data-i18n="hero_p">
-        From Georgia to the World — Personally Planned, Locally Connected. Discover Georgia with heartfelt local hospitality, or travel beyond Georgia on tailored journeys across the Middle East and Africa.
+      <p class="hero-lead" data-i18n="hero_lead">
+        From Georgia to the world — and from the world to Georgia.
+      </p>
+
+      <p class="hero-desc" data-i18n="hero_p1">
+        We create personalized travel experiences that combine individual planning, trusted local partners, and authentic impressions.
+      </p>
+
+      <p class="hero-desc-secondary" data-i18n="hero_p2">
+        Discover Georgia with its culture, traditions, and warm hospitality, or travel across the Middle East and Africa — with professionally planned routes tailored to you.
       </p>
 
       <div class="hero-pillars">
@@ -1694,7 +1718,7 @@ footer p + p {
     <div class="tour-grid">
       <article class="tour-card reveal">
         <div class="tour-card-media">
-          <img src="./tbilisi-mtskheta.jpg" alt="Tbilisi and Mtskheta" onerror="this.src='./Screenshot_20261204_224628_Facebook.jpg'">
+          <img src="https://images.unsplash.com/photo-1565008576549-57569a49371d?auto=format&fit=crop&w=900&q=80" alt="Tbilisi and Mtskheta Heritage">
           <span class="duration-pill" data-i18n="dur_1d">1 Day</span>
         </div>
         <div class="tour-info">
@@ -1710,7 +1734,7 @@ footer p + p {
 
       <article class="tour-card reveal">
         <div class="tour-card-media">
-          <img src="./kazbegi.jpg" alt="Kazbegi and Gudauri" onerror="this.src='./Screenshot_20261204_224628_Facebook.jpg'">
+          <img src="https://images.unsplash.com/photo-1580834341580-8c17a3a630ca?auto=format&fit=crop&w=900&q=80" alt="Kazbegi and High Caucasus">
           <span class="duration-pill" data-i18n="dur_1_2d">1–2 Days</span>
         </div>
         <div class="tour-info">
@@ -1726,7 +1750,7 @@ footer p + p {
 
       <article class="tour-card reveal">
         <div class="tour-card-media">
-          <img src="./kakheti.jpg" alt="Kakheti Wine Region" onerror="this.src='./Screenshot_20261204_224628_Facebook.jpg'">
+          <img src="https://images.unsplash.com/photo-1516594915697-87eb3b1c14ea?auto=format&fit=crop&w=900&q=80" alt="Kakheti Wine Region">
           <span class="duration-pill" data-i18n="dur_1_2d">1–2 Days</span>
         </div>
         <div class="tour-info">
@@ -1748,7 +1772,7 @@ footer p + p {
     <div class="tour-grid">
       <article class="tour-card signature-card reveal">
         <div class="tour-card-media">
-          <img src="./wine-cellar.jpg" alt="Bespoke Wine Cellars and Regional Supra" onerror="this.src='./Screenshot_20261204_224628_Facebook.jpg'">
+          <img src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=900&q=80" alt="Bespoke Wine Cellars and Regional Supra">
           <span class="duration-pill" data-i18n="dur_bespoke">Bespoke</span>
         </div>
         <div class="tour-info">
@@ -1768,7 +1792,7 @@ footer p + p {
 
       <article class="tour-card signature-card reveal">
         <div class="tour-card-media">
-          <img src="./aragvi-rafting.jpg" alt="Aragvi River Rafting" onerror="this.src='./Screenshot_20261204_224628_Facebook.jpg'">
+          <img src="https://images.unsplash.com/photo-1530866495561-507c9faab2ed?auto=format&fit=crop&w=900&q=80" alt="Aragvi River Rafting">
           <span class="duration-pill" data-i18n="dur_active">Active</span>
         </div>
         <div class="tour-info">
@@ -1788,7 +1812,7 @@ footer p + p {
 
       <article class="tour-card signature-card reveal">
         <div class="tour-card-media">
-          <img src="./horseback-tour.jpg" alt="Private Horseback Tours" onerror="this.src='./Screenshot_20261204_224628_Facebook.jpg'">
+          <img src="https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=900&q=80" alt="Private Horseback Tours">
           <span class="duration-pill" data-i18n="dur_private">Private</span>
         </div>
         <div class="tour-info">
@@ -1860,7 +1884,7 @@ footer p + p {
     <div class="destinations-grid">
       <article class="destination-card reveal">
         <div class="destination-media">
-          <img src="https://images.openai.com/static-rsc-4/WO6hxqcJRXzN1ArjV0VLsXd3-u0YNiozKEJB1l7lSxkGMN8SVrvObVBoCaIPzNPAzS7JxlpGn0g2Rfa2TlVNhLtt_FlfuKDjeDIH4-uvYKYevcQzpscZUZbAKir6VJA7LyELA0Zbs7SwZHDja-dd4uJKyAGAw7M6S2E-1fVGQmJjP7M9hBqQgW23dF3Qk2J2?purpose=fullsize" alt="Dubai, UAE">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80" alt="Dubai, UAE">
           <span class="region-tag" data-i18n="reg_me">Middle East</span>
         </div>
         <div class="destination-body">
@@ -1874,7 +1898,7 @@ footer p + p {
 
       <article class="destination-card reveal">
         <div class="destination-media">
-          <img src="https://images.openai.com/static-rsc-4/QDUenSzrnOD0WvfuutOyMt-IQBb1lCNLSgMKESFQ2tpkTBiqgl4mZ8AWZ02xqjsQuvwp6nWWhemR6Iu1QLJFYB2vRslajFE6UzQK4i4jZAdmqbI2fzEtrr28vns6mFFOgzVfxqd3vMfzJa3uQfSjEoXEmn-PFwT6MnFhB9GYtsIlMiq8d_Bn0YswiRaeN-Ua?purpose=fullsize" alt="Jordan — Petra">
+          <img src="https://images.unsplash.com/photo-1579606032821-4e6161c81bd3?auto=format&fit=crop&w=900&q=80" alt="Jordan — Petra">
           <span class="region-tag" data-i18n="reg_me">Middle East</span>
         </div>
         <div class="destination-body">
@@ -1888,7 +1912,7 @@ footer p + p {
 
       <article class="destination-card reveal">
         <div class="destination-media">
-          <img src="https://images.openai.com/static-rsc-4/3sbmUikmJqN1VHD6v1Wa1scR7KYVvyqsdT9HWPv94kNXKRzzumUDi1e9-bjqIyaWe7pg1UgxROeyQNf_hND8TxDbJw-LWhWYqL5olIPEFJFwRiHjPllue1qSIVEucowsNIBUn-s5Ihb-osjpcG_OMo7E_1W8Bt-iHbH2w_LHPQxpd9HlAhFITkxEvSrTotuq?purpose=fullsize" alt="Egypt — Pyramids">
+          <img src="https://images.unsplash.com/photo-1539768942893-daf53e448371?auto=format&fit=crop&w=900&q=80" alt="Egypt — Pyramids">
           <span class="region-tag" data-i18n="reg_mena">Middle East &amp; North Africa</span>
         </div>
         <div class="destination-body">
@@ -1902,7 +1926,7 @@ footer p + p {
 
       <article class="destination-card reveal">
         <div class="destination-media">
-          <img src="https://images.openai.com/static-rsc-4/VvVejiis4Xg68rW8AA4nVLK-47w3iYN18i5SoOqdfhfrr_IxiVUSiVgSavvKLlakPEnShFo7Vk7_mPceDkmjXJo_0J-RTlYz1rdjx37ES8BHro0aByEtzfGR4gOztvTPlSufchrerNxvAKkVZLjfYVF-jW0JJ3Id8_5f-o3f_SOIcgA38eQtQGk4caAoQg0i?purpose=fullsize" alt="Kenya Safari">
+          <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=900&q=80" alt="Kenya Safari">
           <span class="region-tag" data-i18n="reg_ea">East Africa</span>
         </div>
         <div class="destination-body">
@@ -1916,7 +1940,7 @@ footer p + p {
 
       <article class="destination-card reveal">
         <div class="destination-media">
-          <img src="https://images.openai.com/static-rsc-4/PGG6vwB2nZ8wcvbG9ev0E9dq80VQwi8b8Bi15FP3kxh3AKeS4gdVsnZ-SHb7mLL9CjjMxfyHNSgQftpCFZaWVSD2sEk18lUAFm2n7UsY26Ttyxkm9fF9MOcKob51mnDlD0UB20Vm2cmppRKM_WI12J_PPdgzTaicC7rX4kahOI2QCfj2yUyOr42JKnL_9vAi?purpose=fullsize" alt="Uganda — Bwindi and Wildlife">
+          <img src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=900&q=80" alt="Uganda — Wildlife & Lakes">
           <span class="region-tag" data-i18n="reg_ea">East Africa</span>
         </div>
         <div class="destination-body">
@@ -1930,7 +1954,7 @@ footer p + p {
 
       <article class="destination-card reveal">
         <div class="destination-media">
-          <img src="https://images.openai.com/static-rsc-4/VZRG3nrJymlEKX7rFoYBPRaF99jAMgmSGJtwhK1m6tD6aQcKGpztqw1w5rQONSgwbobN8RxNwTFunPr8fwT772OHTZiBG0UdKBOtYCtnmuZ_23CMcTvmrJ4Dmb-0mkac5w-V0FJy-m2pnT-V4NxaK2_zrfdnTY6G0RBuV7Gm3v18iFeZwp4J6L7W_NWQBu82?purpose=fullsize" alt="Tanzania — Serengeti and Kilimanjaro">
+          <img src="https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=900&q=80" alt="Tanzania — Serengeti & Kilimanjaro">
           <span class="region-tag" data-i18n="reg_ea">East Africa</span>
         </div>
         <div class="destination-body">
@@ -1962,16 +1986,16 @@ footer p + p {
 
     <div class="gallery-grid">
       <div class="gallery-item reveal">
-        <img src="./Screenshot_20261204_224628_Facebook.jpg" alt="Two Roots Travel Georgia">
+        <img src="https://images.unsplash.com/photo-1539635278303-d4002c07eae3?auto=format&fit=crop&w=900&q=80" alt="Mountain Adventure & Heritage">
       </div>
       <div class="gallery-item reveal">
-        <img src="https://images.openai.com/static-rsc-4/WO6hxqcJRXzN1ArjV0VLsXd3-u0YNiozKEJB1l7lSxkGMN8SVrvObVBoCaIPzNPAzS7JxlpGn0g2Rfa2TlVNhLtt_FlfuKDjeDIH4-uvYKYevcQzpscZUZbAKir6VJA7LyELA0Zbs7SwZHDja-dd4uJKyAGAw7M6S2E-1fVGQmJjP7M9hBqQgW23dF3Qk2J2?purpose=fullsize" alt="Dubai Skyline">
+        <img src="https://images.unsplash.com/photo-1542401886-65d6c61db217?auto=format&fit=crop&w=900&q=80" alt="Desert Dunes Expedition">
       </div>
       <div class="gallery-item reveal">
-        <img src="https://images.openai.com/static-rsc-4/QDUenSzrnOD0WvfuutOyMt-IQBb1lCNLSgMKESFQ2tpkTBiqgl4mZ8AWZ02xqjsQuvwp6nWWhemR6Iu1QLJFYB2vRslajFE6UzQK4i4jZAdmqbI2fzEtrr28vns6mFFOgzVfxqd3vMfzJa3uQfSjEoXEmn-PFwT6MnFhB9GYtsIlMiq8d_Bn0YswiRaeN-Ua?purpose=fullsize" alt="Petra, Jordan">
+        <img src="https://images.unsplash.com/photo-1503177119275-0aa32b3a9368?auto=format&fit=crop&w=900&q=80" alt="Ancient Monuments & Nile">
       </div>
       <div class="gallery-item reveal">
-        <img src="https://images.openai.com/static-rsc-4/VvVejiis4Xg68rW8AA4nVLK-47w3iYN18i5SoOqdfhfrr_IxiVUSiVgSavvKLlakPEnShFo7Vk7_mPceDkmjXJo_0J-RTlYz1rdjx37ES8BHro0aByEtzfGR4gOztvTPlSufchrerNxvAKkVZLjfYVF-jW0JJ3Id8_5f-o3f_SOIcgA38eQtQGk4caAoQg0i?purpose=fullsize" alt="Safari in Kenya">
+        <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?auto=format&fit=crop&w=900&q=80" alt="African Savanna Sunset">
       </div>
     </div>
   </section>
@@ -2130,7 +2154,7 @@ const CONTACT_EMAIL = "tworoots.travel.georgia@gmail.com";
 
 const translations = {
   en: {
-    page_title: "Two Roots Travel Georgia | Inbound & Outbound Journeys",
+    page_title: "Two Roots Travel Georgia | Inbound & Outbound Tourism",
     nav_home: "Home",
     nav_tours: "Discover Georgia",
     nav_outbound: "Travel Beyond",
@@ -2141,8 +2165,10 @@ const translations = {
 
     hero_eyebrow: "One Brand · Two Strategic Directions",
     hero_h1_main: "Two Roots Travel Georgia.",
-    hero_h1_sub: "Inbound & Outbound Journeys.",
-    hero_p: "From Georgia to the World — Personally Planned, Locally Connected. Discover Georgia with heartfelt local hospitality, or travel beyond Georgia on tailored journeys across the Middle East and Africa.",
+    hero_h1_sub: "Inbound & Outbound Tourism.",
+    hero_lead: "From Georgia to the world — and from the world to Georgia.",
+    hero_p1: "We create personalized travel experiences that combine individual planning, trusted local partners, and authentic impressions.",
+    hero_p2: "Discover Georgia with its culture, traditions, and warm hospitality, or travel across the Middle East and Africa — with professionally planned routes tailored to you.",
     pillar1_badge: "01 — INBOUND TRAVEL",
     pillar1_title: "Discover Georgia",
     pillar1_desc: "International visitors exploring Georgia",
@@ -2271,7 +2297,7 @@ const translations = {
   },
 
   ka: {
-    page_title: "Two Roots Travel Georgia | შემომყვანი და გამყვანი მოგზაურობა",
+    page_title: "Two Roots Travel Georgia | შემომყვანი და გამყვანი ტურიზმი",
     nav_home: "მთავარი",
     nav_tours: "აღმოაჩინე საქართველო",
     nav_outbound: "საქართველოს მიღმა",
@@ -2282,8 +2308,10 @@ const translations = {
 
     hero_eyebrow: "ერთი ბრენდი · ორი სტრატეგიული მიმართულება",
     hero_h1_main: "Two Roots Travel Georgia.",
-    hero_h1_sub: "შემომყვანი და გამყვანი მოგზაურობა.",
-    hero_p: "საქართველოდან მსოფლიოსკენ — პირადად დაგეგმილი, ადგილობრივად დაკავშირებული. აღმოაჩინეთ საქართველო გულთბილი ადგილობრივი მასპინძლობით ან იმოგზაურეთ ახლო აღმოსავლეთსა და აფრიკაში.",
+    hero_h1_sub: "შემომყვანი და გამყვანი ტურიზმი.",
+    hero_lead: "საქართველოდან მსოფლიოსკენ — და მსოფლიოდან საქართველოსკენ.",
+    hero_p1: "ჩვენ ვქმნით პერსონალიზებულ სამოგზაურო გამოცდილებას, რომელიც აერთიანებს ინდივიდუალურ დაგეგმვას, სანდო ადგილობრივ პარტნიორებსა და ავთენტურ შთაბეჭდილებებს.",
+    hero_p2: "აღმოაჩინეთ საქართველო მისი კულტურით, ტრადიციებითა და გულთბილი მასპინძლობით, ან იმოგზაურეთ ახლო აღმოსავლეთსა და აფრიკაში — პროფესიონალურად დაგეგმილი და თქვენზე მორგებული მარშრუტებით.",
     pillar1_badge: "01 — შემომყვანი ტურიზმი",
     pillar1_title: "Discover Georgia",
     pillar1_desc: "უცხოელი სტუმრებისთვის საქართველოს გაცნობა",
@@ -2423,8 +2451,10 @@ const translations = {
 
     hero_eyebrow: "Один бренд · Два стратегических направления",
     hero_h1_main: "Two Roots Travel Georgia.",
-    hero_h1_sub: "Въездные и выездные путешествия.",
-    hero_p: "Из Грузии в мир — индивидуальное планирование и надежные локальные связи. Откройте Грузию с искренним гостеприимством или отправляйтесь на Ближний Восток и в Африку.",
+    hero_h1_sub: "Въездной и выездной туризм.",
+    hero_lead: "Из Грузии в мир — и из мира в Грузию.",
+    hero_p1: "Мы создаем персонализированный опыт путешествий, объединяющий индивидуальное планирование, надежных местных партнеров и подлинные впечатления.",
+    hero_p2: "Откройте Грузию с ее культурой, традициями и теплым гостеприимством или отправляйтесь на Ближний Восток и в Африку — по профессионально спланированным маршрутам, созданным специально для вас.",
     pillar1_badge: "01 — ВЪЕЗДНОЙ ТУРИЗМ",
     pillar1_title: "Discover Georgia",
     pillar1_desc: "Путешествия по Грузии для гостей из-за рубежа",
@@ -2553,7 +2583,7 @@ const translations = {
   },
 
   ar: {
-    page_title: "Two Roots Travel Georgia | رحلات إلى جورجيا وإليها",
+    page_title: "Two Roots Travel Georgia | السياحة الوافدة والصادرة",
     nav_home: "الرئيسية",
     nav_tours: "اكتشف جورجيا",
     nav_outbound: "ما وراء جورجيا",
@@ -2564,8 +2594,10 @@ const translations = {
 
     hero_eyebrow: "علامة واحدة · اتجاهان استراتيجيان",
     hero_h1_main: "Two Roots Travel Georgia.",
-    hero_h1_sub: "رحلات داخل جورجيا وإلى الخارج.",
-    hero_p: "من جورجيا إلى العالم — تخطيط شخصي وروابط محلية موثوقة. اكتشف جورجيا بضيافة أصيلة أو سافر إلى الشرق الأوسط وأفريقيا برحلات مصممة خصيصاً لك.",
+    hero_h1_sub: "السياحة الوافدة والصادرة.",
+    hero_lead: "من جورجيا إلى العالم — ومن العالم إلى جورجيا.",
+    hero_p1: "نصمم تجارب سفر مخصصة تجمع بين التخطيط الفردي والشركاء المحليين الموثوقين والانطباعات الأصيلة.",
+    hero_p2: "اكتشف جورجيا بثقافتها وتقاليدها وضيافتها الدافئة، أو سافر إلى الشرق الأوسط وأفريقيا عبر مسارات مخططة باحتراف ومصممة خصيصاً لك.",
     pillar1_badge: "01 — السياحة إلى جورجيا",
     pillar1_title: "Discover Georgia",
     pillar1_desc: "للزوار الدوليين لاستكشاف جورجيا",
