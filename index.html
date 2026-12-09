@@ -2230,6 +2230,15 @@ footer strong {
   const charterFields = document.getElementById("charterFields");
   const feedbackEl = document.getElementById("formFeedback");
 
+  document.querySelectorAll("img").forEach(img => {
+    img.addEventListener("error", () => {
+      const src = img.getAttribute("src") || "";
+      if (!src || src.includes("?v=")) return;
+      const sep = src.includes("?") ? "&" : "?";
+      img.setAttribute("src", `${src}${sep}v=${Date.now()}`);
+    }, { once: true });
+  });
+
   function onScroll() {
     const scrollTop = window.scrollY || document.documentElement.scrollTop;
     const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
@@ -2410,7 +2419,7 @@ footer strong {
       d_tan: "Tanzania", d_tan_p: "Savanna, wildlife, and coastal relaxation.",
       d_egy: "Egypt", d_egy_p: "Historic landmarks, the Nile, and the Red Sea.",
       d_dub: "Dubai", d_dub_p: "Modern city life, desert, and smooth transfers.",
-      d_jor: "Jordan", d_jor_p: "Desert horizons, heritage sites, and calm hospitality.",
+      d_jor: "Jordan", d_jor_p: "Desert vistas, historic sites, and calm hospitality.",
       out_statement: "With local support — or accompanied by a representative.",
       out_close_p: "Send your dates and destination for a tailored proposal.",
       req_custom: "Custom Inquiry",
