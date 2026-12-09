@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="ka" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Two Roots Travel Georgia — Inbound, Outbound &amp; Private Aviation</title>
-<meta name="description" content="Two Roots Travel Georgia — personalized inbound journeys across Georgia, outbound travel across the Middle East and Africa, and private jet charter flights.">
+<title>Two Roots Travel Georgia</title>
+<meta name="description" content="Two Roots Travel Georgia — inbound journeys across Georgia, outbound travel across the Middle East and Africa, and private aviation charters.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -379,6 +379,10 @@ nav a:hover::after {
   font-style: italic;
   color: var(--gold-400);
   margin-bottom: 12px;
+}
+
+[lang="ka"] .hero-lead {
+  font-style: normal;
 }
 
 .hero p.hero-desc {
@@ -775,6 +779,10 @@ section {
   font-weight: 600;
 }
 
+[lang="ka"] .signature-divider span {
+  font-style: normal;
+}
+
 .signature-card {
   background: linear-gradient(180deg, #ffffff 0%, #fcfaf5 100%);
   border: 1px solid rgba(201, 166, 107, 0.5);
@@ -782,13 +790,6 @@ section {
 
 .signature-card .tour-card-media {
   height: 170px;
-}
-
-.signature-card .tour-card-media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
 }
 
 .sig-highlights {
@@ -866,6 +867,13 @@ section {
   text-transform: uppercase;
   color: var(--gold-600);
   margin-bottom: 8px;
+}
+
+[lang="ka"] .outbound-pillar-badge,
+[dir="rtl"] .outbound-pillar-badge {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 12px;
 }
 
 .outbound-pillar-body h3 {
@@ -955,6 +963,12 @@ section {
   z-index: 2;
 }
 
+[lang="ka"] .region-tag,
+[dir="rtl"] .region-tag {
+  letter-spacing: 0;
+  font-size: 11.5px;
+}
+
 .destination-body {
   padding: 22px 24px 24px;
   display: flex;
@@ -996,6 +1010,10 @@ section {
   line-height: 1.25;
 }
 
+[lang="ka"] .brand-statement {
+  font-style: normal;
+}
+
 .outbound-closing p {
   color: rgba(255, 255, 255, 0.84);
   font-size: 15px;
@@ -1021,6 +1039,10 @@ section {
   font-family: var(--font-display);
   font-size: clamp(20px, 2.4vw, 27px);
   font-style: italic;
+}
+
+[lang="ka"] .charter-section .section-heading p {
+  font-style: normal;
 }
 
 .charter-hero-photo {
@@ -1183,6 +1205,10 @@ section {
   font-size: 20px;
   font-style: italic;
   color: var(--gold-400);
+}
+
+[lang="ka"] .charter-taglines p {
+  font-style: normal;
 }
 
 .about-section {
@@ -1451,6 +1477,12 @@ textarea {
   transition: all 0.25s ease;
 }
 
+[lang="ka"] .ecosystem-links a,
+[dir="rtl"] .ecosystem-links a {
+  letter-spacing: 0;
+  font-size: 13.5px;
+}
+
 .ecosystem-links a:hover {
   background: var(--emerald-900);
   color: var(--gold-400);
@@ -1590,31 +1622,31 @@ footer strong {
     <img src="Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots Brand Logo" class="brand-logo-img">
     <div class="brand">
       TWO ROOTS
-      <span data-i18n="brand_eco">ONE ECOSYSTEM</span>
+      <span data-i18n="brand_eco">ერთი ეკოსისტემა</span>
     </div>
   </a>
 
   <nav id="mainNav">
-    <a href="#home" data-i18n="nav_home">Home</a>
-    <a href="#tours" data-i18n="nav_tours">Discover Georgia</a>
-    <a href="#outbound" data-i18n="nav_outbound">Travel Beyond</a>
-    <a href="#charter" data-i18n="nav_charter">Private Aviation</a>
-    <a href="#about" data-i18n="nav_about">About</a>
-    <a href="#contact" data-i18n="nav_contact">Contact</a>
+    <a href="#home" data-i18n="nav_home">მთავარი</a>
+    <a href="#tours" data-i18n="nav_tours">საქართველო</a>
+    <a href="#outbound" data-i18n="nav_outbound">საერთაშორისო</a>
+    <a href="#charter" data-i18n="nav_charter">კერძო ავიაცია</a>
+    <a href="#about" data-i18n="nav_about">ჩვენ შესახებ</a>
+    <a href="#contact" data-i18n="nav_contact">კონტაქტი</a>
   </nav>
 
   <div class="header-actions">
     <div class="lang-switcher" aria-label="Language selector">
-      <button type="button" class="lang-btn active" data-lang="en">EN</button>
-      <button type="button" class="lang-btn" data-lang="ka">KA</button>
+      <button type="button" class="lang-btn active" data-lang="ka">KA</button>
+      <button type="button" class="lang-btn" data-lang="en">EN</button>
       <button type="button" class="lang-btn" data-lang="ru">RU</button>
       <button type="button" class="lang-btn" data-lang="ar">AR</button>
     </div>
 
     <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener" class="partner">
       <div class="partner-text">
-        <small>PARTNER</small>
-        <strong>NATAKHTARI</strong>
+        <small data-i18n="partner_small">პარტნიორი</small>
+        <strong data-i18n="partner_strong">ნატახტარი</strong>
       </div>
     </a>
 
@@ -1626,43 +1658,43 @@ footer strong {
 
   <section class="hero" id="home">
     <div class="hero-content">
-      <span class="eyebrow" data-i18n="hero_eyebrow">One Brand · Three Strategic Directions</span>
+      <span class="eyebrow" data-i18n="hero_eyebrow">ერთი ბრენდი · სამი მიმართულება</span>
       <h1>
-        <span data-i18n="hero_h1_main">Two Roots Travel Georgia.</span>
-        <span data-i18n="hero_h1_sub">Inbound, Outbound &amp; Private Aviation.</span>
+        <span data-i18n="hero_h1_main">Two Roots Travel Georgia</span>
+        <span data-i18n="hero_h1_sub">შემომყვანი, გამყვანი ტურიზმი და კერძო ავიაცია</span>
       </h1>
       <div class="hero-media-banner">
-        <img src="Screenshot_20261209_000414_ChatGPT.jpg" alt="Two Roots Travel Georgia Private Aviation &amp; Chauffeur Service">
+        <img src="Screenshot_20261209_000414_ChatGPT.jpg" alt="Two Roots Travel Georgia">
       </div>
-      <p class="hero-lead" data-i18n="hero_lead">From Georgia to the world — and from the world to Georgia.</p>
+      <p class="hero-lead" data-i18n="hero_lead">საქართველოდან მსოფლიოში — და მსოფლიოდან საქართველოში.</p>
       <p class="hero-desc" data-i18n="hero_desc">
-        Personalized inbound journeys across Georgia, carefully curated outbound travel to the Middle East and Africa, and discreet private aviation charters.
+        ინდივიდუალური მოგზაურობები საქართველოში, დაგეგმილი მარშრუტები ახლო აღმოსავლეთსა და აფრიკაში და კერძო ავიაციის ჩარტერული რეისები.
       </p>
       <p class="hero-desc-secondary" data-i18n="hero_desc_sec">
-        Every itinerary is built around authentic local hosting, seamless logistics, and unhurried personal service.
+        თითოეული მარშრუტი იქმნება ადგილობრივი მასპინძლობის, გამართული ლოგისტიკისა და ყურადღებიანი სერვისის გათვალისწინებით.
       </p>
 
       <div class="hero-pillars">
         <a href="#tours" class="pillar-pill">
-          <small>01 · INBOUND</small>
-          <strong>Georgia</strong>
-          <span>Mountains, heritage, wine &amp; hospitality</span>
+          <small data-i18n="p1_small">01 · საქართველო</small>
+          <strong data-i18n="p1_title">საქართველო</strong>
+          <span data-i18n="p1_desc">მთები, კულტურა, ღვინო და მასპინძლობა</span>
         </a>
         <a href="#outbound" class="pillar-pill">
-          <small>02 · OUTBOUND</small>
-          <strong>Middle East &amp; Africa</strong>
-          <span>Tailored regional &amp; exotic journeys</span>
+          <small data-i18n="p2_small">02 · საერთაშორისო</small>
+          <strong data-i18n="p2_title">ახლო აღმოსავლეთი და აფრიკა</strong>
+          <span data-i18n="p2_desc">დაგეგმილი რეგიონული და ეგზოტიკური მარშრუტები</span>
         </a>
         <a href="#charter" class="pillar-pill">
-          <small>03 · AVIATION</small>
-          <strong>Private Aviation</strong>
-          <span>Bespoke charter flights &amp; transfers</span>
+          <small data-i18n="p3_small">03 · ავიაცია</small>
+          <strong data-i18n="p3_title">კერძო ავიაცია</strong>
+          <span data-i18n="p3_desc">ჩარტერული ფრენები და ტრანსფერები</span>
         </a>
       </div>
 
       <div class="hero-buttons">
-        <a href="#booking" class="button" data-i18n="cta_book">Plan a Journey</a>
-        <a href="mailto:tworoots.travel.georgia@gmail.com" class="button-outline">tworoots.travel.georgia@gmail.com</a>
+        <a href="#booking" class="button" data-i18n="cta_book">დაგეგმე მოგზაურობა</a>
+        <a href="#contact" class="button-outline" data-i18n="cta_contact">კონტაქტი</a>
       </div>
     </div>
   </section>
@@ -1670,25 +1702,25 @@ footer strong {
   <section class="intro" id="about">
     <div class="intro-card reveal">
       <p class="intro-text" data-i18n="intro_quote">
-        “Rooted in Georgian hospitality, connected to regional and global partners — crafting journeys with care, clarity, and discretion.”
+        „ქართულ მასპინძლობასა და სანდო პარტნიორებზე დაფუძნებული მოგზაურობები — ზრუნვით, სიცხადითა და კონფიდენციალურობით.“
       </p>
 
       <div class="local-team-grid">
         <div class="local-team-item">
-          <strong>Local Guides</strong>
-          <span>Storytelling, history &amp; regional insight across Georgia.</span>
+          <strong data-i18n="lt1_t">ადგილობრივი მეგზურები</strong>
+          <span data-i18n="lt1_d">ისტორიული და კულტურული კონტექსტი საქართველოს მასშტაბით.</span>
         </div>
         <div class="local-team-item">
-          <strong>Trusted Drivers</strong>
-          <span>Safe mountain &amp; highway transfers with local familiarity.</span>
+          <strong data-i18n="lt2_t">გამოცდილი მძღოლები</strong>
+          <span data-i18n="lt2_d">უსაფრთხო და მშვიდი გადაადგილება მთისა და მაგისტრალის გზებზე.</span>
         </div>
         <div class="local-team-item">
-          <strong>Personal Hosting</strong>
-          <span>Warm Georgian welcome from arrival to departure.</span>
+          <strong data-i18n="lt3_t">პირადი მასპინძლობა</strong>
+          <span data-i18n="lt3_d">გულთბილი დახვედრა ჩამოსვლიდან გამგზავრებამდე.</span>
         </div>
         <div class="local-team-item">
-          <strong>Bespoke Coordination</strong>
-          <span>Flexible pacing tailored to individuals, families &amp; executives.</span>
+          <strong data-i18n="lt4_t">ინდივიდუალური კოორდინაცია</strong>
+          <span data-i18n="lt4_d">თქვენს ტემპსა და ინტერესებზე მორგებული გეგმა.</span>
         </div>
       </div>
     </div>
@@ -1696,96 +1728,108 @@ footer strong {
 
   <section class="tours" id="tours">
     <div class="section-heading reveal">
-      <small>INBOUND · GEORGIA</small>
-      <h2>Discover Georgia</h2>
-      <p>Private routes shaped by high mountain valleys, literary heritage, and living traditions.</p>
+      <small data-i18n="tours_small">საქართველო</small>
+      <h2 data-i18n="tours_h2">აღმოაჩინე საქართველო</h2>
+      <p data-i18n="tours_p">კერძო მარშრუტები მაღალმთიან ხეობებში, ლიტერატურულ მემკვიდრეობასა და ცოცხალ ტრადიციებში.</p>
     </div>
 
     <div class="tour-grid">
       <article class="tour-card reveal">
         <div class="tour-card-media">
-          <span class="duration-pill">CHARGALI · PSHAVI</span>
-          <img src="Screenshot_20261201_192622_Gallery.jpg" alt="Chargali and Vazha-Pshavela" loading="lazy">
+          <span class="duration-pill" data-i18n="t1_pill">ჩარგალი · ფშავი</span>
+          <img src="Screenshot_20261201_192622_Gallery.jpg" alt="Chargali" loading="lazy">
         </div>
         <div class="tour-info">
-          <h3>Chargali &amp; Vazha-Pshavela</h3>
-          <p>Explore the mountain home of Vazha-Pshavela, walk peaceful highland trails, and connect with the poetic spirit of Pshavi.</p>
-          <a href="#booking" class="tour-link">Request This Route →</a>
+          <div>
+            <h3 data-i18n="t1_h3">ჩარგალი და ვაჟა-ფშაველა</h3>
+            <p data-i18n="t1_p">ვაჟა-ფშაველას სამშობლოს მონახულება, მშვიდი ბილიკები და ფშავის ბუნებისა და კულტურის გაცნობა.</p>
+          </div>
+          <a href="#booking" class="tour-link" data-preset="Chargali & Vazha-Pshavela" data-i18n="req_route">მოთხოვნის გაგზავნა →</a>
         </div>
       </article>
 
       <article class="tour-card reveal">
         <div class="tour-card-media">
-          <span class="duration-pill">HIGH CAUCASUS</span>
-          <img src="Screenshot_20261106_164300_ChatGPT.jpg" alt="Kazbegi and Mountain Views" loading="lazy">
+          <span class="duration-pill" data-i18n="t2_pill">მაღალმთიანეთი</span>
+          <img src="Screenshot_20261106_164300_ChatGPT.jpg" alt="Kazbegi" loading="lazy">
         </div>
         <div class="tour-info">
-          <h3>Kazbegi &amp; Mountain Vistas</h3>
-          <p>Dramatic peaks, crisp alpine air, and unhurried routes through Georgia’s iconic northern highlands.</p>
-          <a href="#booking" class="tour-link">Request This Route →</a>
+          <div>
+            <h3 data-i18n="t2_h3">ყაზბეგი და მთის ხედები</h3>
+            <p data-i18n="t2_p">პანორამული მწვერვალები, სუფთა მთის ჰაერი და მშვიდი მარშრუტები ჩრდილოეთის მაღალმთიანეთში.</p>
+          </div>
+          <a href="#booking" class="tour-link" data-preset="Kazbegi & Mountain Vistas" data-i18n="req_route">მოთხოვნის გაგზავნა →</a>
         </div>
       </article>
 
       <article class="tour-card reveal">
         <div class="tour-card-media">
-          <span class="duration-pill">HOSPITALITY &amp; SUPRA</span>
-          <img src="file_00000000d518820e9dc464b24bda4ee4.png" alt="Georgian Supra and Hospitality" loading="lazy">
+          <span class="duration-pill" data-i18n="t3_pill">სუფრა და მასპინძლობა</span>
+          <img src="file_00000000d518820e9dc464b24bda4ee4.png" alt="Supra" loading="lazy">
         </div>
         <div class="tour-info">
-          <h3>Supra &amp; Local Culture</h3>
-          <p>Authentic seasonal dishes, traditional toasts, and genuine hosting in welcoming family and village settings.</p>
-          <a href="#booking" class="tour-link">Request This Route →</a>
+          <div>
+            <h3 data-i18n="t3_h3">ტრადიციული სუფრა და კულტურა</h3>
+            <p data-i18n="t3_p">ადგილობრივი კერძები, ტრადიციული სადღეგრძელოები და გულთბილი მასპინძლობა.</p>
+          </div>
+          <a href="#booking" class="tour-link" data-preset="Supra & Local Culture" data-i18n="req_route">მოთხოვნის გაგზავნა →</a>
         </div>
       </article>
     </div>
 
     <div class="signature-divider reveal">
-      <span>Signature Experiences Across Georgia</span>
+      <span data-i18n="sig_div">გამორჩეული აქტივობები საქართველოში</span>
     </div>
 
     <div class="tour-grid">
       <article class="tour-card signature-card reveal">
         <div class="tour-card-media">
-          <img src="file_0000000063d4821195e5cd40c747a1d5.png" alt="Horseback Riding in the Mountains" loading="lazy">
+          <img src="file_0000000063d4821195e5cd40c747a1d5.png" alt="Horseback Riding" loading="lazy">
         </div>
         <div class="tour-info">
-          <h3>Mountain Horseback Rides</h3>
-          <p>Private rides across meadows and mountain paths adapted to your comfort and experience.</p>
-          <ul class="sig-highlights">
-            <li>Experienced local handlers</li>
-            <li>Scenic highland trails</li>
-          </ul>
-          <a href="#booking" class="tour-link">Inquire →</a>
+          <div>
+            <h3 data-i18n="s1_h3">ცხენებით გასეირნება</h3>
+            <p data-i18n="s1_p">კერძო გასვლები მთის ბილიკებსა და მდელოებზე თქვენს გამოცდილებაზე მორგებული ტემპით.</p>
+            <ul class="sig-highlights">
+              <li data-i18n="s1_l1">გამოცდილი გამყოლები</li>
+              <li data-i18n="s1_l2">თვალწარმტაცი მთის ბილიკები</li>
+            </ul>
+          </div>
+          <a href="#booking" class="tour-link" data-preset="Mountain Horseback Rides" data-i18n="inquire_btn">მოთხოვნა →</a>
         </div>
       </article>
 
       <article class="tour-card signature-card reveal">
         <div class="tour-card-media">
-          <img src="file_0000000014408211b33bac4432c295f6.png" alt="River Rafting in Gorge" loading="lazy">
+          <img src="file_0000000014408211b33bac4432c295f6.png" alt="River Rafting" loading="lazy">
         </div>
         <div class="tour-info">
-          <h3>River &amp; Gorge Adventures</h3>
-          <p>Guided river outings and valley exploration with safety-first local coordination.</p>
-          <ul class="sig-highlights">
-            <li>Certified local guidance</li>
-            <li>Full safety equipment</li>
-          </ul>
-          <a href="#booking" class="tour-link">Inquire →</a>
+          <div>
+            <h3 data-i18n="s2_h3">ჯომარდობა და ხეობები</h3>
+            <p data-i18n="s2_p">აქტიური დაშვება მდინარეზე უსაფრთხოების წესების სრული დაცვით.</p>
+            <ul class="sig-highlights">
+              <li data-i18n="s2_l1">გამოცდილი ინსტრუქტორები</li>
+              <li data-i18n="s2_l2">სრული უსაფრთხოების აღჭურვილობა</li>
+            </ul>
+          </div>
+          <a href="#booking" class="tour-link" data-preset="River & Gorge Adventures" data-i18n="inquire_btn">მოთხოვნა →</a>
         </div>
       </article>
 
       <article class="tour-card signature-card reveal">
         <div class="tour-card-media">
-          <img src="Screenshot_20261204_224628_Facebook.jpg" alt="Mountain Roads and Connections" loading="lazy">
+          <img src="Screenshot_20261204_224628_Facebook.jpg" alt="Custom Routes" loading="lazy">
         </div>
         <div class="tour-info">
-          <h3>Custom Multi-Day Routes</h3>
-          <p>Bespoke combinations of culture, nature, and regional stops planned around your schedule.</p>
-          <ul class="sig-highlights">
-            <li>Flexible daily rhythm</li>
-            <li>Direct support via WhatsApp &amp; email</li>
-          </ul>
-          <a href="#booking" class="tour-link">Inquire →</a>
+          <div>
+            <h3 data-i18n="s3_h3">ინდივიდუალური მარშრუტები</h3>
+            <p data-i18n="s3_p">კულტურის, ბუნებისა და რეგიონული გაჩერებების გეგმა თქვენი განრიგის მიხედვით.</p>
+            <ul class="sig-highlights">
+              <li data-i18n="s3_l1">მოქნილი ყოველდღიური ტემპი</li>
+              <li data-i18n="s3_l2">პირდაპირი კონტაქტი WhatsApp-ით და ელფოსტით</li>
+            </ul>
+          </div>
+          <a href="#booking" class="tour-link" data-preset="Custom Multi-Day Routes" data-i18n="inquire_btn">მოთხოვნა →</a>
         </div>
       </article>
     </div>
@@ -1793,167 +1837,178 @@ footer strong {
 
   <section class="outbound-section" id="outbound">
     <div class="section-heading reveal">
-      <small>OUTBOUND · INTERNATIONAL</small>
-      <h2>Middle East &amp; Exotic Africa</h2>
-      <p>Personally planned itineraries with trusted local partners or optional accompanying representation.</p>
+      <small data-i18n="out_small">საერთაშორისო მიმართულებები</small>
+      <h2 data-i18n="out_h2">ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა</h2>
+      <p data-i18n="out_p">პირადად დაგეგმილი მარშრუტები ადგილობრივი მხარდაჭერით ან თანმხლები წარმომადგენლით.</p>
     </div>
 
     <div class="outbound-pillars">
       <div class="outbound-pillar-card reveal">
         <div class="outbound-pillar-media">
-          <img src="IMG-20260624-WA0009.jpg" alt="East Africa Safari" loading="lazy">
+          <img src="IMG-20260624-WA0009.jpg" alt="Exotic Africa" loading="lazy">
         </div>
         <div class="outbound-pillar-body">
           <div>
-            <span class="outbound-pillar-badge">EXOTIC AFRICA</span>
-            <h3>Safari &amp; Nature</h3>
-            <p>Curated routes in Kenya, Uganda, Tanzania, and Egypt with vetted regional operators.</p>
+            <span class="outbound-pillar-badge" data-i18n="op1_badge">ეგზოტიკური აფრიკა</span>
+            <h3 data-i18n="op1_h3">საფარი და ბუნება</h3>
+            <p data-i18n="op1_p">მარშრუტები კენიაში, უგანდაში, ტანზანიასა და ეგვიპტეში სანდო ადგილობრივი მხარდაჭერით.</p>
           </div>
         </div>
       </div>
 
       <div class="outbound-pillar-card reveal">
         <div class="outbound-pillar-media">
-          <img src="file_000000009eec82119b1fa3bf0834d77d.png" alt="Dubai and Middle East" loading="lazy">
+          <img src="file_000000009eec82119b1fa3bf0834d77d.png" alt="Middle East" loading="lazy">
         </div>
         <div class="outbound-pillar-body">
           <div>
-            <span class="outbound-pillar-badge">MIDDLE EAST</span>
-            <h3>Desert &amp; Modernity</h3>
-            <p>Seamless travel across Dubai and Jordan blending heritage, desert landscapes, and comfort.</p>
+            <span class="outbound-pillar-badge" data-i18n="op2_badge">ახლო აღმოსავლეთი</span>
+            <h3 data-i18n="op2_h3">უდაბნო და თანამედროვეობა</h3>
+            <p data-i18n="op2_p">მარშრუტები დუბაისა და იორდანიაში კულტურის, ბუნებისა და კომფორტის შერწყმით.</p>
           </div>
         </div>
       </div>
 
       <div class="outbound-pillar-card reveal">
         <div class="outbound-pillar-media">
-          <img src="Screenshot_20261201_191014_Chrome.jpg" alt="Great Times Tours and Travel Partner" loading="lazy">
+          <img src="Screenshot_20261201_191014_Chrome.jpg" alt="Regional Coordination" loading="lazy">
         </div>
         <div class="outbound-pillar-body">
           <div>
-            <span class="outbound-pillar-badge">REGIONAL PARTNERSHIP</span>
-            <h3>Great Times Tours &amp; Travel</h3>
-            <p>Active collaboration in East Africa to deliver dependable on-ground coordination.</p>
+            <span class="outbound-pillar-badge" data-i18n="op3_badge">კოორდინაცია</span>
+            <h3 data-i18n="op3_h3">ადგილობრივი მხარდაჭერა</h3>
+            <p data-i18n="op3_p">გამართული ლოგისტიკა და პირდაპირი კომუნიკაცია მგზავრობის ყველა ეტაპზე.</p>
           </div>
         </div>
       </div>
     </div>
 
     <div class="destinations-header reveal">
-      <h3>Featured Destinations</h3>
-      <p>Select a destination to include it in your personal itinerary request.</p>
+      <h3 data-i18n="dest_h3">მიმართულებები</h3>
+      <p data-i18n="dest_p">აირჩიეთ სასურველი ქვეყანა ინდივიდუალური მოთხოვნის ფორმაში გადასასვლელად.</p>
     </div>
 
     <div class="destinations-grid">
       <article class="destination-card reveal">
         <div class="destination-media">
-          <span class="region-tag">EAST AFRICA</span>
+          <span class="region-tag" data-i18n="reg_ea">აღმოსავლეთ აფრიკა</span>
           <img src="IMG-20260624-WA0009.jpg" alt="Kenya" loading="lazy">
         </div>
         <div class="destination-body">
-          <h4>Kenya</h4>
-          <p>Wildlife reserves, savannahs, and tailored East African itineraries.</p>
-          <a href="#booking" class="tour-link" data-preset="Kenya">Plan Kenya Trip →</a>
+          <div>
+            <h4 data-i18n="d_ken">კენია</h4>
+            <p data-i18n="d_ken_p">ველური ბუნება, საფარი და ინდივიდუალური მარშრუტები.</p>
+          </div>
+          <a href="#booking" class="tour-link" data-preset="Kenya" data-i18n="plan_trip">მარშრუტის დაგეგმვა →</a>
         </div>
       </article>
 
       <article class="destination-card reveal">
         <div class="destination-media">
-          <span class="region-tag">EAST AFRICA</span>
+          <span class="region-tag" data-i18n="reg_ea">აღმოსავლეთ აფრიკა</span>
           <img src="file_00000000311482119bb9a60fa70fd6ab.png" alt="Uganda" loading="lazy">
         </div>
         <div class="destination-body">
-          <h4>Uganda</h4>
-          <p>Lakes, lush landscapes, and distinctive adventure routes.</p>
-          <a href="#booking" class="tour-link" data-preset="Uganda">Plan Uganda Trip →</a>
+          <div>
+            <h4 data-i18n="d_uga">უგანდა</h4>
+            <p data-i18n="d_uga_p">ბუნებრივი პეიზაჟები, ტბები და თავგადასავლები.</p>
+          </div>
+          <a href="#booking" class="tour-link" data-preset="Uganda" data-i18n="plan_trip">მარშრუტის დაგეგმვა →</a>
         </div>
       </article>
 
       <article class="destination-card reveal">
         <div class="destination-media">
-          <span class="region-tag">EAST AFRICA</span>
+          <span class="region-tag" data-i18n="reg_ea">აღმოსავლეთ აფრიკა</span>
           <img src="file_000000009090821195a8fd0b1d17a9ba.png" alt="Tanzania" loading="lazy">
         </div>
         <div class="destination-body">
-          <h4>Tanzania</h4>
-          <p>Iconic wildlife plains and coastal escapes.</p>
-          <a href="#booking" class="tour-link" data-preset="Tanzania">Plan Tanzania Trip →</a>
+          <div>
+            <h4 data-i18n="d_tan">ტანზანია</h4>
+            <p data-i18n="d_tan_p">სავანა, ველური ბუნება და სანაპირო დასვენება.</p>
+          </div>
+          <a href="#booking" class="tour-link" data-preset="Tanzania" data-i18n="plan_trip">მარშრუტის დაგეგმვა →</a>
         </div>
       </article>
 
       <article class="destination-card reveal">
         <div class="destination-media">
-          <span class="region-tag">NORTH AFRICA</span>
+          <span class="region-tag" data-i18n="reg_na">ჩრდილოეთ აფრიკა</span>
           <img src="file_00000000488882119be3ce6b40bf8e3e.png" alt="Egypt" loading="lazy">
         </div>
         <div class="destination-body">
-          <h4>Egypt</h4>
-          <p>Historic landmarks, Nile heritage, and Red Sea relaxation.</p>
-          <a href="#booking" class="tour-link" data-preset="Egypt">Plan Egypt Trip →</a>
+          <div>
+            <h4 data-i18n="d_egy">ეგვიპტე</h4>
+            <p data-i18n="d_egy_p">ისტორიული ძეგლები, ნილოსი და წითელი ზღვა.</p>
+          </div>
+          <a href="#booking" class="tour-link" data-preset="Egypt" data-i18n="plan_trip">მარშრუტის დაგეგმვა →</a>
         </div>
       </article>
 
       <article class="destination-card reveal">
         <div class="destination-media">
-          <span class="region-tag">MIDDLE EAST</span>
+          <span class="region-tag" data-i18n="reg_me">ახლო აღმოსავლეთი</span>
           <img src="file_000000009eec82119b1fa3bf0834d77d.png" alt="Dubai" loading="lazy">
         </div>
         <div class="destination-body">
-          <h4>Dubai</h4>
-          <p>Contemporary architecture, desert experiences, and smooth transfers.</p>
-          <a href="#booking" class="tour-link" data-preset="Dubai">Plan Dubai Trip →</a>
+          <div>
+            <h4 data-i18n="d_dub">დუბაი</h4>
+            <p data-i18n="d_dub_p">თანამედროვე ქალაქი, უდაბნო და კომფორტული ტრანსფერები.</p>
+          </div>
+          <a href="#booking" class="tour-link" data-preset="Dubai" data-i18n="plan_trip">მარშრუტის დაგეგმვა →</a>
         </div>
       </article>
 
       <article class="destination-card reveal">
         <div class="destination-media">
-          <span class="region-tag">MIDDLE EAST</span>
+          <span class="region-tag" data-i18n="reg_me">ახლო აღმოსავლეთი</span>
           <img src="file_00000000a33c8211894fcb81bf6c32e8.png" alt="Jordan" loading="lazy">
         </div>
         <div class="destination-body">
-          <h4>Jordan</h4>
-          <p>Desert horizons, ancient sites, and calm hospitality.</p>
-          <a href="#booking" class="tour-link" data-preset="Jordan">Plan Jordan Trip →</a>
+          <div>
+            <h4 data-i18n="d_jor">იორდანია</h4>
+            <p data-i18n="d_jor_p">უდაბნოს ხედები, ისტორიული ადგილები და მშვიდი მასპინძლობა.</p>
+          </div>
+          <a href="#booking" class="tour-link" data-preset="Jordan" data-i18n="plan_trip">მარშრუტის დაგეგმვა →</a>
         </div>
       </article>
     </div>
 
     <div class="outbound-closing reveal">
-      <div class="brand-statement">Independent with local support — or accompanied by a representative.</div>
-      <p>Explore our East Africa partner website or send your travel dates directly for a custom proposal.</p>
+      <div class="brand-statement" data-i18n="out_statement">ადგილობრივი მხარდაჭერით — ან თანმხლები წარმომადგენლით.</div>
+      <p data-i18n="out_close_p">მოგვწერეთ სასურველი თარიღები და მიმართულება ინდივიდუალური შეთავაზებისთვის.</p>
       <div class="hero-buttons">
-        <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener" class="button">Great Times Tours &amp; Travel</a>
-        <a href="#booking" class="button-outline">Request Custom Route</a>
+        <a href="#booking" class="button" data-i18n="req_custom">ინდივიდუალური მოთხოვნა</a>
       </div>
     </div>
   </section>
 
   <section class="charter-section" id="charter">
     <div class="section-heading reveal">
-      <small>PRIVATE AVIATION · CHARTER</small>
-      <h2>Private Aviation &amp; Exclusive Travel</h2>
-      <p>Discreet flight coordination and seamless ground-to-air journeys.</p>
+      <small data-i18n="ch_small">კერძო ავიაცია</small>
+      <h2 data-i18n="ch_h2">Private Aviation &amp; Exclusive Travel</h2>
+      <p data-i18n="ch_p">კონფიდენციალური ფრენების კოორდინაცია და გამართული მარშრუტები.</p>
     </div>
 
     <div class="charter-hero-photo reveal">
-      <img src="Screenshot_20261209_000414_ChatGPT.jpg" alt="Private Jet and Chauffeur Transfer" loading="lazy">
+      <img src="Screenshot_20261209_000414_ChatGPT.jpg" alt="Private Aviation" loading="lazy">
     </div>
 
     <div class="charter-intro-box reveal">
-      <p>
-        We coordinate private aviation requests and point-to-point itineraries for clients valuing time, privacy, and direct routing between Georgia, the Middle East, and Africa.
+      <p data-i18n="ch_intro">
+        ვუზრუნველყოფთ კერძო ავიაციის მოთხოვნების კოორდინაციასა და ინდივიდუალურ მარშრუტებს საქართველოს, ახლო აღმოსავლეთისა და აფრიკის მიმართულებებით.
       </p>
     </div>
 
     <div class="charter-services-grid">
       <div class="charter-card reveal">
         <div class="charter-card-media">
-          <img src="Screenshot_20261209_000414_ChatGPT.jpg" alt="Bespoke Charter Routing" loading="lazy">
+          <img src="Screenshot_20261209_000414_ChatGPT.jpg" alt="Charter Coordination" loading="lazy">
         </div>
         <div class="charter-card-body">
           <span class="charter-num">01</span>
-          <h3>Charter Coordination</h3>
-          <p>Tailored aircraft options based on passenger count, luggage, and schedule flexibility.</p>
+          <h3 data-i18n="cs1_h3">ჩარტერის კოორდინაცია</h3>
+          <p data-i18n="cs1_p">მგზავრების რაოდენობის, ბარგისა და განრიგის მიხედვით შერჩეული ვარიანტები.</p>
         </div>
       </div>
 
@@ -1963,134 +2018,134 @@ footer strong {
         </div>
         <div class="charter-card-body">
           <span class="charter-num">02</span>
-          <h3>Tarmac &amp; Ground Transfers</h3>
-          <p>Synchronized arrival and departure transfers connecting flights with private vehicles and stays.</p>
+          <h3 data-i18n="cs2_h3">სახმელეთო ტრანსფერები</h3>
+          <p data-i18n="cs2_p">ჩამოსვლისა და გამგზავრების შეთანხმებული ტრანსფერები და ადგილობრივი გადაადგილება.</p>
         </div>
       </div>
 
       <div class="charter-card reveal">
         <div class="charter-card-media">
-          <img src="Screenshot_20261106_164300_ChatGPT.jpg" alt="Multi-Stop Journeys" loading="lazy">
+          <img src="Screenshot_20261106_164300_ChatGPT.jpg" alt="Multi-Stop Itineraries" loading="lazy">
         </div>
         <div class="charter-card-body">
           <span class="charter-num">03</span>
-          <h3>Multi-Stop Itineraries</h3>
-          <p>Combined air and land programs across Georgia, Dubai, Jordan, and East Africa.</p>
+          <h3 data-i18n="cs3_h3">მრავალპუნქტიანი მარშრუტები</h3>
+          <p data-i18n="cs3_p">საჰაერო და სახმელეთო გადაადგილების გაერთიანება რეგიონულ მიმართულებებზე.</p>
         </div>
       </div>
     </div>
 
     <div class="charter-how-grid">
       <div class="charter-panel reveal">
-        <h3>How Flight Requests Work</h3>
-        <p>Share your route, preferred dates, and passenger details. We review operational feasibility and connect you with vetted aviation and ground options.</p>
+        <h3 data-i18n="chw_h3">როგორ მუშაობს მოთხოვნა</h3>
+        <p data-i18n="chw_p">მოგვაწოდეთ მარშრუტი, თარიღები და მგზავრების დეტალები — გადავამოწმებთ შესაძლებლობებს და მოგაწვდით პასუხს.</p>
         <ul class="charter-req-list">
-          <li>Departure &amp; arrival cities</li>
-          <li>Preferred travel dates &amp; time window</li>
-          <li>Number of passengers &amp; baggage notes</li>
+          <li data-i18n="chw_l1">გაფრენისა და ჩაფრენის ქალაქები</li>
+          <li data-i18n="chw_l2">სასურველი თარიღები და დროის შუალედი</li>
+          <li data-i18n="chw_l3">მგზავრების რაოდენობა და ბარგის ინფორმაცია</li>
         </ul>
       </div>
 
       <div class="charter-panel reveal">
-        <h3>Direct Aviation Desk</h3>
-        <p>For direct flight and itinerary inquiries, reach out via email or WhatsApp:</p>
-        <p><strong>Email:</strong> tworoots.travel.georgia@gmail.com</p>
-        <p><strong>WhatsApp / Phone:</strong> +995 599 42 67 82</p>
+        <h3 data-i18n="chd_h3">პირდაპირი კავშირი</h3>
+        <p data-i18n="chd_p">ფრენებისა და ინდივიდუალური მარშრუტების საკითხზე დაგვიკავშირდით:</p>
+        <p><strong data-i18n="lbl_wa_short">WhatsApp / ტელეფონი:</strong> +995 599 42 67 82</p>
+        <p><strong data-i18n="lbl_em_short">ელფოსტა:</strong> tworoots.travel.georgia@gmail.com</p>
       </div>
     </div>
 
     <div class="charter-cta-wrap reveal">
-      <a href="#booking" class="button" data-preset="Private Aviation Charter">Request Charter Inquiry</a>
+      <a href="#booking" class="button" data-preset="Private Aviation Charter" data-i18n="ch_cta">ჩარტერის მოთხოვნა</a>
       <div class="charter-taglines">
-        <p>Two Roots. One Journey.</p>
+        <p data-i18n="ch_tag">ორი ფესვი. ერთი გზა.</p>
       </div>
     </div>
   </section>
 
   <section class="about-section">
     <div class="section-heading reveal">
-      <small>OUR STANDARD</small>
-      <h2>How We Work</h2>
-      <p>Clarity, personal attention, and dependable local coordination at every stage.</p>
+      <small data-i18n="ab_small">ჩვენი სტანდარტი</small>
+      <h2 data-i18n="ab_h2">როგორ ვმუშაობთ</h2>
+      <p data-i18n="ab_p">სიცხადე, პირადი ყურადღება და სანდო ლოკალური კოორდინაცია.</p>
     </div>
 
     <div class="about-values-grid">
       <div class="about-value-card reveal">
-        <h3>Personal Planning</h3>
-        <p>No cookie-cutter templates — each trip is shaped around your pace, interests, and group needs.</p>
+        <h3 data-i18n="av1_h3">ინდივიდუალური დაგეგმვა</h3>
+        <p data-i18n="av1_p">თითოეული მოგზაურობა იგეგმება სტუმრის ტემპის, ინტერესებისა და ჯგუფის საჭიროებების მიხედვით.</p>
       </div>
       <div class="about-value-card reveal">
-        <h3>Trusted Ground Network</h3>
-        <p>Working directly with local hosts, drivers, and regional partners we know and trust.</p>
+        <h3 data-i18n="av2_h3">სანდო ქსელი</h3>
+        <p data-i18n="av2_p">ვმუშაობთ გამოცდილ ადგილობრივ მასპინძლებთან, მძღოლებთან და პარტნიორებთან.</p>
       </div>
       <div class="about-value-card reveal">
-        <h3>Direct Communication</h3>
-        <p>Fast, transparent replies via WhatsApp and email without unnecessary layers.</p>
+        <h3 data-i18n="av3_h3">პირდაპირი კომუნიკაცია</h3>
+        <p data-i18n="av3_p">სწრაფი და გასაგები კონტაქტი WhatsApp-ით და ელფოსტით ზედმეტი შუამავლების გარეშე.</p>
       </div>
     </div>
   </section>
 
   <section class="booking" id="booking">
     <div class="section-heading reveal">
-      <small>INQUIRY &amp; BOOKING</small>
-      <h2>Plan Your Journey</h2>
-      <p>Fill out the form below and send your inquiry directly via WhatsApp or email.</p>
+      <small data-i18n="bk_small">მოთხოვნა და დაჯავშნა</small>
+      <h2 data-i18n="bk_h2">დაგეგმე მოგზაურობა</h2>
+      <p data-i18n="bk_p">შეავსეთ ფორმა და გამოგზავნეთ მოთხოვნა WhatsApp-ით ან ელფოსტით.</p>
     </div>
 
     <div class="booking-wrapper">
       <form class="booking-form reveal" id="bookingForm" onsubmit="return false;">
         <div class="form-group">
-          <label for="f_name">Full Name</label>
-          <input id="f_name" type="text" placeholder="Your name">
+          <label for="f_name" data-i18n="f_name_lbl">სახელი და გვარი</label>
+          <input id="f_name" type="text" data-ph="f_name_ph" placeholder="თქვენი სახელი">
         </div>
 
         <div class="form-group">
-          <label for="f_contact">Your Phone or Email</label>
-          <input id="f_contact" type="text" placeholder="+995 ... or name@example.com">
+          <label for="f_contact" data-i18n="f_contact_lbl">ტელეფონი ან ელფოსტა</label>
+          <input id="f_contact" type="text" data-ph="f_contact_ph" placeholder="+995 ... ან email@example.com">
         </div>
 
         <div class="form-group">
-          <label for="f_direction">Direction / Destination</label>
+          <label for="f_direction" data-i18n="f_dir_lbl">მიმართულება</label>
           <select id="f_direction">
-            <option value="">Select direction</option>
-            <option value="Georgia — Inbound">Georgia — Inbound</option>
-            <option value="Middle East & Africa — Outbound">Middle East &amp; Africa — Outbound</option>
-            <option value="Kenya">Kenya</option>
-            <option value="Uganda">Uganda</option>
-            <option value="Tanzania">Tanzania</option>
-            <option value="Egypt">Egypt</option>
-            <option value="Dubai">Dubai</option>
-            <option value="Jordan">Jordan</option>
-            <option value="Private Aviation Charter">Private Aviation Charter</option>
+            <option value="" data-i18n="opt_0">აირჩიეთ მიმართულება</option>
+            <option value="Georgia — Inbound" data-i18n="opt_geo">საქართველო</option>
+            <option value="Middle East & Africa — Outbound" data-i18n="opt_out">ახლო აღმოსავლეთი და აფრიკა</option>
+            <option value="Kenya" data-i18n="d_ken">კენია</option>
+            <option value="Uganda" data-i18n="d_uga">უგანდა</option>
+            <option value="Tanzania" data-i18n="d_tan">ტანზანია</option>
+            <option value="Egypt" data-i18n="d_egy">ეგვიპტე</option>
+            <option value="Dubai" data-i18n="d_dub">დუბაი</option>
+            <option value="Jordan" data-i18n="d_jor">იორდანია</option>
+            <option value="Private Aviation Charter" data-i18n="opt_ch">კერძო ავიაცია</option>
           </select>
         </div>
 
         <div class="form-group">
-          <label for="f_dates">Travel Dates</label>
-          <input id="f_dates" type="text" placeholder="e.g. Flexible or specific dates">
+          <label for="f_dates" data-i18n="f_dates_lbl">თარიღები</label>
+          <input id="f_dates" type="text" data-ph="f_dates_ph" placeholder="მაგ.: მოქნილი ან კონკრეტული თარიღები">
         </div>
 
         <div class="charter-fields" id="charterFields">
           <div class="form-group">
-            <label for="f_route">Flight Route (From – To)</label>
-            <input id="f_route" type="text" placeholder="e.g. Tbilisi – Dubai">
+            <label for="f_route" data-i18n="f_route_lbl">ფრენის მარშრუტი</label>
+            <input id="f_route" type="text" data-ph="f_route_ph" placeholder="მაგ.: თბილისი – დუბაი">
           </div>
           <div class="form-group">
-            <label for="f_pax">Passengers</label>
-            <input id="f_pax" type="text" placeholder="e.g. 4 passengers">
+            <label for="f_pax" data-i18n="f_pax_lbl">მგზავრები</label>
+            <input id="f_pax" type="text" data-ph="f_pax_ph" placeholder="მაგ.: 4 მგზავრი">
           </div>
         </div>
 
         <div class="form-group full">
-          <label for="f_notes">Notes &amp; Preferences</label>
-          <textarea id="f_notes" placeholder="Tell us about your interests, pace, or questions..."></textarea>
+          <label for="f_notes" data-i18n="f_notes_lbl">დამატებითი ინფორმაცია</label>
+          <textarea id="f_notes" data-ph="f_notes_ph" placeholder="თქვენი სურვილები, ტემპი ან კითხვები..."></textarea>
         </div>
 
         <div class="form-feedback" id="formFeedback" role="status"></div>
 
         <div class="form-actions">
-          <button type="button" class="button-whatsapp" id="btnWhatsapp">Send via WhatsApp</button>
-          <button type="button" class="button-email" id="btnEmail">Send to tworoots.travel.georgia@gmail.com</button>
+          <button type="button" class="button-whatsapp" id="btnWhatsapp" data-i18n="send_wa">გაგზავნა WhatsApp-ით</button>
+          <button type="button" class="button-email" id="btnEmail" data-i18n="send_em">გაგზავნა ელფოსტით</button>
         </div>
       </form>
     </div>
@@ -2098,25 +2153,25 @@ footer strong {
 
   <section class="contact" id="contact">
     <div class="section-heading reveal">
-      <small>DIRECT CONTACT</small>
-      <h2>Connect With Us</h2>
-      <p>Reach Two Roots Travel Georgia directly via email, WhatsApp, or phone.</p>
+      <small data-i18n="ct_small">პირდაპირი კონტაქტი</small>
+      <h2 data-i18n="ct_h2">დაგვიკავშირდით</h2>
+      <p data-i18n="ct_p">პირდაპირი კავშირი WhatsApp-ით, ტელეფონით ან ელფოსტით.</p>
     </div>
 
     <div class="contact-cards reveal">
-      <a href="mailto:tworoots.travel.georgia@gmail.com" class="contact-pill">
-        <span>Email</span>
-        <strong>tworoots.travel.georgia@gmail.com</strong>
-      </a>
       <a href="https://wa.me/995599426782" target="_blank" rel="noopener" class="contact-pill">
-        <span>WhatsApp / Phone</span>
+        <span data-i18n="lbl_wa_short">WhatsApp / ტელეფონი</span>
         <strong>+995 599 42 67 82</strong>
+      </a>
+      <a href="mailto:tworoots.travel.georgia@gmail.com" class="contact-pill">
+        <span data-i18n="lbl_em_short">ელფოსტა</span>
+        <strong>tworoots.travel.georgia@gmail.com</strong>
       </a>
     </div>
 
     <div class="contact-quick-btns reveal">
-      <a href="https://wa.me/995599426782" target="_blank" rel="noopener" class="button-whatsapp">Open WhatsApp</a>
-      <a href="mailto:tworoots.travel.georgia@gmail.com?subject=Two%20Roots%20Travel%20Georgia%20Inquiry" class="button-email">Email tworoots.travel.georgia@gmail.com</a>
+      <a href="https://wa.me/995599426782" target="_blank" rel="noopener" class="button-whatsapp" data-i18n="open_wa">WhatsApp-ის გახსნა</a>
+      <a href="mailto:tworoots.travel.georgia@gmail.com?subject=Two%20Roots%20Travel%20Georgia%20Inquiry" class="button-email" data-i18n="open_em">ელფოსტის გაგზავნა</a>
     </div>
   </section>
 
@@ -2124,11 +2179,10 @@ footer strong {
     <div class="ecosystem-hub-card reveal">
       <img src="Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots Ecosystem Logo" class="ecosystem-logo-img">
       <h3>Two Roots Travel Georgia</h3>
-      <p>Connecting local Georgian roots with international destinations, regional partners, and tailored travel logistics.</p>
+      <p data-i18n="eco_p">ადგილობრივი ფესვებისა და საერთაშორისო მიმართულებების დაკავშირება.</p>
       <div class="ecosystem-links">
         <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener">Chargali Legacy</a>
         <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener">Two Roots Natakhtari</a>
-        <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener">Great Times Tours &amp; Travel</a>
       </div>
     </div>
   </section>
@@ -2136,7 +2190,7 @@ footer strong {
 </main>
 
 <footer>
-  <strong>TWO ROOTS TRAVEL GEORGIA</strong> · tworoots.travel.georgia@gmail.com · +995 599 42 67 82
+  <strong>TWO ROOTS TRAVEL GEORGIA</strong> · +995 599 42 67 82 · tworoots.travel.georgia@gmail.com
 </footer>
 
 <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
@@ -2173,9 +2227,7 @@ footer strong {
   }
 
   if (menuToggle && mainNav) {
-    menuToggle.addEventListener("click", () => {
-      mainNav.classList.toggle("open");
-    });
+    menuToggle.addEventListener("click", () => mainNav.classList.toggle("open"));
     mainNav.querySelectorAll("a").forEach(link => {
       link.addEventListener("click", () => mainNav.classList.remove("open"));
     });
@@ -2210,6 +2262,358 @@ footer strong {
     });
   });
 
+  const UI_STRINGS = {
+    ka: {
+      dir: "ltr",
+      brand_eco: "ერთი ეკოსისტემა",
+      partner_small: "პარტნიორი", partner_strong: "ნატახტარი",
+      nav_home: "მთავარი", nav_tours: "საქართველო", nav_outbound: "საერთაშორისო",
+      nav_charter: "კერძო ავიაცია", nav_about: "ჩვენ შესახებ", nav_contact: "კონტაქტი",
+      hero_eyebrow: "ერთი ბრენდი · სამი მიმართულება",
+      hero_h1_main: "Two Roots Travel Georgia",
+      hero_h1_sub: "შემომყვანი, გამყვანი ტურიზმი და კერძო ავიაცია",
+      hero_lead: "საქართველოდან მსოფლიოში — და მსოფლიოდან საქართველოში.",
+      hero_desc: "ინდივიდუალური მოგზაურობები საქართველოში, დაგეგმილი მარშრუტები ახლო აღმოსავლეთსა და აფრიკაში და კერძო ავიაციის ჩარტერული რეისები.",
+      hero_desc_sec: "თითოეული მარშრუტი იქმნება ადგილობრივი მასპინძლობის, გამართული ლოგისტიკისა და ყურადღებიანი სერვისის გათვალისწინებით.",
+      p1_small: "01 · საქართველო", p1_title: "საქართველო", p1_desc: "მთები, კულტურა, ღვინო და მასპინძლობა",
+      p2_small: "02 · საერთაშორისო", p2_title: "ახლო აღმოსავლეთი და აფრიკა", p2_desc: "დაგეგმილი რეგიონული და ეგზოტიკური მარშრუტები",
+      p3_small: "03 · ავიაცია", p3_title: "კერძო ავიაცია", p3_desc: "ჩარტერული ფრენები და ტრანსფერები",
+      cta_book: "დაგეგმე მოგზაურობა", cta_contact: "კონტაქტი",
+      intro_quote: "„ქართულ მასპინძლობასა და სანდო პარტნიორებზე დაფუძნებული მოგზაურობები — ზრუნვით, სიცხადითა და კონფიდენციალურობით.“",
+      lt1_t: "ადგილობრივი მეგზურები", lt1_d: "ისტორიული და კულტურული კონტექსტი საქართველოს მასშტაბით.",
+      lt2_t: "გამოცდილი მძღოლები", lt2_d: "უსაფრთხო და მშვიდი გადაადგილება მთისა და მაგისტრალის გზებზე.",
+      lt3_t: "პირადი მასპინძლობა", lt3_d: "გულთბილი დახვედრა ჩამოსვლიდან გამგზავრებამდე.",
+      lt4_t: "ინდივიდუალური კოორდინაცია", lt4_d: "თქვენს ტემპსა და ინტერესებზე მორგებული გეგმა.",
+      tours_small: "საქართველო", tours_h2: "აღმოაჩინე საქართველო",
+      tours_p: "კერძო მარშრუტები მაღალმთიან ხეობებში, ლიტერატურულ მემკვიდრეობასა და ცოცხალ ტრადიციებში.",
+      t1_pill: "ჩარგალი · ფშავი", t1_h3: "ჩარგალი და ვაჟა-ფშაველა", t1_p: "ვაჟა-ფშაველას სამშობლოს მონახულება, მშვიდი ბილიკები და ფშავის ბუნებისა და კულტურის გაცნობა.",
+      t2_pill: "მაღალმთიანეთი", t2_h3: "ყაზბეგი და მთის ხედები", t2_p: "პანორამული მწვერვალები, სუფთა მთის ჰაერი და მშვიდი მარშრუტები ჩრდილოეთის მაღალმთიანეთში.",
+      t3_pill: "სუფრა და მასპინძლობა", t3_h3: "ტრადიციული სუფრა და კულტურა", t3_p: "ადგილობრივი კერძები, ტრადიციული სადღეგრძელოები და გულთბილი მასპინძლობა.",
+      req_route: "მოთხოვნის გაგზავნა →", inquire_btn: "მოთხოვნა →", plan_trip: "მარშრუტის დაგეგმვა →",
+      sig_div: "გამორჩეული აქტივობები საქართველოში",
+      s1_h3: "ცხენებით გასეირნება", s1_p: "კერძო გასვლები მთის ბილიკებსა და მდელოებზე თქვენს გამოცდილებაზე მორგებული ტემპით.",
+      s1_l1: "გამოცდილი გამყოლები", s1_l2: "თვალწარმტაცი მთის ბილიკები",
+      s2_h3: "ჯომარდობა და ხეობები", s2_p: "აქტიური დაშვება მდინარეზე უსაფრთხოების წესების სრული დაცვით.",
+      s2_l1: "გამოცდილი ინსტრუქტორები", s2_l2: "სრული უსაფრთხოების აღჭურვილობა",
+      s3_h3: "ინდივიდუალური მარშრუტები", s3_p: "კულტურის, ბუნებისა და რეგიონული გაჩერებების გეგმა თქვენი განრიგის მიხედვით.",
+      s3_l1: "მოქნილი ყოველდღიური ტემპი", s3_l2: "პირდაპირი კონტაქტი WhatsApp-ით და ელფოსტით",
+      out_small: "საერთაშორისო მიმართულებები", out_h2: "ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა",
+      out_p: "პირადად დაგეგმილი მარშრუტები ადგილობრივი მხარდაჭერით ან თანმხლები წარმომადგენლით.",
+      op1_badge: "ეგზოტიკური აფრიკა", op1_h3: "საფარი და ბუნება", op1_p: "მარშრუტები კენიაში, უგანდაში, ტანზანიასა და ეგვიპტეში სანდო ადგილობრივი მხარდაჭერით.",
+      op2_badge: "ახლო აღმოსავლეთი", op2_h3: "უდაბნო და თანამედროვეობა", op2_p: "მარშრუტები დუბაისა და იორდანიაში კულტურის, ბუნებისა და კომფორტის შერწყმით.",
+      op3_badge: "კოორდინაცია", op3_h3: "ადგილობრივი მხარდაჭერა", op3_p: "გამართული ლოგისტიკა და პირდაპირი კომუნიკაცია მგზავრობის ყველა ეტაპზე.",
+      dest_h3: "მიმართულებები", dest_p: "აირჩიეთ სასურველი ქვეყანა ინდივიდუალური მოთხოვნის ფორმაში გადასასვლელად.",
+      reg_ea: "აღმოსავლეთ აფრიკა", reg_na: "ჩრდილოეთ აფრიკა", reg_me: "ახლო აღმოსავლეთი",
+      d_ken: "კენია", d_ken_p: "ველური ბუნება, საფარი და ინდივიდუალური მარშრუტები.",
+      d_uga: "უგანდა", d_uga_p: "ბუნებრივი პეიზაჟები, ტბები და თავგადასავლები.",
+      d_tan: "ტანზანია", d_tan_p: "სავანა, ველური ბუნება და სანაპირო დასვენება.",
+      d_egy: "ეგვიპტე", d_egy_p: "ისტორიული ძეგლები, ნილოსი და წითელი ზღვა.",
+      d_dub: "დუბაი", d_dub_p: "თანამედროვე ქალაქი, უდაბნო და კომფორტული ტრანსფერები.",
+      d_jor: "იორდანია", d_jor_p: "უდაბნოს ხედები, ისტორიული ადგილები და მშვიდი მასპინძლობა.",
+      out_statement: "ადგილობრივი მხარდაჭერით — ან თანმხლები წარმომადგენლით.",
+      out_close_p: "მოგვწერეთ სასურველი თარიღები და მიმართულება ინდივიდუალური შეთავაზებისთვის.",
+      req_custom: "ინდივიდუალური მოთხოვნა",
+      ch_small: "კერძო ავიაცია", ch_h2: "კერძო ავიაცია და ექსკლუზიური მგზავრობა",
+      ch_p: "კონფიდენციალური ფრენების კოორდინაცია და გამართული მარშრუტები.",
+      ch_intro: "ვუზრუნველყოფთ კერძო ავიაციის მოთხოვნების კოორდინაციასა და ინდივიდუალურ მარშრუტებს საქართველოს, ახლო აღმოსავლეთისა და აფრიკის მიმართულებებით.",
+      cs1_h3: "ჩარტერის კოორდინაცია", cs1_p: "მგზავრების რაოდენობის, ბარგისა და განრიგის მიხედვით შერჩეული ვარიანტები.",
+      cs2_h3: "სახმელეთო ტრანსფერები", cs2_p: "ჩამოსვლისა და გამგზავრების შეთანხმებული ტრანსფერები და ადგილობრივი გადაადგილება.",
+      cs3_h3: "მრავალპუნქტიანი მარშრუტები", cs3_p: "საჰაერო და სახმელეთო გადაადგილების გაერთიანება რეგიონულ მიმართულებებზე.",
+      chw_h3: "როგორ მუშაობს მოთხოვნა", chw_p: "მოგვაწოდეთ მარშრუტი, თარიღები და მგზავრების დეტალები — გადავამოწმებთ შესაძლებლობებს და მოგაწვდით პასუხს.",
+      chw_l1: "გაფრენისა და ჩაფრენის ქალაქები", chw_l2: "სასურველი თარიღები და დროის შუალედი", chw_l3: "მგზავრების რაოდენობა და ბარგის ინფორმაცია",
+      chd_h3: "პირდაპირი კავშირი", chd_p: "ფრენებისა და ინდივიდუალური მარშრუტების საკითხზე დაგვიკავშირდით:",
+      lbl_wa_short: "WhatsApp / ტელეფონი", lbl_em_short: "ელფოსტა",
+      ch_cta: "ჩარტერის მოთხოვნა", ch_tag: "ორი ფესვი. ერთი გზა.",
+      ab_small: "ჩვენი სტანდარტი", ab_h2: "როგორ ვმუშაობთ", ab_p: "სიცხადე, პირადი ყურადღება და სანდო ლოკალური კოორდინაცია.",
+      av1_h3: "ინდივიდუალური დაგეგმვა", av1_p: "თითოეული მოგზაურობა იგეგმება სტუმრის ტემპის, ინტერესებისა და ჯგუფის საჭიროებების მიხედვით.",
+      av2_h3: "სანდო ქსელი", av2_p: "ვმუშაობთ გამოცდილ ადგილობრივ მასპინძლებთან, მძღოლებთან და პარტნიორებთან.",
+      av3_h3: "პირდაპირი კომუნიკაცია", av3_p: "სწრაფი და გასაგები კონტაქტი WhatsApp-ით და ელფოსტით ზედმეტი შუამავლების გარეშე.",
+      bk_small: "მოთხოვნა და დაჯავშნა", bk_h2: "დაგეგმე მოგზაურობა", bk_p: "შეავსეთ ფორმა და გამოგზავნეთ მოთხოვნა WhatsApp-ით ან ელფოსტით.",
+      f_name_lbl: "სახელი და გვარი", f_name_ph: "თქვენი სახელი",
+      f_contact_lbl: "ტელეფონი ან ელფოსტა", f_contact_ph: "+995 ... ან name@example.com",
+      f_dir_lbl: "მიმართულება", opt_0: "აირჩიეთ მიმართულება",
+      opt_geo: "საქართველო", opt_out: "ახლო აღმოსავლეთი და აფრიკა", opt_ch: "კერძო ავიაცია",
+      f_dates_lbl: "თარიღები", f_dates_ph: "მაგ.: მოქნილი ან კონკრეტული თარიღები",
+      f_route_lbl: "ფრენის მარშრუტი", f_route_ph: "მაგ.: თბილისი – დუბაი",
+      f_pax_lbl: "მგზავრები", f_pax_ph: "მაგ.: 4 მგზავრი",
+      f_notes_lbl: "დამატებითი ინფორმაცია", f_notes_ph: "თქვენი სურვილები, ტემპი ან კითხვები...",
+      send_wa: "გაგზავნა WhatsApp-ით", send_em: "გაგზავნა ელფოსტით",
+      ct_small: "პირდაპირი კონტაქტი", ct_h2: "დაგვიკავშირდით", ct_p: "პირდაპირი კავშირი WhatsApp-ით, ტელეფონით ან ელფოსტით.",
+      open_wa: "WhatsApp-ის გახსნა", open_em: "ელფოსტის გაგზავნა",
+      eco_p: "ადგილობრივი ფესვებისა და საერთაშორისო მიმართულებების დაკავშირება.",
+      fb_wa: "იხსნება WhatsApp...", fb_em: "იხსნება საფოსტო აპლიკაცია..."
+    },
+    en: {
+      dir: "ltr",
+      brand_eco: "ONE ECOSYSTEM",
+      partner_small: "PARTNER", partner_strong: "NATAKHTARI",
+      nav_home: "Home", nav_tours: "Georgia", nav_outbound: "International",
+      nav_charter: "Private Aviation", nav_about: "About", nav_contact: "Contact",
+      hero_eyebrow: "One Brand · Three Directions",
+      hero_h1_main: "Two Roots Travel Georgia",
+      hero_h1_sub: "Inbound, Outbound & Private Aviation",
+      hero_lead: "From Georgia to the world — and from the world to Georgia.",
+      hero_desc: "Personalized inbound journeys across Georgia, curated travel across the Middle East and Africa, and private aviation charters.",
+      hero_desc_sec: "Every route is shaped around local hosting, smooth logistics, and attentive personal service.",
+      p1_small: "01 · GEORGIA", p1_title: "Georgia", p1_desc: "Mountains, heritage, wine & hospitality",
+      p2_small: "02 · INTERNATIONAL", p2_title: "Middle East & Africa", p2_desc: "Curated regional and exotic itineraries",
+      p3_small: "03 · AVIATION", p3_title: "Private Aviation", p3_desc: "Charter flights & transfers",
+      cta_book: "Plan a Journey", cta_contact: "Contact",
+      intro_quote: "“Rooted in Georgian hospitality and trusted partners — crafting journeys with care, clarity, and discretion.”",
+      lt1_t: "Local Guides", lt1_d: "Historical and cultural context across Georgia.",
+      lt2_t: "Experienced Drivers", lt2_d: "Safe, steady mountain and highway transfers.",
+      lt3_t: "Personal Hosting", lt3_d: "Warm welcome from arrival to departure.",
+      lt4_t: "Bespoke Coordination", lt4_d: "Tailored to your pace and interests.",
+      tours_small: "GEORGIA", tours_h2: "Discover Georgia",
+      tours_p: "Private routes shaped by mountain valleys, literary heritage, and living traditions.",
+      t1_pill: "CHARGALI · PSHAVI", t1_h3: "Chargali & Vazha-Pshavela", t1_p: "Visit Vazha-Pshavela's homeland, peaceful trails, and Pshavi nature and culture.",
+      t2_pill: "HIGHLANDS", t2_h3: "Kazbegi & Mountain Vistas", t2_p: "Panoramic peaks, crisp mountain air, and unhurried highland routes.",
+      t3_pill: "SUPRA & CULTURE", t3_h3: "Traditional Supra & Culture", t3_p: "Seasonal dishes, traditional toasts, and warm hospitality.",
+      req_route: "Request Route →", inquire_btn: "Inquire →", plan_trip: "Plan Trip →",
+      sig_div: "Signature Experiences Across Georgia",
+      s1_h3: "Mountain Horseback Rides", s1_p: "Private rides along mountain trails and meadows at your pace.",
+      s1_l1: "Experienced local handlers", s1_l2: "Scenic highland trails",
+      s2_h3: "River & Gorge Adventures", s2_p: "Guided river outings with safety-first coordination.",
+      s2_l1: "Experienced instructors", s2_l2: "Full safety gear",
+      s3_h3: "Custom Multi-Day Routes", s3_p: "Culture, nature, and regional stops planned around your schedule.",
+      s3_l1: "Flexible daily rhythm", s3_l2: "Direct WhatsApp & email support",
+      out_small: "INTERNATIONAL ROUTES", out_h2: "Middle East & Exotic Africa",
+      out_p: "Personally planned itineraries with local support or an accompanying representative.",
+      op1_badge: "EXOTIC AFRICA", op1_h3: "Safari & Nature", op1_p: "Routes in Kenya, Uganda, Tanzania, and Egypt with reliable local support.",
+      op2_badge: "MIDDLE EAST", op2_h3: "Desert & Modernity", op2_p: "Routes in Dubai and Jordan blending heritage, desert landscapes, and comfort.",
+      op3_badge: "COORDINATION", op3_h3: "Local Support", op3_p: "Organized logistics and direct communication at every stage.",
+      dest_h3: "Destinations", dest_p: "Choose a destination to open the inquiry form with your selection.",
+      reg_ea: "EAST AFRICA", reg_na: "NORTH AFRICA", reg_me: "MIDDLE EAST",
+      d_ken: "Kenya", d_ken_p: "Wildlife, safari, and tailored itineraries.",
+      d_uga: "Uganda", d_uga_p: "Natural scenery, lakes, and adventure routes.",
+      d_tan: "Tanzania", d_tan_p: "Savanna, wildlife, and coastal relaxation.",
+      d_egy: "Egypt", d_egy_p: "Historic landmarks, the Nile, and the Red Sea.",
+      d_dub: "Dubai", d_dub_p: "Modern city life, desert, and smooth transfers.",
+      d_jor: "Jordan", d_jor_p: "Desert horizons, heritage sites, and calm hospitality.",
+      out_statement: "With local support — or accompanied by a representative.",
+      out_close_p: "Send your dates and destination for a tailored proposal.",
+      req_custom: "Custom Inquiry",
+      ch_small: "PRIVATE AVIATION", ch_h2: "Private Aviation & Exclusive Travel",
+      ch_p: "Discreet flight coordination and seamless routes.",
+      ch_intro: "We coordinate private aviation inquiries and tailored routes across Georgia, the Middle East, and Africa.",
+      cs1_h3: "Charter Coordination", cs1_p: "Options matched to passenger count, baggage, and schedule.",
+      cs2_h3: "Ground Transfers", cs2_p: "Synchronized arrival, departure, and local transfers.",
+      cs3_h3: "Multi-Stop Itineraries", cs3_p: "Combined air and ground travel across regional destinations.",
+      chw_h3: "How Flight Requests Work", chw_p: "Share your route, dates, and passenger details — we review feasibility and reply directly.",
+      chw_l1: "Departure and arrival cities", chw_l2: "Preferred dates and time window", chw_l3: "Passenger count and baggage notes",
+      chd_h3: "Direct Contact", chd_p: "For flight and custom route inquiries, reach us via:",
+      lbl_wa_short: "WhatsApp / Phone", lbl_em_short: "Email",
+      ch_cta: "Request Charter", ch_tag: "Two roots. One journey.",
+      ab_small: "OUR STANDARD", ab_h2: "How We Work", ab_p: "Clarity, personal attention, and dependable coordination.",
+      av1_h3: "Personal Planning", av1_p: "Every trip is shaped around your pace, interests, and group needs.",
+      av2_h3: "Trusted Network", av2_p: "Working with experienced local hosts, drivers, and partners.",
+      av3_h3: "Direct Communication", av3_p: "Fast, clear replies via WhatsApp and email.",
+      bk_small: "INQUIRY & BOOKING", bk_h2: "Plan Your Journey", bk_p: "Fill out the form and send via WhatsApp or email.",
+      f_name_lbl: "Full Name", f_name_ph: "Your name",
+      f_contact_lbl: "Phone or Email", f_contact_ph: "+995 ... or name@example.com",
+      f_dir_lbl: "Direction", opt_0: "Select direction",
+      opt_geo: "Georgia", opt_out: "Middle East & Africa", opt_ch: "Private Aviation",
+      f_dates_lbl: "Travel Dates", f_dates_ph: "e.g. Flexible or specific dates",
+      f_route_lbl: "Flight Route", f_route_ph: "e.g. Tbilisi – Dubai",
+      f_pax_lbl: "Passengers", f_pax_ph: "e.g. 4 passengers",
+      f_notes_lbl: "Additional Notes", f_notes_ph: "Your preferences, pace, or questions...",
+      send_wa: "Send via WhatsApp", send_em: "Send via Email",
+      ct_small: "DIRECT CONTACT", ct_h2: "Get in Touch", ct_p: "Reach us directly via WhatsApp, phone, or email.",
+      open_wa: "Open WhatsApp", open_em: "Send Email",
+      eco_p: "Connecting local roots with international destinations.",
+      fb_wa: "Opening WhatsApp...", fb_em: "Opening email client..."
+    },
+    ru: {
+      dir: "ltr",
+      brand_eco: "ЕДИНАЯ ЭКОСИСТЕМА",
+      partner_small: "ПАРТНЁР", partner_strong: "НАТАХТАРИ",
+      nav_home: "Главная", nav_tours: "Грузия", nav_outbound: "Международные",
+      nav_charter: "Частная авиация", nav_about: "О нас", nav_contact: "Контакты",
+      hero_eyebrow: "Один бренд · Три направления",
+      hero_h1_main: "Two Roots Travel Georgia",
+      hero_h1_sub: "Въездной, выездной туризм и частная авиация",
+      hero_lead: "Из Грузии в мир — и из мира в Грузию.",
+      hero_desc: "Индивидуальные путешествия по Грузии, маршруты на Ближний Восток и в Африку, а также чартерные рейсы частной авиации.",
+      hero_desc_sec: "Каждый маршрут строится на гостеприимстве, чёткой логистике и внимательном сервисе.",
+      p1_small: "01 · ГРУЗИЯ", p1_title: "Грузия", p1_desc: "Горы, культура, вино и гостеприимство",
+      p2_small: "02 · МЕЖДУНАРОДНЫЕ", p2_title: "Ближний Восток и Африка", p2_desc: "Продуманные региональные и экзотические маршруты",
+      p3_small: "03 · АВИАЦИЯ", p3_title: "Частная авиация", p3_desc: "Чартерные рейсы и трансферы",
+      cta_book: "Запланировать поездку", cta_contact: "Контакты",
+      intro_quote: "«Опираясь на грузинское гостеприимство и надёжных партнёров — создаём поездки с заботой и конфиденциальностью.»",
+      lt1_t: "Местные гиды", lt1_d: "Исторический и культурный контекст по всей Грузии.",
+      lt2_t: "Опытные водители", lt2_d: "Безопасные поездки по горным и загородным дорогам.",
+      lt3_t: "Личный приём", lt3_d: "Тёплая встреча с прибытия до отъезда.",
+      lt4_t: "Индивидуальный план", lt4_d: "Маршрут под ваш темп и интересы.",
+      tours_small: "ГРУЗИЯ", tours_h2: "Откройте Грузию",
+      tours_p: "Частные маршруты в горных ущельях, литературное наследие и живые традиции.",
+      t1_pill: "ЧАРГАЛИ · ПШАВИ", t1_h3: "Чаргали и Важа Пшавела", t1_p: "Поездка на родину Важа Пшавела, спокойные тропы и знакомство с природой и культурой Пшави.",
+      t2_pill: "ВЫСОКОГОРЬЕ", t2_h3: "Казбеги и горные виды", t2_p: "Панорамные вершины, чистый горный воздух и спокойные маршруты.",
+      t3_pill: "СУПРА И КУЛЬТУРА", t3_h3: "Традиционная супра и культура", t3_p: "Местные блюда, традиционные тосты и тёплое гостеприимство.",
+      req_route: "Оставить заявку →", inquire_btn: "Запрос →", plan_trip: "Спланировать →",
+      sig_div: "Особые впечатления в Грузии",
+      s1_h3: "Конные прогулки", s1_p: "Индивидуальные прогулки по горным тропам в удобном темпе.",
+      s1_l1: "Опытные сопровождающие", s1_l2: "Живописные горные тропы",
+      s2_h3: "Рафтинг и ущелья", s2_p: "Сплавы по реке с соблюдением правил безопасности.",
+      s2_l1: "Опытные инструкторы", s2_l2: "Полное снаряжение безопасности",
+      s3_h3: "Индивидуальные маршруты", s3_p: "Сочетание природы, культуры и региональных точек под ваш график.",
+      s3_l1: "Гибкий дневной ритм", s3_l2: "Связь через WhatsApp и email",
+      out_small: "МЕЖДУНАРОДНЫЕ НАПРАВЛЕНИЯ", out_h2: "Ближний Восток и экзотическая Африка",
+      out_p: "Индивидуальные маршруты при местной поддержке или в сопровождении представителя.",
+      op1_badge: "ЭКЗОТИЧЕСКАЯ АФРИКА", op1_h3: "Сафари и природа", op1_p: "Маршруты в Кению, Уганду, Танзанию и Египет при надёжной поддержке.",
+      op2_badge: "БЛИЖНИЙ ВОСТОК", op2_h3: "Пустыня и современность", op2_p: "Маршруты в Дубай и Иорданию с сочетанием культуры, природы и комфорта.",
+      op3_badge: "КООРДИНАЦИЯ", op3_h3: "Местная поддержка", op3_p: "Продуманная логистика и прямая связь на каждом этапе.",
+      dest_h3: "Направления", dest_p: "Выберите страну, чтобы перейти к форме заявки.",
+      reg_ea: "ВОСТОЧНАЯ АФРИКА", reg_na: "СЕВЕРНАЯ АФРИКА", reg_me: "БЛИЖНИЙ ВОСТОК",
+      d_ken: "Кения", d_ken_p: "Дикая природа, сафари и индивидуальные маршруты.",
+      d_uga: "Уганда", d_uga_p: "Природные пейзажи, озёра и приключения.",
+      d_tan: "Танзания", d_tan_p: "Саванна, дикая природа и отдых на побережье.",
+      d_egy: "Египет", d_egy_p: "Древние памятники, Нил и Красное море.",
+      d_dub: "Дубай", d_dub_p: "Современный город, пустыня и удобные трансферы.",
+      d_jor: "Иордания", d_jor_p: "Пустынные пейзажи, исторические места и спокойный приём.",
+      out_statement: "При местной поддержке — или в сопровождении представителя.",
+      out_close_p: "Укажите даты и направление для индивидуального предложения.",
+      req_custom: "Индивидуальный запрос",
+      ch_small: "ЧАСТНАЯ АВИАЦИЯ", ch_h2: "Частная авиация и особые поездки",
+      ch_p: "Конфиденциальная координация перелётов и маршрутов.",
+      ch_intro: "Организуем координацию запросов частной авиации и индивидуальных маршрутов по Грузии, Ближнему Востоку и Африке.",
+      cs1_h3: "Координация чартера", cs1_p: "Подбор вариантов с учётом числа пассажиров, багажа и графика.",
+      cs2_h3: "Наземные трансферы", cs2_p: "Согласованные встречи, проводы и трансферы на месте.",
+      cs3_h3: "Составные маршруты", cs3_p: "Сочетание авиаперелётов и наземных поездок по региону.",
+      chw_h3: "Как работают запросы на рейс", chw_p: "Укажите маршрут, даты и данные пассажиров — проверим возможности и ответим.",
+      chw_l1: "Города вылета и прилёта", chw_l2: "Предпочтительные даты и время", chw_l3: "Число пассажиров и пожелания по багажу",
+      chd_h3: "Прямая связь", chd_p: "По вопросам перелётов и индивидуальных маршрутов:",
+      lbl_wa_short: "WhatsApp / Телефон", lbl_em_short: "Эл. почта",
+      ch_cta: "Запросить чартер", ch_tag: "Два корня. Один путь.",
+      ab_small: "НАШ СТАНДАРТ", ab_h2: "Как мы работаем", ab_p: "Ясность, личное внимание и надёжная координация.",
+      av1_h3: "Личное планирование", av1_p: "Каждая поездка строится под ваш темп, интересы и состав группы.",
+      av2_h3: "Надёжная сеть", av2_p: "Работаем с проверенными принимающими сторонами, водителями и партнёрами.",
+      av3_h3: "Прямая связь", av3_p: "Быстрые и понятные ответы через WhatsApp и электронную почту.",
+      bk_small: "ЗАЯВКА И БРОНИРОВАНИЕ", bk_h2: "Запланируйте поездку", bk_p: "Заполните форму и отправьте через WhatsApp или email.",
+      f_name_lbl: "Имя и фамилия", f_name_ph: "Ваше имя",
+      f_contact_lbl: "Телефон или email", f_contact_ph: "+995 ... или name@example.com",
+      f_dir_lbl: "Направление", opt_0: "Выберите направление",
+      opt_geo: "Грузия", opt_out: "Ближний Восток и Африка", opt_ch: "Частная авиация",
+      f_dates_lbl: "Даты поездки", f_dates_ph: "Напр.: гибкие или конкретные даты",
+      f_route_lbl: "Маршрут полёта", f_route_ph: "Напр.: Тбилиси – Дубай",
+      f_pax_lbl: "Пассажиры", f_pax_ph: "Напр.: 4 пассажира",
+      f_notes_lbl: "Дополнительная информация", f_notes_ph: "Ваши пожелания, темп или вопросы...",
+      send_wa: "Отправить в WhatsApp", send_em: "Отправить по Email",
+      ct_small: "ПРЯМЫЕ КОНТАКТЫ", ct_h2: "Свяжитесь с нами", ct_p: "Прямая связь через WhatsApp, телефон или электронную почту.",
+      open_wa: "Открыть WhatsApp", open_em: "Написать на Email",
+      eco_p: "Связываем локальные корни с международными направлениями.",
+      fb_wa: "Открывается WhatsApp...", fb_em: "Открывается почтовый клиент..."
+    },
+    ar: {
+      dir: "rtl",
+      brand_eco: "منظومة واحدة",
+      partner_small: "شريك", partner_strong: "ناتاختاري",
+      nav_home: "الرئيسية", nav_tours: "جورجيا", nav_outbound: "رحلات دولية",
+      nav_charter: "الطيران الخاص", nav_about: "من نحن", nav_contact: "تواصل معنا",
+      hero_eyebrow: "علامة واحدة · ثلاثة مسارات",
+      hero_h1_main: "Two Roots Travel Georgia",
+      hero_h1_sub: "السياحة الداخلية والخارجية والطيران الخاص",
+      hero_lead: "من جورجيا إلى العالم — ومن العالم إلى جورجيا.",
+      hero_desc: "رحلات خاصة في جورجيا، ومسارات مخططة إلى الشرق الأوسط وأفريقيا، ورحلات طيران خاص حسب الطلب.",
+      hero_desc_sec: "يُصمَّم كل برنامج حول الضيافة الأصيلة وتنسيق السفر السلس والخدمة الشخصية.",
+      p1_small: "01 · جورجيا", p1_title: "جورجيا", p1_desc: "الجبال والتراث والنبيذ والضيافة",
+      p2_small: "02 · دولية", p2_title: "الشرق الأوسط وأفريقيا", p2_desc: "مسارات إقليمية واستوائية مخططة بعناية",
+      p3_small: "03 · طيران", p3_title: "الطيران الخاص", p3_desc: "رحلات عارضة وتنقلات خاصة",
+      cta_book: "خطط لرحلتك", cta_contact: "تواصل معنا",
+      intro_quote: "«متجذرون في الضيافة الجورجية وشركاء موثوقين — نصمم رحلات تتسم بالاهتمام والوضوح والخصوصية.»",
+      lt1_t: "مرشدون محليون", lt1_d: "سياق تاريخي وثقافي في مختلف أنحاء جورجيا.",
+      lt2_t: "سائقون ذوو خبرة", lt2_d: "تنقل آمن ومريح في الطرق الجبلية والرئيسية.",
+      lt3_t: "استقبال شخصي", lt3_d: "ترحيب دافئ من لحظة الوصول حتى المغادرة.",
+      lt4_t: "تنسيق مخصص", lt4_d: "برنامج يلائم وتيرتك واهتماماتك.",
+      tours_small: "جورجيا", tours_h2: "اكتشف جورجيا",
+      tours_p: "مسارات خاصة بين الوديان الجبلية والتراث الأدبي والتقاليد الحية.",
+      t1_pill: "تشارغالي · بشافي", t1_h3: "تشارغالي وفاجا بشافيلا", t1_p: "زيارة موطن الشاعر فاجا بشافيلا ومسارات هادئة للتعرف على طبيعة وثقافة بشافي.",
+      t2_pill: "المرتفعات", t2_h3: "كازبيغي وإطلالات الجبال", t2_p: "قمم بانورامية وهواء جبلي نقي ومسارات هادئة في المرتفعات.",
+      t3_pill: "الضيافة والثقافة", t3_h3: "المائدة التقليدية والثقافة", t3_p: "أطباق موسمية وتقاليد ضيافة أصيلة.",
+      req_route: "إرسال طلب ←", inquire_btn: "استفسار ←", plan_trip: "تخطيط الرحلة ←",
+      sig_div: "تجارب مميزة في جورجيا",
+      s1_h3: "ركوب الخيل في الجبال", s1_p: "جولات خاصة بين الدروب والمروج الجبلية حسب خبرتك.",
+      s1_l1: "مرافقون ذوو خبرة", s1_l2: "دروب جبلية خلابة",
+      s2_h3: "التجديف والوديان", s2_p: "رحلات نهرية بإشراف والتزام كامل بمعايير السلامة.",
+      s2_l1: "مدربون محليون", s2_l2: "معدات سلامة كاملة",
+      s3_h3: "مسارات متعددة الأيام", s3_p: "دمج الطبيعة والثقافة والمحطات الإقليمية حسب جدولك.",
+      s3_l1: "إيقاع يومي مرن", s3_l2: "تواصل مباشر عبر واتساب والبريد",
+      out_small: "الوجهات الدولية", out_h2: "الشرق الأوسط وأفريقيا الاستوائية",
+      out_p: "مسارات مخططة شخصياً بدعم محلي أو برفقة ممثل سفر.",
+      op1_badge: "أفريقيا الاستوائية", op1_h3: "السفاري والطبيعة", op1_p: "مسارات في كينيا وأوغندا وتنزانيا ومصر بدعم محلي موثوق.",
+      op2_badge: "الشرق الأوسط", op2_h3: "الصحراء والحداثة", op2_p: "مسارات في دبي والأردن تجمع بين التراث والصحراء والراحة.",
+      op3_badge: "التنسيق", op3_h3: "دعم محلي", op3_p: "لوجستيات منظمة وتواصل مباشر في كل مرحلة.",
+      dest_h3: "الوجهات", dest_p: "اختر وجهة للانتقال إلى نموذج الاستفسار.",
+      reg_ea: "شرق أفريقيا", reg_na: "شمال أفريقيا", reg_me: "الشرق الأوسط",
+      d_ken: "كينيا", d_ken_p: "حياة برية وسفاري ومسارات مخصصة.",
+      d_uga: "أوغندا", d_uga_p: "مناظر طبيعية وبحيرات ومسارات مغامرة.",
+      d_tan: "تنزانيا", d_tan_p: "سافانا وحياة برية واستجمام ساحلي.",
+      d_egy: "مصر", d_egy_p: "آثار تاريخية والنيل والبحر الأحمر.",
+      d_dub: "دبي", d_dub_p: "مدينة عصرية وصحراء وتنقلات مريحة.",
+      d_jor: "الأردن", d_jor_p: "مناظر صحراوية ومواقع تراثية وضيافة هادئة.",
+      out_statement: "بدعم محلي — أو برفقة ممثل سفر.",
+      out_close_p: "أرسل مواعيدك ووجهتك للحصول على عرض مخصص.",
+      req_custom: "طلب مخصص",
+      ch_small: "الطيران الخاص", ch_h2: "الطيران الخاص والسفر الحصري",
+      ch_p: "تنسيق سري للرحلات ومسارات متكاملة.",
+      ch_intro: "ننسق طلبات الطيران الخاص والمسارات المخصصة بين جورجيا والشرق الأوسط وأفريقيا.",
+      cs1_h3: "تنسيق الرحلات العارضة", cs1_p: "خيارات مناسبة لعدد الركاب والأمتعة والجدول الزمني.",
+      cs2_h3: "النقل البري", cs2_p: "تنسيق الاستقبال والمغادرة والتنقلات المحلية.",
+      cs3_h3: "مسارات متعددة المحطات", cs3_p: "الجمع بين الرحلات الجوية والبرية عبر الوجهات.",
+      chw_h3: "كيف تعمل طلبات الرحلات", chw_p: "شاركنا المسار والتواريخ وبيانات الركاب وسنراجع الإمكانات ونرد عليك.",
+      chw_l1: "مدن المغادرة والوصول", chw_l2: "التواريخ والفترة الزمنية المفضلة", chw_l3: "عدد الركاب وملاحظات الأمتعة",
+      chd_h3: "تواصل مباشر", chd_p: "لاستفسارات الرحلات والمسارات المخصصة:",
+      lbl_wa_short: "واتساب / الهاتف", lbl_em_short: "البريد الإلكتروني",
+      ch_cta: "طلب رحلة خاصة", ch_tag: "جذران. رحلة واحدة.",
+      ab_small: "معيارنا", ab_h2: "كيف نعمل", ab_p: "وضوح واهتمام شخصي وتنسيق موثوق.",
+      av1_h3: "تخطيط شخصي", av1_p: "تُصمَّم كل رحلة حسب وتيرتك واهتماماتك واحتياجات مجموعتك.",
+      av2_h3: "شبكة موثوقة", av2_p: "نعمل مع مضيفين وسائقين وشركاء محليين ذوي خبرة.",
+      av3_h3: "تواصل مباشر", av3_p: "ردود سريعة وواضحة عبر واتساب والبريد الإلكتروني.",
+      bk_small: "الاستفسار والحجز", bk_h2: "خطط لرحلتك", bk_p: "املأ النموذج وأرسله عبر واتساب أو البريد الإلكتروني.",
+      f_name_lbl: "الاسم الكامل", f_name_ph: "اسمك",
+      f_contact_lbl: "الهاتف أو البريد الإلكتروني", f_contact_ph: "+995 ... أو name@example.com",
+      f_dir_lbl: "الوجهة / المسار", opt_0: "اختر الوجهة",
+      opt_geo: "جورجيا", opt_out: "الشرق الأوسط وأفريقيا", opt_ch: "الطيران الخاص",
+      f_dates_lbl: "تواريخ السفر", f_dates_ph: "مثال: مواعيد مرنة أو محددة",
+      f_route_lbl: "مسار الرحلة", f_route_ph: "مثال: تبليسي – دبي",
+      f_pax_lbl: "عدد الركاب", f_pax_ph: "مثال: 4 ركاب",
+      f_notes_lbl: "معلومات إضافية", f_notes_ph: "تفضيلاتك أو أسئلتك...",
+      send_wa: "إرسال عبر واتساب", send_em: "إرسال عبر البريد",
+      ct_small: "تواصل مباشر", ct_h2: "تواصل معنا", ct_p: "تواصل معنا مباشرة عبر واتساب أو الهاتف أو البريد الإلكتروني.",
+      open_wa: "فتح واتساب", open_em: "إرسال بريد إلكتروني",
+      eco_p: "ربط الجذور المحلية بالوجهات الدولية.",
+      fb_wa: "جارٍ فتح واتساب...", fb_em: "جارٍ فتح البريد الإلكتروني..."
+    }
+  };
+
+  let currentLang = "ka";
+
+  function setLanguage(lang) {
+    currentLang = lang;
+    const strings = UI_STRINGS[lang] || UI_STRINGS.ka;
+    document.documentElement.lang = lang;
+    document.documentElement.dir = strings.dir || "ltr";
+
+    document.querySelectorAll(".lang-btn").forEach(btn => {
+      btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+    });
+
+    document.querySelectorAll("[data-i18n]").forEach(el => {
+      const key = el.getAttribute("data-i18n");
+      if (strings[key] !== undefined) el.textContent = strings[key];
+    });
+
+    document.querySelectorAll("[data-ph]").forEach(el => {
+      const key = el.getAttribute("data-ph");
+      if (strings[key] !== undefined) el.placeholder = strings[key];
+    });
+  }
+
+  document.querySelectorAll(".lang-btn").forEach(btn => {
+    btn.addEventListener("click", () => setLanguage(btn.getAttribute("data-lang")));
+  });
+
+  setLanguage("ka");
+
   function collectInquiryText() {
     const name = (document.getElementById("f_name")?.value || "").trim();
     const contact = (document.getElementById("f_contact")?.value || "").trim();
@@ -2220,7 +2624,7 @@ footer strong {
     const notes = (document.getElementById("f_notes")?.value || "").trim();
 
     return [
-      "Two Roots Travel Georgia — Inquiry",
+      "Two Roots Travel Georgia",
       name ? `Name: ${name}` : "",
       contact ? `Contact: ${contact}` : "",
       direction ? `Direction: ${direction}` : "",
@@ -2240,8 +2644,9 @@ footer strong {
   const btnWhatsapp = document.getElementById("btnWhatsapp");
   if (btnWhatsapp) {
     btnWhatsapp.addEventListener("click", () => {
+      const strings = UI_STRINGS[currentLang] || UI_STRINGS.ka;
       const text = collectInquiryText();
-      showFeedback("Opening WhatsApp with your inquiry details...");
+      showFeedback(strings.fb_wa);
       window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
     });
   }
@@ -2249,108 +2654,14 @@ footer strong {
   const btnEmail = document.getElementById("btnEmail");
   if (btnEmail) {
     btnEmail.addEventListener("click", () => {
+      const strings = UI_STRINGS[currentLang] || UI_STRINGS.ka;
       const text = collectInquiryText();
-      const subject = encodeURIComponent("Two Roots Travel Georgia — Travel Inquiry");
+      const subject = encodeURIComponent("Two Roots Travel Georgia — Inquiry");
       const body = encodeURIComponent(text);
-      showFeedback(`Opening your email client to ${TARGET_EMAIL}...`);
+      showFeedback(strings.fb_em);
       window.location.href = `mailto:${TARGET_EMAIL}?subject=${subject}&body=${body}`;
     });
   }
-
-  const langButtons = document.querySelectorAll(".lang-btn");
-  const UI_STRINGS = {
-    en: {
-      dir: "ltr",
-      brand_eco: "ONE ECOSYSTEM",
-      nav_home: "Home",
-      nav_tours: "Discover Georgia",
-      nav_outbound: "Travel Beyond",
-      nav_charter: "Private Aviation",
-      nav_about: "About",
-      nav_contact: "Contact",
-      hero_eyebrow: "One Brand · Three Strategic Directions",
-      hero_h1_main: "Two Roots Travel Georgia.",
-      hero_h1_sub: "Inbound, Outbound & Private Aviation.",
-      hero_lead: "From Georgia to the world — and from the world to Georgia.",
-      hero_desc: "Personalized inbound journeys across Georgia, carefully curated outbound travel to the Middle East and Africa, and discreet private aviation charters.",
-      hero_desc_sec: "Every itinerary is built around authentic local hosting, seamless logistics, and unhurried personal service.",
-      cta_book: "Plan a Journey",
-      intro_quote: "“Rooted in Georgian hospitality, connected to regional and global partners — crafting journeys with care, clarity, and discretion.”"
-    },
-    ka: {
-      dir: "ltr",
-      brand_eco: "ერთი ეკოსისტემა",
-      nav_home: "მთავარი",
-      nav_tours: "საქართველო",
-      nav_outbound: "საერთაშორისო",
-      nav_charter: "კერძო ავიაცია",
-      nav_about: "ჩვენ შესახებ",
-      nav_contact: "კონტაქტი",
-      hero_eyebrow: "ერთი ბრენდი · სამი მიმართულება",
-      hero_h1_main: "Two Roots Travel Georgia.",
-      hero_h1_sub: "შემომყვანი, გამყვანი ტურიზმი და კერძო ავიაცია.",
-      hero_lead: "საქართველოდან მსოფლიოში — და მსოფლიოდან საქართველოში.",
-      hero_desc: "ინდივიდუალური მოგზაურობები საქართველოში, დაგეგმილი მარშრუტები ახლო აღმოსავლეთსა და აფრიკაში და კერძო ავიაციის ჩარტერული რეისები.",
-      hero_desc_sec: "თითოეული მარშრუტი იქმნება ადგილობრივი მასპინძლობის, გამართული ლოგისტიკისა და ყურადღებიანი სერვისის გათვალისწინებით.",
-      cta_book: "დაგეგმე მოგზაურობა",
-      intro_quote: "„ქართულ მასპინძლობასა და საერთაშორისო პარტნიორობაზე დაფუძნებული მოგზაურობები — ზრუნვით, სიცხადითა და კონფიდენციალურობით.“"
-    },
-    ru: {
-      dir: "ltr",
-      brand_eco: "ЕДИНАЯ ЭКОСИСТЕМА",
-      nav_home: "Главная",
-      nav_tours: "Грузия",
-      nav_outbound: "За рубеж",
-      nav_charter: "Частная авиация",
-      nav_about: "О нас",
-      nav_contact: "Контакты",
-      hero_eyebrow: "Один бренд · Три направления",
-      hero_h1_main: "Two Roots Travel Georgia.",
-      hero_h1_sub: "Въездной, выездной туризм и частная авиация.",
-      hero_lead: "Из Грузии в мир — и из мира в Грузию.",
-      hero_desc: "Индивидуальные путешествия по Грузии, маршруты на Ближний Восток и в Африку, а также чартерные рейсы частной авиации.",
-      hero_desc_sec: "Каждый маршрут строится на гостеприимстве, чёткой логистике и внимательном сервисе.",
-      cta_book: "Запланировать поездку",
-      intro_quote: "«Опираясь на грузинское гостеприимство и надёжных партнёров — создаём поездки с заботой и конфиденциальностью.»"
-    },
-    ar: {
-      dir: "rtl",
-      brand_eco: "منظومة واحدة",
-      nav_home: "الرئيسية",
-      nav_tours: "اكتشف جورجيا",
-      nav_outbound: "رحلات دولية",
-      nav_charter: "الطيران الخاص",
-      nav_about: "من نحن",
-      nav_contact: "تواصل معنا",
-      hero_eyebrow: "علامة واحدة · ثلاثة مسارات",
-      hero_h1_main: "Two Roots Travel Georgia.",
-      hero_h1_sub: "السياحة الداخلية والخارجية والطيران الخاص.",
-      hero_lead: "من جورجيا إلى العالم — ومن العالم إلى جورجيا.",
-      hero_desc: "رحلات خاصة في جورجيا، ومسارات مخططة إلى الشرق الأوسط وأفريقيا، ورحلات طيران خاص حسب الطلب.",
-      hero_desc_sec: "يُصمَّم كل برنامج بعناية حول الضيافة الأصيلة وتنسيق السفر السلس والخدمة الشخصية.",
-      cta_book: "خطط لرحلتك",
-      intro_quote: "«متجذرون في الضيافة الجورجية ومتصلون بشركاء موثوقين — نصمم رحلات تتسم بالاهتمام والوضوح والخصوصية.»"
-    }
-  };
-
-  function setLanguage(lang) {
-    const strings = UI_STRINGS[lang] || UI_STRINGS.en;
-    document.documentElement.lang = lang;
-    document.documentElement.dir = strings.dir || "ltr";
-
-    langButtons.forEach(btn => {
-      btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
-    });
-
-    document.querySelectorAll("[data-i18n]").forEach(el => {
-      const key = el.getAttribute("data-i18n");
-      if (strings[key]) el.textContent = strings[key];
-    });
-  }
-
-  langButtons.forEach(btn => {
-    btn.addEventListener("click", () => setLanguage(btn.getAttribute("data-lang")));
-  });
 
   const revealEls = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window) {
