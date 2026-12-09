@@ -10,25 +10,19 @@ Official web application for **Two Roots Travel Georgia**, uniting local Georgia
 
 ---
 
-## Key Features
-
-* **Multi-Language Support (`EN` / `KA` / `RU` / `AR`)** — Instant client-side language switching with automatic RTL layout support for Arabic (`dir="rtl"`) and Georgian (`Noto Sans Georgian`) typography support.
-* **Dynamic Charter Request Fields** — Selecting *Private Jet Charter & Executive Aviation* in the booking form reveals dedicated flight fields (departure/arrival city or airport, passenger count, and luggage volume).
-* **Direct WhatsApp & Email Dispatch** — Builds a structured inquiry summary and opens either WhatsApp (`+995599426782`) or the user's default email client (`tworootstravel@gmail.com`).
-* **Interactive Gallery & Lightbox** — Route photo grid with full-screen image preview.
-* **Responsive Layout** — Adapts across desktop, tablet, and mobile screens with a collapsible navigation menu and scroll progress bar.
-
----
-
 ## Project Structure
 
 ```text
 .
-├── index.html                          # Main single-page application (HTML, CSS, i18n & form logic)
-├── Screenshot_20261204_224628_Facebook.jpg
-├── kazbegi.jpg
-├── kakheti.jpg
-├── mtskheta-tbilisi.jpg
-├── dubai.jpg
-├── kenya.jpg
-└── egypt-zanzibar.jpg
+├── index.html
+├── README.md
+├── 1000034499.jpg
+├── 1000034737.jpg
+├── 1000035659.jpg
+├── 1000035657.jpg
+├── 1000035570.png
+├── 1000035559.png
+├── 1000035561.png
+├── 1000035350.png
+├── 1000035335.png
+└── 1000035337.png
