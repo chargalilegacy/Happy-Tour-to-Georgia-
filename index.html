@@ -1110,17 +1110,37 @@ section {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 26px 24px;
+  overflow: hidden;
   box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
 }
 
-.about-value-card h3 {
+.about-value-media {
+  height: 175px;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--emerald-900), var(--emerald-800));
+}
+
+.about-value-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.about-value-body {
+  padding: 24px;
+  flex: 1;
+}
+
+.about-value-body h3 {
   font-size: 25px;
   color: var(--emerald-900);
   margin-bottom: 8px;
 }
 
-.about-value-card p {
+.about-value-body p {
   font-size: 14.5px;
   color: var(--muted);
 }
@@ -1909,16 +1929,27 @@ footer strong {
 
     <div class="about-values-grid">
       <div class="about-value-card">
-        <h3 data-i18n="av1_h3">ინდივიდუალური დაგეგმვა</h3>
-        <p data-i18n="av1_p">თითოეული მოგზაურობა იგეგმება სტუმრის ტემპის, ინტერესებისა და ჯგუფის საჭიროებების მიხედვით.</p>
+        <div class="about-value-media">
+          <img src="file_000000000f1082119dbb6fe2ac5ca8ed.png" alt="Personal Planning">
+        </div>
+        <div class="about-value-body">
+          <h3 data-i18n="av1_h3">ინდივიდუალური დაგეგმვა</h3>
+          <p data-i18n="av1_p">თითოეული მოგზაურობა იგეგმება სტუმრის ტემპის, ინტერესებისა და ჯგუფის საჭიროებების მიხედვით.</p>
+        </div>
       </div>
+
       <div class="about-value-card">
-        <h3 data-i18n="av2_h3">სანდო ქსელი</h3>
-        <p data-i18n="av2_p">ვმუშაობთ გამოცდილ ადგილობრივ მასპინძლებთან, მძღოლებთან და პარტნიორებთან.</p>
+        <div class="about-value-body">
+          <h3 data-i18n="av2_h3">სანდო ქსელი</h3>
+          <p data-i18n="av2_p">ვმუშაობთ გამოცდილ ადგილობრივ მასპინძლებთან, მძღოლებთან და პარტნიორებთან.</p>
+        </div>
       </div>
+
       <div class="about-value-card">
-        <h3 data-i18n="av3_h3">პირდაპირი კომუნიკაცია</h3>
-        <p data-i18n="av3_p">სწრაფი და გასაგები კონტაქტი WhatsApp-ით და ელფოსტით ზედმეტი შუამავლების გარეშე.</p>
+        <div class="about-value-body">
+          <h3 data-i18n="av3_h3">პირდაპირი კომუნიკაცია</h3>
+          <p data-i18n="av3_p">სწრაფი და გასაგები კონტაქტი WhatsApp-ით და ელფოსტით ზედმეტი შუამავლების გარეშე.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -2163,7 +2194,7 @@ footer strong {
       lbl_wa_short: "WhatsApp / ტელეფონი", lbl_em_short: "ელფოსტა",
       ch_cta: "ჩარტერის მოთხოვნა", ch_tag: "ორი ფესვი. ერთი გზა.",
       ab_small: "ჩვენი სტანდარტი", ab_h2: "როგორ ვმუშაობთ", ab_p: "სიცხადე, პირადი ყურადღება და სანდო ლოკალური კოორდინაცია.",
-      av1_h3: "ინდივიდუალური დაგეგმვა", av1_p: "თითოეული მოგზაურობა იგეგმება სტუმრის ტემპის, ინტერესებისა და ჯგუფის საჭიროებების მიხედვით.",
+      av1_h3: "ინდივიდუალური დაგეგმვა", av1_p: "თითოეული მოგზაურობა იგეგმება სტუმრის ტემპის, ინტერესებისა და ჯგუფის საჭიროებების მიხედვით",
       av2_h3: "სანდო ქსელი", av2_p: "ვმუშაობთ გამოცდილ ადგილობრივ მასპინძლებთან, მძღოლებთან და პარტნიორებთან.",
       av3_h3: "პირდაპირი კომუნიკაცია", av3_p: "სწრაფი და გასაგები კონტაქტი WhatsApp-ით და ელფოსტით ზედმეტი შუამავლების გარეშე.",
       bk_small: "მოთხოვნა და დაჯავშნა", bk_h2: "დაგეგმე მოგზაურობა", bk_p: "შეავსეთ ფორმა და გამოგზავნეთ მოთხოვნა WhatsApp-ით ან ელფოსტით.",
@@ -2243,7 +2274,7 @@ footer strong {
       lbl_wa_short: "WhatsApp / Phone", lbl_em_short: "Email",
       ch_cta: "Request Charter", ch_tag: "Two roots. One journey.",
       ab_small: "OUR STANDARD", ab_h2: "How We Work", ab_p: "Clarity, personal attention, and dependable coordination.",
-      av1_h3: "Personal Planning", av1_p: "Every trip is shaped around your pace, interests, and group needs.",
+      av1_h3: "Personal Planning", av1_p: "Every trip is planned around guest pace, interests, and group needs",
       av2_h3: "Trusted Network", av2_p: "Working with experienced local hosts, drivers, and partners.",
       av3_h3: "Direct Communication", av3_p: "Fast, clear replies via WhatsApp and email.",
       bk_small: "INQUIRY & BOOKING", bk_h2: "Plan Your Journey", bk_p: "Fill out the form and send via WhatsApp or email.",
@@ -2323,7 +2354,7 @@ footer strong {
       lbl_wa_short: "WhatsApp / Телефон", lbl_em_short: "Эл. почта",
       ch_cta: "Запросить чартер", ch_tag: "Два корня. Один путь.",
       ab_small: "НАШ СТАНДАРТ", ab_h2: "Как мы работаем", ab_p: "Ясность, личное внимание и надёжная координация.",
-      av1_h3: "Личное планирование", av1_p: "Каждая поездка строится под ваш темп, интересы и состав группы.",
+      av1_h3: "Индивидуальное планирование", av1_p: "Каждая поездка планируется с учётом темпа гостя, интересов и потребностей группы",
       av2_h3: "Надёжная сеть", av2_p: "Работаем с проверенными принимающими сторонами, водителями и партнёрами.",
       av3_h3: "Прямая связь", av3_p: "Быстрые и понятные ответы через WhatsApp и электронную почту.",
       bk_small: "ЗАЯВКА И БРОНИРОВАНИЕ", bk_h2: "Запланируйте поездку", bk_p: "Заполните форму и отправьте через WhatsApp или email.",
@@ -2403,7 +2434,7 @@ footer strong {
       lbl_wa_short: "واتساب / الهاتف", lbl_em_short: "البريد الإلكتروني",
       ch_cta: "طلب رحلة خاصة", ch_tag: "جذران. رحلة واحدة.",
       ab_small: "معيارنا", ab_h2: "كيف نعمل", ab_p: "وضوح واهتمام شخصي وتنسيق موثوق.",
-      av1_h3: "تخطيط شخصي", av1_p: "تُصمَّم كل رحلة حسب وتيرتك واهتماماتك واحتياجات مجموعتك.",
+      av1_h3: "تخطيط فردي", av1_p: "يُخطط لكل رحلة وفق وتيرة الضيف واهتماماته واحتياجات المجموعة",
       av2_h3: "شبكة موثوقة", av2_p: "نعمل مع مضيفين وسائقين وشركاء محليين ذوي خبرة.",
       av3_h3: "تواصل مباشر", av3_p: "ردود سريعة وواضحة عبر واتساب والبريد الإلكتروني.",
       bk_small: "الاستفسار والحجز", bk_h2: "خطط لرحلتك", bk_p: "املأ النموذج وأرسله عبر واتساب أو البريد الإلكتروني.",
