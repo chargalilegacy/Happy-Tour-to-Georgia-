@@ -643,7 +643,7 @@ section {
 
 .tour-card-media {
   position: relative;
-  height: 220px;
+  height: 225px;
   overflow: hidden;
   background: linear-gradient(135deg, var(--emerald-900), var(--emerald-800));
   display: flex;
@@ -652,6 +652,18 @@ section {
   color: var(--gold-400);
   font-family: var(--font-display);
   font-size: 22px;
+}
+
+.tour-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tour-card:hover .tour-card-media img {
+  transform: scale(1.06);
 }
 
 .duration-pill {
@@ -667,6 +679,7 @@ section {
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.8px;
+  z-index: 2;
 }
 
 .tour-info {
@@ -1590,7 +1603,7 @@ footer strong {
       <article class="tour-card">
         <div class="tour-card-media">
           <span class="duration-pill" data-i18n="tour1_dur">Full Day · Private</span>
-          <span>Kazbegi &amp; Caucasus</span>
+          <img src="file_0000000063d4821195e5cd40c747a1d5.png" alt="Kazbegi and High Caucasus" loading="lazy">
         </div>
         <div class="tour-info">
           <div>
