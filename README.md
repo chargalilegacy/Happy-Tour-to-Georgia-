@@ -1,43 +1,44 @@
 # Two Roots Travel Georgia
 
-**Two Roots Travel Georgia** არის ერთიანი ტურისტული და სამოგზაურო ეკოსისტემა, რომელიც აერთიანებს შემომყვან ტურიზმს საქართველოში, დაგეგმილ საერთაშორისო მარშრუტებს ახლო აღმოსავლეთსა და აფრიკაში და კერძო ავიაციის ჩარტერული რეისების კოორდინაციას.
+> **From Georgia to the world — and from the world to Georgia.**  
+> *Two roots. One journey.*
 
-> *საქართველოდან მსოფლიოში — და მსოფლიოდან საქართველოში.*
-
----
-
-## ძირითადი მიმართულებები
-
-* **საქართველო (Inbound):** კერძო მარშრუტები და აქტივობები ჩარგალში/ფშავში, ყაზბეგში, ტრადიციული სუფრის კულტურა, ცხენებით გასეირნება, ჯომარდობა და ინდივიდუალური მრავალდღიანი პროგრამები.
-* **ახლო აღმოსავლეთი და აფრიკა (Outbound):** დაგეგმილი მარშრუტები ადგილობრივი მხარდაჭერით ან თანმხლები წარმომადგენლით:
-  * **აღმოსავლეთ და ჩრდილოეთ აფრიკა:** კენია, უგანდა, ტანზანია, ეგვიპტე
-  * **ახლო აღმოსავლეთი:** დუბაი, იორდანია
-* **კერძო ავიაცია (Private Aviation):** ჩარტერული ფრენების კოორდინაცია, სახმელეთო ტრანსფერები და მრავალპუნქტიანი რეგიონული მარშრუტები.
+Official web platform for **Two Roots Travel Georgia** — an integrated travel and aviation brand connecting Georgian hospitality with international destinations across the Middle East and Africa.
 
 ---
 
-## ვებგვერდის ფუნქციონალი
+## Overview
 
-* **მრავალენოვანი ინტერფეისი:** გადართვა **KA** (ქართული), **EN** (ინგლისური), **RU** (რუსული) და **AR** (არაბული — RTL მხარდაჭერით) ენებს შორის.
-* **ინტერაქტიული მოთხოვნის ფორმა:** მიმართულების ავტომატური ჩასმა შესაბამის ბარათზე დაჭერისას, კერძო ავიაციის დამატებითი ველების (ფრენის მარშრუტი, მგზავრები) ჩვენება და მოთხოვნის პირდაპირი გაგზავნა **WhatsApp**-ით ან **ელფოსტით**.
-* **ადაპტირებული დიზაინი:** მორგებულია როგორც დესკტოპ, ისე მობილურ ეკრანებზე, სქროლის პროგრესის ინდიკატორითა და გლუვი ნავიგაციით.
+**Two Roots Travel Georgia** operates across three core pillars within a single ecosystem:
 
----
-
-## პროექტის სტრუქტურა
-
-რეპოზიტორია იყენებს სტატიკურ HTML/CSS/JS არქიტექტურას (`index.html`), სადაც ტექსტური თარგმანები (`UI_STRINGS`) და ინტერაქტიული ლოგიკა ჩაშენებულია ერთ ფაილში, ხოლო მედიაფაილები განთავსებულია ფესვ დირექტორიაში (მათ შორის `file_0000000077b482118434acc202ad1e5d.png` საფარისა და ბუნების ბარათისთვის).
-
----
-
-## დაკავშირებული რესურსები
-
-* **პარტნიორი / ნატახტარი:** [Two Roots Natakhtari](https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/)
-* **ბლოგი / მემკვიდრეობა:** [Chargali Legacy](https://chargali-legacy.blogspot.com/?m=1)
+1. **Inbound Tourism (Georgia)**  
+   Bespoke private journeys across Georgia’s highlands, literary landmarks, and living culinary traditions — featuring routes through **Chargali (Vazha-Pshavela's homeland)**, **Kazbegi**, traditional **Supra** experiences, mountain horseback riding, and river rafting.
+2. **Outbound & International Routes (Middle East & Africa)**  
+   Personally coordinated regional and exotic itineraries across **Kenya**, **Uganda**, **Tanzania**, **Egypt**, **Dubai**, and **Jordan**, delivered with trusted local ground support or an accompanying representative.
+3. **Private Aviation & Exclusive Travel**  
+   Discreet charter flight coordination, synchronized ground transfers, and multi-stop regional air-and-land itineraries.
 
 ---
 
-## კონტაქტი
+## Key Features
 
-* **WhatsApp / ტელეფონი:** `+995 599 42 67 82`
-* **ელფოსტა:** `tworoots.travel.georgia@gmail.com`
+- **Multilingual Architecture (`KA` / `EN` / `RU` / `AR`):** Instant client-side language switching with full **RTL (Right-to-Left)** layout support for Arabic and localized typography (`Noto Sans Georgian`, `Cormorant Garamond`, `Plus Jakarta Sans`, `Tajawal`).
+- **Interactive Inquiry & Booking System:** Dynamic booking form with one-click destination presets, conditional flight route/passenger fields for private aviation requests, and direct dispatch via **WhatsApp** or **Email**.
+- **Responsive Editorial Design:** Built with a refined emerald and gold visual palette, smooth scroll progress indicator, mobile drawer navigation, and zero external framework dependencies.
+- **Two Roots Ecosystem Integration:** Connected with sister initiatives including **Chargali Legacy** and **Two Roots Natakhtari**.
+
+---
+
+## Project Structure
+
+```text
+Two-Roots-Travel-Georgia/
+├── index.html                                      # Main multilingual single-page application
+├── README.md                                       # Project documentation
+├── Screenshot_20261130_091925_ChatGPT.jpg          # Two Roots brand emblem
+├── Screenshot_20261209_000414_ChatGPT.jpg          # Hero & Private Aviation showcase banner
+├── Screenshot_20261201_192622_Gallery.jpg          # Chargali & Vazha-Pshavela tour visual
+├── Screenshot_20261106_164300_ChatGPT.jpg          # Kazbegi & Highland vistas visual
+├── Screenshot_20261204_224628_Facebook.jpg         # Custom multi-day Georgia routes visual
+├── Screenshot_20261209_000150_ChatGPT.jpg          # VIP ground transfers & coordination visual
+└── file_*.png                                      # Curated destination, activity, and service assets
