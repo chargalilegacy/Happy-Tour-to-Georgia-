@@ -830,11 +830,32 @@ section {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 28px 24px;
+  overflow: hidden;
   box-shadow: var(--shadow-soft);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+}
+
+.outbound-pillar-media {
+  height: 170px;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--emerald-900), var(--emerald-800));
+}
+
+.outbound-pillar-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.outbound-pillar-body {
+  padding: 24px 24px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
 }
 
 .outbound-pillar-badge {
@@ -847,13 +868,13 @@ section {
   margin-bottom: 8px;
 }
 
-.outbound-pillar-card h3 {
+.outbound-pillar-body h3 {
   font-size: 25px;
   color: var(--emerald-900);
   margin-bottom: 8px;
 }
 
-.outbound-pillar-card p {
+.outbound-pillar-body p {
   font-size: 14px;
   color: var(--muted);
 }
@@ -1743,26 +1764,35 @@ footer strong {
 
     <div class="outbound-pillars">
       <div class="outbound-pillar-card">
-        <div>
-          <span class="outbound-pillar-badge" data-i18n="out_p1_b">LEISURE &amp; LUXURY</span>
-          <h3 data-i18n="out_p1_t">Bespoke Holidays &amp; Resorts</h3>
-          <p data-i18n="out_p1_d">Handpicked beachfront resorts, desert retreats, and private cultural tours tailored for families, couples, and private groups.</p>
+        <div class="outbound-pillar-media">
+          <img src="file_0000000029c08211a896d6181f64331f.png" alt="Bespoke Holidays and Resorts" loading="lazy">
+        </div>
+        <div class="outbound-pillar-body">
+          <div>
+            <span class="outbound-pillar-badge" data-i18n="out_p1_b">LEISURE &amp; LUXURY</span>
+            <h3 data-i18n="out_p1_t">Bespoke Holidays &amp; Resorts</h3>
+            <p data-i18n="out_p1_d">Handpicked beachfront resorts, desert retreats, and private cultural tours tailored for families, couples, and private groups.</p>
+          </div>
         </div>
       </div>
 
       <div class="outbound-pillar-card">
-        <div>
-          <span class="outbound-pillar-badge" data-i18n="out_p2_b">SAFARI &amp; EXPEDITIONS</span>
-          <h3 data-i18n="out_p2_t">East African Wildlife &amp; Coast</h3>
-          <p data-i18n="out_p2_d">Private safari lodges in Kenya and Tanzania paired with Indian Ocean island escapes in Zanzibar and Mombasa.</p>
+        <div class="outbound-pillar-body">
+          <div>
+            <span class="outbound-pillar-badge" data-i18n="out_p2_b">SAFARI &amp; EXPEDITIONS</span>
+            <h3 data-i18n="out_p2_t">East African Wildlife &amp; Coast</h3>
+            <p data-i18n="out_p2_d">Private safari lodges in Kenya and Tanzania paired with Indian Ocean island escapes in Zanzibar and Mombasa.</p>
+          </div>
         </div>
       </div>
 
       <div class="outbound-pillar-card">
-        <div>
-          <span class="outbound-pillar-badge" data-i18n="out_p3_b">BUSINESS &amp; MICE</span>
-          <h3 data-i18n="out_p3_t">Executive &amp; Corporate Travel</h3>
-          <p data-i18n="out_p3_d">Seamless flight, hotel, VIP fast-track, and ground logistics for delegations traveling between Georgia, the Gulf, and Africa.</p>
+        <div class="outbound-pillar-body">
+          <div>
+            <span class="outbound-pillar-badge" data-i18n="out_p3_b">BUSINESS &amp; MICE</span>
+            <h3 data-i18n="out_p3_t">Executive &amp; Corporate Travel</h3>
+            <p data-i18n="out_p3_d">Seamless flight, hotel, VIP fast-track, and ground logistics for delegations traveling between Georgia, the Gulf, and Africa.</p>
+          </div>
         </div>
       </div>
     </div>
