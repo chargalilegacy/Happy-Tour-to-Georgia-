@@ -1069,16 +1069,35 @@ section {
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid rgba(201, 166, 107, 0.25);
   border-radius: var(--radius-lg);
-  padding: 28px 24px;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
-  gap: 10px;
   transition: transform 0.3s ease, border-color 0.3s ease;
 }
 
 .charter-card:hover {
   transform: translateY(-5px);
   border-color: var(--gold-400);
+}
+
+.charter-card-media {
+  height: 165px;
+  overflow: hidden;
+  background: rgba(10, 31, 29, 0.65);
+}
+
+.charter-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.charter-card-body {
+  padding: 24px 24px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .charter-num {
@@ -1865,7 +1884,7 @@ footer strong {
       <article class="destination-card">
         <div class="destination-media">
           <span class="region-tag" data-i18n="reg_me_af">MIDDLE EAST &amp; AFRICA</span>
-          <img src="file_00000000467c82118e74b4ad25751c59.png" alt="Egypt, Qatar &amp; Zanzibar" loading="lazy">
+          <img src="file_00000000467c82118e74b4ad25751c59.png" alt="Egypt, Qatar & Zanzibar" loading="lazy">
         </div>
         <div class="destination-body">
           <div>
@@ -1903,33 +1922,46 @@ footer strong {
 
     <div class="charter-services-grid">
       <div class="charter-card">
-        <span class="charter-num">01</span>
-        <h3 data-i18n="charter_s1_t">ბიზნეს და აღმასრულებელი ფრენები</h3>
-        <p data-i18n="charter_s1_d">კერძო ფრენების ორგანიზება ბიზნესმენებისთვის, ინვესტორებისთვის, ხელმძღვანელი პირებისა და საქმიანი დელეგაციებისთვის.</p>
+        <div class="charter-card-body">
+          <span class="charter-num">01</span>
+          <h3 data-i18n="charter_s1_t">ბიზნეს და აღმასრულებელი ფრენები</h3>
+          <p data-i18n="charter_s1_d">კერძო ფრენების ორგანიზება ბიზნესმენებისთვის, ინვესტორებისთვის, ხელმძღვანელი პირებისა და საქმიანი დელეგაციებისთვის.</p>
+        </div>
       </div>
 
       <div class="charter-card">
-        <span class="charter-num">02</span>
-        <h3 data-i18n="charter_s2_t">ინდივიდუალური და ტურისტული ჩარტერები</h3>
-        <p data-i18n="charter_s2_d">კერძო საჰაერო მოგზაურობის ორგანიზება ინდივიდუალური კლიენტებისთვის, ოჯახებისა და ტურისტული ჯგუფებისთვის.</p>
+        <div class="charter-card-media">
+          <img src="file_000000000f1082119dbb6fe2ac5ca8ed.png" alt="ინდივიდუალური და ტურისტული ჩარტერები" loading="lazy">
+        </div>
+        <div class="charter-card-body">
+          <span class="charter-num">02</span>
+          <h3 data-i18n="charter_s2_t">ინდივიდუალური და ტურისტული ჩარტერები</h3>
+          <p data-i18n="charter_s2_d">კერძო საჰაერო მოგზაურობის ორგანიზება ინდივიდუალური კლიენტებისთვის, ოჯახებისა და ტურისტული ჯგუფებისთვის.</p>
+        </div>
       </div>
 
       <div class="charter-card">
-        <span class="charter-num">03</span>
-        <h3 data-i18n="charter_s3_t">კორპორაციული ჩარტერები</h3>
-        <p data-i18n="charter_s3_d">კომპანიების, თანამშრომლების, სამუშაო ჯგუფებისა და საერთაშორისო დელეგაციების საჰაერო ტრანსპორტირების ორგანიზება.</p>
+        <div class="charter-card-body">
+          <span class="charter-num">03</span>
+          <h3 data-i18n="charter_s3_t">კორპორაციული ჩარტერები</h3>
+          <p data-i18n="charter_s3_d">კომპანიების, თანამშრომლების, სამუშაო ჯგუფებისა და საერთაშორისო დელეგაციების საჰაერო ტრანსპორტირების ორგანიზება.</p>
+        </div>
       </div>
 
       <div class="charter-card">
-        <span class="charter-num">04</span>
-        <h3 data-i18n="charter_s4_t">საერთაშორისო კერძო ფრენები</h3>
-        <p data-i18n="charter_s4_d">ჩარტერული მარშრუტების ორგანიზება საქართველოს, ევროპის, ახლო აღმოსავლეთის, აფრიკისა და სხვა საერთაშორისო მიმართულებების დასაკავშირებლად.</p>
+        <div class="charter-card-body">
+          <span class="charter-num">04</span>
+          <h3 data-i18n="charter_s4_t">საერთაშორისო კერძო ფრენები</h3>
+          <p data-i18n="charter_s4_d">ჩარტერული მარშრუტების ორგანიზება საქართველოს, ევროპის, ახლო აღმოსავლეთის, აფრიკისა და სხვა საერთაშორისო მიმართულებების დასაკავშირებლად.</p>
+        </div>
       </div>
 
       <div class="charter-card">
-        <span class="charter-num">05</span>
-        <h3 data-i18n="charter_s5_t">VIP და პერსონალიზებული მოგზაურობა</h3>
-        <p data-i18n="charter_s5_d">კერძო ავიაციის, პრემიუმ ავტომობილების, მძღოლის მომსახურებისა და სახმელეთო ტრანსპორტირების კოორდინაცია ერთიანი სამოგზაურო გამოცდილებისთვის.</p>
+        <div class="charter-card-body">
+          <span class="charter-num">05</span>
+          <h3 data-i18n="charter_s5_t">VIP და პერსონალიზებული მოგზაურობა</h3>
+          <p data-i18n="charter_s5_d">კერძო ავიაციის, პრემიუმ ავტომობილების, მძღოლის მომსახურებისა და სახმელეთო ტრანსპორტირების კოორდინაცია ერთიანი სამოგზაურო გამოცდილებისთვის.</p>
+        </div>
       </div>
     </div>
 
