@@ -115,17 +115,33 @@ header.scrolled {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
 }
 
-.brand {
-  color: #ffffff;
-  font-size: 22px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  line-height: 1.05;
+.brand-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
   flex-shrink: 0;
 }
 
+.brand-logo-img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid var(--gold-400);
+  background: var(--emerald-950);
+  flex-shrink: 0;
+}
+
+.brand {
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  line-height: 1.05;
+}
+
 [lang="ka"] .brand {
-  font-size: 17px;
+  font-size: 16.5px;
   letter-spacing: 0.4px;
 }
 
@@ -225,10 +241,10 @@ nav a:hover::after {
 .partner {
   display: flex;
   align-items: center;
-  gap: 9px;
+  gap: 8px;
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(201, 166, 107, 0.35);
-  padding: 5px 12px 5px 6px;
+  padding: 7px 14px;
   border-radius: 50px;
   color: #ffffff;
   transition: all 0.25s ease;
@@ -238,15 +254,6 @@ nav a:hover::after {
   background: rgba(201, 166, 107, 0.18);
   border-color: var(--gold-400);
   transform: translateY(-1px);
-}
-
-.partner img {
-  height: 30px;
-  width: 30px;
-  object-fit: cover;
-  border-radius: 50%;
-  background: #ffffff;
-  padding: 2px;
 }
 
 .partner small {
@@ -280,9 +287,7 @@ nav a:hover::after {
 .hero {
   position: relative;
   min-height: 100vh;
-  background:
-    linear-gradient(125deg, rgba(10, 31, 29, 0.88) 0%, rgba(17, 48, 45, 0.68) 55%, rgba(10, 31, 29, 0.82) 100%),
-    url("1000034737.jpg") center / cover no-repeat fixed;
+  background: radial-gradient(circle at 20% 20%, var(--emerald-800), var(--emerald-950));
   display: flex;
   align-items: center;
   justify-content: center;
@@ -638,22 +643,15 @@ section {
 
 .tour-card-media {
   position: relative;
-  height: 245px;
+  height: 220px;
   overflow: hidden;
-  background: var(--emerald-950);
-}
-
-.tour-card img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-  display: block;
-  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.tour-card:hover img {
-  transform: scale(1.06);
+  background: linear-gradient(135deg, var(--emerald-900), var(--emerald-800));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold-400);
+  font-family: var(--font-display);
+  font-size: 22px;
 }
 
 .duration-pill {
@@ -753,7 +751,7 @@ section {
 }
 
 .signature-card .tour-card-media {
-  height: 200px;
+  height: 170px;
 }
 
 .sig-highlights {
@@ -800,21 +798,6 @@ section {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-}
-
-.outbound-pillar-media {
-  height: 170px;
-  border-radius: var(--radius-md);
-  overflow: hidden;
-  margin-bottom: 16px;
-  background: var(--emerald-950);
-}
-
-.outbound-pillar-media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
 }
 
 .outbound-pillar-badge {
@@ -881,21 +864,15 @@ section {
 
 .destination-media {
   position: relative;
-  height: 205px;
+  height: 170px;
   overflow: hidden;
-  background: var(--emerald-950);
-}
-
-.destination-media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: transform 0.55s ease;
-}
-
-.destination-card:hover .destination-media img {
-  transform: scale(1.06);
+  background: linear-gradient(135deg, var(--emerald-900), var(--emerald-800));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold-400);
+  font-family: var(--font-display);
+  font-size: 20px;
 }
 
 .region-tag {
@@ -1106,41 +1083,6 @@ section {
   color: var(--gold-400);
 }
 
-.gallery-section {
-  background: var(--sand);
-}
-
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
-  max-width: 1240px;
-  margin: 0 auto;
-}
-
-.gallery-item {
-  position: relative;
-  border-radius: var(--radius-md);
-  overflow: hidden;
-  aspect-ratio: 4 / 3;
-  cursor: pointer;
-  box-shadow: var(--shadow-soft);
-  border: 1px solid var(--border);
-  background: var(--emerald-950);
-}
-
-.gallery-item img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: transform 0.5s ease;
-}
-
-.gallery-item:hover img {
-  transform: scale(1.08);
-}
-
 .about-section {
   background: var(--ivory);
 }
@@ -1340,8 +1282,43 @@ textarea {
 .ecosystem {
   background: var(--ivory);
   text-align: center;
-  padding-top: 72px;
-  padding-bottom: 72px;
+  padding-top: 76px;
+  padding-bottom: 76px;
+}
+
+.ecosystem-hub-card {
+  max-width: 880px;
+  margin: 0 auto 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px 28px;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.ecosystem-logo-img {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--gold-500);
+  background: var(--emerald-950);
+  box-shadow: 0 10px 24px rgba(10, 31, 29, 0.16);
+}
+
+.ecosystem-hub-card h3 {
+  font-size: 28px;
+  color: var(--emerald-900);
+}
+
+.ecosystem-hub-card p {
+  max-width: 660px;
+  color: var(--muted);
+  font-size: 15px;
 }
 
 .ecosystem-links {
@@ -1349,7 +1326,7 @@ textarea {
   justify-content: center;
   gap: 14px;
   flex-wrap: wrap;
-  margin-top: 22px;
+  margin-top: 10px;
 }
 
 .ecosystem-links a {
@@ -1383,42 +1360,6 @@ footer {
 footer strong {
   color: var(--gold-400);
   letter-spacing: 1.5px;
-}
-
-.lightbox {
-  position: fixed;
-  inset: 0;
-  background: rgba(5, 15, 14, 0.92);
-  z-index: 2000;
-  display: none;
-  align-items: center;
-  justify-content: center;
-  padding: 24px;
-}
-
-.lightbox.active {
-  display: flex;
-}
-
-.lightbox img {
-  max-width: 92vw;
-  max-height: 86vh;
-  border-radius: var(--radius-md);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
-}
-
-.lightbox-close {
-  position: absolute;
-  top: 22px;
-  inset-inline-end: 26px;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  background: rgba(255, 255, 255, 0.1);
-  color: #ffffff;
-  font-size: 24px;
-  cursor: pointer;
 }
 
 .back-to-top {
@@ -1466,8 +1407,7 @@ footer strong {
   nav a {
     font-size: 11.5px;
   }
-  .local-team-grid,
-  .gallery-grid {
+  .local-team-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
@@ -1498,10 +1438,6 @@ footer strong {
     pointer-events: auto;
   }
 
-  .hero {
-    background-attachment: scroll;
-  }
-
   .hero-pillars,
   .tour-grid,
   .outbound-pillars,
@@ -1519,7 +1455,6 @@ footer strong {
   }
 
   .local-team-grid,
-  .gallery-grid,
   .booking-form,
   .charter-fields {
     grid-template-columns: 1fr;
@@ -1542,9 +1477,12 @@ footer strong {
 <div class="scroll-progress" id="scrollProgress"></div>
 
 <header id="siteHeader">
-  <a href="#home" class="brand">
-    TWO ROOTS
-    <span data-i18n="brand_eco">ONE ECOSYSTEM</span>
+  <a href="#home" class="brand-wrap">
+    <img src="Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots Brand Logo" class="brand-logo-img">
+    <div class="brand">
+      TWO ROOTS
+      <span data-i18n="brand_eco">ONE ECOSYSTEM</span>
+    </div>
   </a>
 
   <nav id="mainNav">
@@ -1552,7 +1490,6 @@ footer strong {
     <a href="#tours" data-i18n="nav_tours">Discover Georgia</a>
     <a href="#outbound" data-i18n="nav_outbound">Travel Beyond</a>
     <a href="#charter" data-i18n="nav_charter">Private Aviation</a>
-    <a href="#gallery" data-i18n="nav_gallery">Gallery</a>
     <a href="#about" data-i18n="nav_about">About</a>
     <a href="#contact" data-i18n="nav_contact">Contact</a>
   </nav>
@@ -1566,7 +1503,6 @@ footer strong {
     </div>
 
     <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener" class="partner">
-      <img src="1000034499.jpg" alt="Two Roots Natakhtari">
       <div class="partner-text">
         <small>PARTNER</small>
         <strong>NATAKHTARI</strong>
@@ -1654,7 +1590,7 @@ footer strong {
       <article class="tour-card">
         <div class="tour-card-media">
           <span class="duration-pill" data-i18n="tour1_dur">Full Day · Private</span>
-          <img src="1000034737.jpg" alt="Kazbegi and High Caucasus" loading="lazy">
+          <span>Kazbegi &amp; Caucasus</span>
         </div>
         <div class="tour-info">
           <div>
@@ -1668,7 +1604,7 @@ footer strong {
       <article class="tour-card">
         <div class="tour-card-media">
           <span class="duration-pill" data-i18n="tour2_dur">1–2 Days · Wine &amp; Culture</span>
-          <img src="1000035337.png" alt="Kakheti wine region and Georgian hospitality" loading="lazy">
+          <span>Kakheti Heritage</span>
         </div>
         <div class="tour-info">
           <div>
@@ -1682,7 +1618,7 @@ footer strong {
       <article class="tour-card">
         <div class="tour-card-media">
           <span class="duration-pill" data-i18n="tour3_dur">Full Day · UNESCO Heritage</span>
-          <img src="1000035335.png" alt="Highland trails and heritage in Georgia" loading="lazy">
+          <span>Mtskheta &amp; Tbilisi</span>
         </div>
         <div class="tour-info">
           <div>
@@ -1702,7 +1638,7 @@ footer strong {
       <article class="tour-card signature-card">
         <div class="tour-card-media">
           <span class="duration-pill">5 DAYS</span>
-          <img src="1000035337.png" alt="Grand Georgia Heritage 5 Days" loading="lazy">
+          <span>Grand Georgia</span>
         </div>
         <div class="tour-info">
           <div>
@@ -1721,7 +1657,7 @@ footer strong {
       <article class="tour-card signature-card">
         <div class="tour-card-media">
           <span class="duration-pill">7 DAYS</span>
-          <img src="1000035335.png" alt="Svaneti and Black Sea Expedition 7 Days" loading="lazy">
+          <span>Svaneti &amp; Black Sea</span>
         </div>
         <div class="tour-info">
           <div>
@@ -1740,7 +1676,7 @@ footer strong {
       <article class="tour-card signature-card">
         <div class="tour-card-media">
           <span class="duration-pill">BESPOKE</span>
-          <img src="1000035350.png" alt="Executive and Investment Discovery" loading="lazy">
+          <span>Executive Discovery</span>
         </div>
         <div class="tour-info">
           <div>
@@ -1768,9 +1704,6 @@ footer strong {
     <div class="outbound-pillars">
       <div class="outbound-pillar-card">
         <div>
-          <div class="outbound-pillar-media">
-            <img src="1000035561.png" alt="Middle East Cultural and Resort Journeys" loading="lazy">
-          </div>
           <span class="outbound-pillar-badge" data-i18n="out_p1_b">LEISURE &amp; LUXURY</span>
           <h3 data-i18n="out_p1_t">Bespoke Holidays &amp; Resorts</h3>
           <p data-i18n="out_p1_d">Handpicked beachfront resorts, desert retreats, and private cultural tours tailored for families, couples, and private groups.</p>
@@ -1779,9 +1712,6 @@ footer strong {
 
       <div class="outbound-pillar-card">
         <div>
-          <div class="outbound-pillar-media">
-            <img src="1000035570.png" alt="East African Wildlife and Coast" loading="lazy">
-          </div>
           <span class="outbound-pillar-badge" data-i18n="out_p2_b">SAFARI &amp; EXPEDITIONS</span>
           <h3 data-i18n="out_p2_t">East African Wildlife &amp; Coast</h3>
           <p data-i18n="out_p2_d">Private safari lodges in Kenya and Tanzania paired with Indian Ocean island escapes in Zanzibar and Mombasa.</p>
@@ -1790,9 +1720,6 @@ footer strong {
 
       <div class="outbound-pillar-card">
         <div>
-          <div class="outbound-pillar-media">
-            <img src="1000035659.jpg" alt="Executive and Corporate Travel" loading="lazy">
-          </div>
           <span class="outbound-pillar-badge" data-i18n="out_p3_b">BUSINESS &amp; MICE</span>
           <h3 data-i18n="out_p3_t">Executive &amp; Corporate Travel</h3>
           <p data-i18n="out_p3_d">Seamless flight, hotel, VIP fast-track, and ground logistics for delegations traveling between Georgia, the Gulf, and Africa.</p>
@@ -1809,7 +1736,7 @@ footer strong {
       <article class="destination-card">
         <div class="destination-media">
           <span class="region-tag" data-i18n="reg_me">MIDDLE EAST</span>
-          <img src="1000035561.png" alt="Middle East Heritage and Luxury" loading="lazy">
+          <span>UAE</span>
         </div>
         <div class="destination-body">
           <div>
@@ -1823,7 +1750,7 @@ footer strong {
       <article class="destination-card">
         <div class="destination-media">
           <span class="region-tag" data-i18n="reg_af">EAST AFRICA</span>
-          <img src="1000035570.png" alt="Kenya Safari and Mount Kilimanjaro View" loading="lazy">
+          <span>Kenya</span>
         </div>
         <div class="destination-body">
           <div>
@@ -1837,7 +1764,7 @@ footer strong {
       <article class="destination-card">
         <div class="destination-media">
           <span class="region-tag" data-i18n="reg_me_af">MIDDLE EAST &amp; AFRICA</span>
-          <img src="1000035559.png" alt="African Wildlife Expeditions" loading="lazy">
+          <span>Egypt · Qatar · Zanzibar</span>
         </div>
         <div class="destination-body">
           <div>
@@ -1930,27 +1857,6 @@ footer strong {
         <p data-i18n="charter_tagline_1">თქვენი მოგზაურობა. ჩვენი პარტნიორები. საერთაშორისო შესაძლებლობები.</p>
         <p data-i18n="charter_tagline_2">საქართველოდან მსოფლიოსკენ — და მსოფლიოდან საქართველოსკენ.</p>
       </div>
-    </div>
-  </section>
-
-  <section class="gallery-section reveal" id="gallery">
-    <div class="section-heading">
-      <small data-i18n="gal_eyebrow">VISUAL IMPRESSIONS</small>
-      <h2 data-i18n="gal_title">Moments Across Our Routes</h2>
-      <p data-i18n="gal_sub">From snow-capped Caucasus peaks and ancient wine cellars to international horizons.</p>
-    </div>
-
-    <div class="gallery-grid">
-      <div class="gallery-item" data-src="1000034737.jpg"><img src="1000034737.jpg" alt="Mountain Helipad and Helicopter" loading="lazy"></div>
-      <div class="gallery-item" data-src="1000035659.jpg"><img src="1000035659.jpg" alt="Private Jet and VIP Transfer" loading="lazy"></div>
-      <div class="gallery-item" data-src="1000035657.jpg"><img src="1000035657.jpg" alt="Private Jet at Sunset" loading="lazy"></div>
-      <div class="gallery-item" data-src="1000035350.png"><img src="1000035350.png" alt="Tbilisi Airport VIP Arrival" loading="lazy"></div>
-      <div class="gallery-item" data-src="1000035335.png"><img src="1000035335.png" alt="Caucasus Mountain Riding" loading="lazy"></div>
-      <div class="gallery-item" data-src="1000035337.png"><img src="1000035337.png" alt="Georgian Wine and Supra" loading="lazy"></div>
-      <div class="gallery-item" data-src="1000035570.png"><img src="1000035570.png" alt="East Africa Safari" loading="lazy"></div>
-      <div class="gallery-item" data-src="1000035559.png"><img src="1000035559.png" alt="African Wildlife Expedition" loading="lazy"></div>
-      <div class="gallery-item" data-src="1000035561.png"><img src="1000035561.png" alt="Middle East Cultural Journey" loading="lazy"></div>
-      <div class="gallery-item" data-src="1000034499.jpg"><img src="1000034499.jpg" alt="Two Roots Emblem" loading="lazy"></div>
     </div>
   </section>
 
@@ -2066,17 +1972,23 @@ footer strong {
     </div>
   </section>
 
-  <section class="ecosystem reveal">
+  <section class="ecosystem reveal" id="ecosystem">
     <div class="section-heading">
       <small data-i18n="eco_eyebrow">TWO ROOTS ECOSYSTEM</small>
-      <h2 data-i18n="eco_title">Connected Hospitality &amp; Heritage</h2>
-      <p data-i18n="eco_sub">Explore the wider Two Roots portfolio across Georgia.</p>
+      <h2 data-i18n="eco_title">Connected Hospitality, Heritage &amp; Initiatives</h2>
+      <p data-i18n="eco_sub">Unified brand identity across Two Roots projects and initiatives.</p>
+    </div>
+
+    <div class="ecosystem-hub-card">
+      <img src="Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots Brand Emblem" class="ecosystem-logo-img">
+      <h3 data-i18n="eco_hub_title">Two Roots Brand Ecosystem</h3>
+      <p data-i18n="eco_hub_desc">A single brand symbol uniting regional hospitality, cultural heritage, and international travel initiatives.</p>
     </div>
 
     <div class="ecosystem-links">
       <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener" data-i18n="eco_link1">TWO ROOTS NATAKHTARI</a>
-      <a href="#charter" data-i18n="eco_link2">PRIVATE JET CHARTER</a>
-      <a href="#tours" data-i18n="eco_link3">DISCOVER GEORGIA</a>
+      <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener" data-i18n="eco_link2">CHARGALI LEGACY</a>
+      <a href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener" data-i18n="eco_link3">TRAVEL TWO ROOTS GEORGIA</a>
     </div>
   </section>
 
@@ -2087,11 +1999,6 @@ footer strong {
   <p data-i18n="footer_copy">© 2026 Two Roots Travel Georgia. All rights reserved.</p>
 </footer>
 
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
-  <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
-  <img src="" alt="Expanded view" id="lightboxImg">
-</div>
-
 <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
 
 <script>
@@ -2101,7 +2008,6 @@ const translations = {
     nav_tours: "Discover Georgia",
     nav_outbound: "Travel Beyond",
     nav_charter: "Private Aviation",
-    nav_gallery: "Gallery",
     nav_about: "About",
     nav_contact: "Contact",
     brand_eco: "ONE ECOSYSTEM",
@@ -2221,9 +2127,6 @@ const translations = {
     charter_cta: "მოითხოვეთ შეთავაზება",
     charter_tagline_1: "თქვენი მოგზაურობა. ჩვენი პარტნიორები. საერთაშორისო შესაძლებლობები.",
     charter_tagline_2: "საქართველოდან მსოფლიოსკენ — და მსოფლიოდან საქართველოსკენ.",
-    gal_eyebrow: "VISUAL IMPRESSIONS",
-    gal_title: "Moments Across Our Routes",
-    gal_sub: "From snow-capped Caucasus peaks and ancient wine cellars to international horizons.",
     about_eyebrow: "OUR PHILOSOPHY",
     about_title: "Why Two Roots Travel Georgia",
     about_sub: "Grounded in Georgian hospitality and connected to global aviation and travel standards.",
@@ -2256,11 +2159,13 @@ const translations = {
     cont_loc_val: "Tbilisi · Mtskheta, Georgia",
     btn_email_direct: "Email Desk",
     eco_eyebrow: "TWO ROOTS ECOSYSTEM",
-    eco_title: "Connected Hospitality & Heritage",
-    eco_sub: "Explore the wider Two Roots portfolio across Georgia.",
+    eco_title: "Connected Hospitality, Heritage & Initiatives",
+    eco_sub: "Unified brand identity across Two Roots projects and initiatives.",
+    eco_hub_title: "Two Roots Brand Ecosystem",
+    eco_hub_desc: "A single brand symbol uniting regional hospitality, cultural heritage, and international travel initiatives.",
     eco_link1: "TWO ROOTS NATAKHTARI",
-    eco_link2: "PRIVATE JET CHARTER",
-    eco_link3: "DISCOVER GEORGIA",
+    eco_link2: "CHARGALI LEGACY",
+    eco_link3: "TRAVEL TWO ROOTS GEORGIA",
     footer_tag: "From Georgia to the world — and from the world to Georgia.",
     footer_copy: "© 2026 Two Roots Travel Georgia. All rights reserved."
   },
@@ -2270,7 +2175,6 @@ const translations = {
     nav_tours: "აღმოაჩინე საქართველო",
     nav_outbound: "საერთაშორისო ტურები",
     nav_charter: "კერძო ავიაცია",
-    nav_gallery: "გალერეა",
     nav_about: "ჩვენ შესახებ",
     nav_contact: "კონტაქტი",
     brand_eco: "ერთი ეკოსისტემა",
@@ -2390,9 +2294,6 @@ const translations = {
     charter_cta: "მოითხოვეთ შეთავაზება",
     charter_tagline_1: "თქვენი მოგზაურობა. ჩვენი პარტნიორები. საერთაშორისო შესაძლებლობები.",
     charter_tagline_2: "საქართველოდან მსოფლიოსკენ — და მსოფლიოდან საქართველოსკენ.",
-    gal_eyebrow: "ვიზუალური შთაბეჭდილებები",
-    gal_title: "კადრები ჩვენი მარშრუტებიდან",
-    gal_sub: "კავკასიონის დათოვლილი მწვერვალებიდან და უძველესი მარნებიდან საერთაშორისო ჰორიზონტებამდე.",
     about_eyebrow: "ჩვენი ფილოსოფია",
     about_title: "რატომ Two Roots Travel Georgia",
     about_sub: "ქართულ სტუმართმოყვარეობაზე დაფუძნებული და საერთაშორისო საავიაციო და ტურისტულ სტანდარტებთან დაკავშირებული.",
@@ -2425,11 +2326,13 @@ const translations = {
     cont_loc_val: "თბილისი · მცხეთა, საქართველო",
     btn_email_direct: "ელფოსტის გაგზავნა",
     eco_eyebrow: "TWO ROOTS ეკოსისტემა",
-    eco_title: "ერთიანი სტუმართმოყვარეობა და მემკვიდრეობა",
-    eco_sub: "გაეცანით Two Roots-ის პროექტებს საქართველოში.",
+    eco_title: "ერთიანი სტუმართმოყვარეობა, მემკვიდრეობა და ინიციატივები",
+    eco_sub: "გაერთიანებული ბრენდული იდენტობა Two Roots-ის პროექტებსა და ინიციატივებში.",
+    eco_hub_title: "Two Roots ბრენდის ეკოსისტემა",
+    eco_hub_desc: "ერთიანი ბრენდული სიმბოლო, რომელიც აერთიანებს რეგიონულ სტუმართმოყვარეობას, კულტურულ მემკვიდრეობას და საერთაშორისო სამოგზაურო ინიციატივებს.",
     eco_link1: "TWO ROOTS NATAKHTARI",
-    eco_link2: "კერძო ავიაცია",
-    eco_link3: "აღმოაჩინე საქართველო",
+    eco_link2: "CHARGALI LEGACY",
+    eco_link3: "TRAVEL TWO ROOTS GEORGIA",
     footer_tag: "საქართველოდან მსოფლიოსკენ — და მსოფლიოდან საქართველოსკენ.",
     footer_copy: "© 2026 Two Roots Travel Georgia. ყველა უფლება დაცულია."
   },
@@ -2439,7 +2342,6 @@ const translations = {
     nav_tours: "Откройте Грузию",
     nav_outbound: "Зарубежные туры",
     nav_charter: "Частная авиация",
-    nav_gallery: "Галерея",
     nav_about: "О нас",
     nav_contact: "Контакты",
     brand_eco: "ЕДИНАЯ ЭКОСИСТЕМА",
@@ -2559,9 +2461,6 @@ const translations = {
     charter_cta: "Запросить расчет чартера",
     charter_tagline_1: "Ваше путешествие. Наши партнеры. Международные возможности.",
     charter_tagline_2: "Из Грузии в мир — и из мира в Грузию.",
-    gal_eyebrow: "ВИЗУАЛЬНЫЕ ВПЕЧАТЛЕНИЯ",
-    gal_title: "Мгновения наших маршрутов",
-    gal_sub: "От заснеженных вершин Кавказа и древних винных погребов до международных горизонтов.",
     about_eyebrow: "НАША ФИЛОСОФИЯ",
     about_title: "Почему Two Roots Travel Georgia",
     about_sub: "Основано на грузинском гостеприимстве и связано с мировыми стандартами авиации и туризма.",
@@ -2594,11 +2493,13 @@ const translations = {
     cont_loc_val: "Тбилиси · Мцхета, Грузия",
     btn_email_direct: "Написать на Email",
     eco_eyebrow: "ЭКОСИСТЕМА TWO ROOTS",
-    eco_title: "Единое гостеприимство и наследие",
-    eco_sub: "Познакомьтесь с проектами Two Roots в Грузии.",
+    eco_title: "Единое гостеприимство, наследие и инициативы",
+    eco_sub: "Единая брендовая идентичность проектов и инициатив Two Roots.",
+    eco_hub_title: "Экосистема бренда Two Roots",
+    eco_hub_desc: "Единый символ бренда, объединяющий региональное гостеприимство, культурное наследие и международные инициативы.",
     eco_link1: "TWO ROOTS NATAKHTARI",
-    eco_link2: "ЧАСТНАЯ АВИАЦИЯ",
-    eco_link3: "ОТКРОЙТЕ ГРУЗИЮ",
+    eco_link2: "CHARGALI LEGACY",
+    eco_link3: "TRAVEL TWO ROOTS GEORGIA",
     footer_tag: "Из Грузии в мир — и из мира в Грузию.",
     footer_copy: "© 2026 Two Roots Travel Georgia. Все права защищены."
   },
@@ -2608,7 +2509,6 @@ const translations = {
     nav_tours: "اكتشف جورجيا",
     nav_outbound: "السفر الدولي",
     nav_charter: "الطيران الخاص",
-    nav_gallery: "المعرض",
     nav_about: "من نحن",
     nav_contact: "تواصل معنا",
     brand_eco: "منظومة واحدة",
@@ -2728,9 +2628,6 @@ const translations = {
     charter_cta: "اطلب عرض طيران خاص",
     charter_tagline_1: "رحلتك. شركاؤنا. فرص دولية.",
     charter_tagline_2: "من جورجيا إلى العالم — ومن العالم إلى جورجيا.",
-    gal_eyebrow: "انطباعات بصرية",
-    gal_title: "لحظات من مساراتنا",
-    gal_sub: "من قمم القوقاز المغطاة بالثلوج إلى الآفاق الدولية.",
     about_eyebrow: "فلسفتنا",
     about_title: "لماذا Two Roots Travel Georgia",
     about_sub: "متجذرون في الضيافة الجورجية ومتصلون بأعلى معايير الطيران والسفر الدولية.",
@@ -2763,11 +2660,13 @@ const translations = {
     cont_loc_val: "تبليسي · متسخيتا، جورجيا",
     btn_email_direct: "راسلنا عبر البريد",
     eco_eyebrow: "منظومة TWO ROOTS",
-    eco_title: "ضيافة وتراث متكامل",
-    eco_sub: "استكشف مشاريع Two Roots في جورجيا.",
+    eco_title: "ضيافة وتراث ومبادرات متكاملة",
+    eco_sub: "هوية علامة تجارية موحدة تجمع مشاريع ومبادرات Two Roots.",
+    eco_hub_title: "منظومة علامة Two Roots",
+    eco_hub_desc: "رمز موحد يجمع الضيافة الإقليمية والتراث الثقافي ومبادرات السفر الدولية.",
     eco_link1: "TWO ROOTS NATAKHTARI",
-    eco_link2: "الطيران الخاص",
-    eco_link3: "اكتشف جورجيا",
+    eco_link2: "CHARGALI LEGACY",
+    eco_link3: "TRAVEL TWO ROOTS GEORGIA",
     footer_tag: "من جورجيا إلى العالم — ومن العالم إلى جورجيا.",
     footer_copy: "© 2026 Two Roots Travel Georgia. جميع الحقوق محفوظة."
   }
@@ -2849,25 +2748,6 @@ const revealObserver = new IntersectionObserver(
 );
 
 document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));
-
-const lightbox = document.getElementById("lightbox");
-const lightboxImg = document.getElementById("lightboxImg");
-const lightboxClose = document.getElementById("lightboxClose");
-
-document.querySelectorAll(".gallery-item").forEach((item) => {
-  item.addEventListener("click", () => {
-    const src = item.getAttribute("data-src");
-    if (src) {
-      lightboxImg.src = src;
-      lightbox.classList.add("active");
-    }
-  });
-});
-
-lightboxClose.addEventListener("click", () => lightbox.classList.remove("active"));
-lightbox.addEventListener("click", (e) => {
-  if (e.target === lightbox) lightbox.classList.remove("active");
-});
 
 const serviceSelect = document.getElementById("serviceType");
 const charterFields = document.getElementById("charterFields");
