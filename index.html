@@ -128,7 +128,7 @@ header.scrolled {
   border-radius: 50%;
   object-fit: cover;
   border: 1.5px solid var(--gold-400);
-  background: var(--emerald-950);
+  background: linear-gradient(135deg, var(--emerald-800), var(--emerald-950));
   flex-shrink: 0;
 }
 
@@ -380,7 +380,11 @@ nav a:hover::after {
   overflow: hidden;
   border: 1.5px solid rgba(201, 166, 107, 0.48);
   box-shadow: 0 18px 42px rgba(0, 0, 0, 0.38);
-  background: var(--emerald-950);
+  background: linear-gradient(135deg, var(--emerald-900), var(--emerald-950));
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .hero-media-banner img {
@@ -871,6 +875,19 @@ section {
   justify-content: space-between;
 }
 
+.outbound-pillar-banner {
+  height: 110px;
+  background: linear-gradient(135deg, var(--emerald-900), var(--emerald-700));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold-400);
+  font-family: var(--font-display);
+  font-size: 24px;
+  letter-spacing: 1px;
+  border-bottom: 1px solid rgba(201, 166, 107, 0.3);
+}
+
 .outbound-pillar-media {
   height: 170px;
   overflow: hidden;
@@ -1080,23 +1097,6 @@ section {
   font-style: normal;
 }
 
-.charter-hero-photo {
-  max-width: 860px;
-  margin: -22px auto 34px;
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  border: 1.5px solid rgba(201, 166, 107, 0.45);
-  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.38);
-  background: var(--emerald-950);
-}
-
-.charter-hero-photo img {
-  width: 100%;
-  max-height: 410px;
-  object-fit: cover;
-  display: block;
-}
-
 .charter-intro-box {
   max-width: 1040px;
   margin: 0 auto 48px;
@@ -1106,12 +1106,15 @@ section {
   padding: 34px 32px;
   display: grid;
   gap: 14px;
+  text-align: center;
 }
 
 .charter-intro-box p {
   color: rgba(255, 255, 255, 0.9);
-  font-size: 15.5px;
+  font-size: 16px;
   line-height: 1.75;
+  max-width: 820px;
+  margin: 0 auto;
 }
 
 .charter-services-grid {
@@ -1137,21 +1140,8 @@ section {
   border-color: var(--gold-400);
 }
 
-.charter-card-media {
-  height: 165px;
-  overflow: hidden;
-  background: rgba(10, 31, 29, 0.65);
-}
-
-.charter-card-media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
 .charter-card-body {
-  padding: 24px 24px 26px;
+  padding: 28px 24px 30px;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -1159,7 +1149,7 @@ section {
 
 .charter-num {
   font-family: var(--font-display);
-  font-size: 22px;
+  font-size: 26px;
   color: var(--gold-400);
   font-weight: 600;
 }
@@ -1472,13 +1462,20 @@ textarea {
   gap: 14px;
 }
 
-.ecosystem-logo-img {
-  width: 96px;
-  height: 96px;
+.ecosystem-emblem {
+  width: 78px;
+  height: 78px;
   border-radius: 50%;
-  object-fit: cover;
   border: 2px solid var(--gold-500);
-  background: var(--emerald-950);
+  background: radial-gradient(circle at 30% 30%, var(--emerald-800), var(--emerald-950));
+  color: var(--gold-400);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 2px;
   box-shadow: 0 10px 24px rgba(10, 31, 29, 0.16);
 }
 
@@ -1661,7 +1658,7 @@ footer strong {
 
 <header id="siteHeader">
   <a href="#home" class="brand-wrap">
-    <img src="Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots Brand Logo" class="brand-logo-img">
+    <img src="./Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots Brand Logo" class="brand-logo-img" onerror="this.style.display='none'">
     <div class="brand">
       TWO ROOTS
       <span data-i18n="brand_eco">ONE ECOSYSTEM</span>
@@ -1706,7 +1703,7 @@ footer strong {
         <span data-i18n="hero_h1_sub">Inbound, Outbound &amp; Private Aviation.</span>
       </h1>
       <div class="hero-media-banner">
-        <img src="Screenshot_20261209_000414_ChatGPT.jpg" alt="Two Roots Travel Georgia Private Aviation &amp; Chauffeur Service">
+        <img src="./Screenshot_20261209_000414_ChatGPT.jpg" alt="Two Roots Travel Georgia Private Aviation &amp; Chauffeur Service" onerror="this.parentElement.style.display='none'">
       </div>
       <p class="hero-lead" data-i18n="hero_lead">From Georgia to the world — and from the world to Georgia.</p>
       <p class="hero-desc" data-i18n="hero_desc">
@@ -1779,7 +1776,7 @@ footer strong {
       <article class="tour-card reveal">
         <div class="tour-card-media">
           <span class="duration-pill" data-i18n="tour_1_pill">CHARGALI · PSHAVI</span>
-          <img src="Screenshot_20261201_192622_Gallery.jpg" alt="Chargali and Vazha-Pshavela" loading="lazy">
+          <img src="./Screenshot_20261201_192622_Gallery.jpg" alt="Chargali and Vazha-Pshavela" loading="lazy" onerror="this.style.display='none'">
         </div>
         <div class="tour-info">
           <h3 data-i18n="tour_1_title">Chargali &amp; Vazha-Pshavela</h3>
@@ -1791,7 +1788,7 @@ footer strong {
       <article class="tour-card reveal">
         <div class="tour-card-media">
           <span class="duration-pill" data-i18n="tour_2_pill">HIGH CAUCASUS</span>
-          <img src="Screenshot_20261106_164300_ChatGPT.jpg" alt="Kazbegi and Mountain Views" loading="lazy">
+          <img src="./Screenshot_20261106_164300_ChatGPT.jpg" alt="Kazbegi and Mountain Views" loading="lazy" onerror="this.style.display='none'">
         </div>
         <div class="tour-info">
           <h3 data-i18n="tour_2_title">Kazbegi &amp; Mountain Vistas</h3>
@@ -1803,7 +1800,7 @@ footer strong {
       <article class="tour-card reveal">
         <div class="tour-card-media">
           <span class="duration-pill" data-i18n="tour_3_pill">HOSPITALITY &amp; SUPRA</span>
-          <img src="file_00000000d518820e9dc464b24bda4ee4.png" alt="Georgian Supra and Hospitality" loading="lazy">
+          <img src="./file_00000000d518820e9dc464b24bda4ee4.png" alt="Georgian Supra and Hospitality" loading="lazy" onerror="this.style.display='none'">
         </div>
         <div class="tour-info">
           <h3 data-i18n="tour_3_title">Supra &amp; Local Culture</h3>
@@ -1820,7 +1817,7 @@ footer strong {
     <div class="tour-grid">
       <article class="tour-card signature-card reveal">
         <div class="tour-card-media">
-          <img src="file_0000000063d4821195e5cd40c747a1d5.png" alt="Horseback Riding in the Mountains" loading="lazy">
+          <img src="./file_0000000063d4821195e5cd40c747a1d5.png" alt="Horseback Riding in the Mountains" loading="lazy" onerror="this.style.display='none'">
         </div>
         <div class="tour-info">
           <h3 data-i18n="sig_1_title">Mountain Horseback Rides</h3>
@@ -1835,7 +1832,7 @@ footer strong {
 
       <article class="tour-card signature-card reveal">
         <div class="tour-card-media">
-          <img src="file_0000000014408211b33bac4432c295f6.png" alt="River Rafting in Gorge" loading="lazy">
+          <img src="./file_0000000014408211b33bac4432c295f6.png" alt="River Rafting in Gorge" loading="lazy" onerror="this.style.display='none'">
         </div>
         <div class="tour-info">
           <h3 data-i18n="sig_2_title">River &amp; Gorge Adventures</h3>
@@ -1850,7 +1847,7 @@ footer strong {
 
       <article class="tour-card signature-card reveal">
         <div class="tour-card-media">
-          <img src="Screenshot_20261204_224628_Facebook.jpg" alt="Mountain Roads and Connections" loading="lazy">
+          <img src="./Screenshot_20261204_224628_Facebook.jpg" alt="Mountain Roads and Connections" loading="lazy" onerror="this.style.display='none'">
         </div>
         <div class="tour-info">
           <h3 data-i18n="sig_3_title">Custom Multi-Day Routes</h3>
@@ -1874,9 +1871,7 @@ footer strong {
 
     <div class="outbound-pillars">
       <div class="outbound-pillar-card reveal">
-        <div class="outbound-pillar-media">
-          <img src="IMG-20260624-WA0009.jpg" alt="East Africa Safari" loading="lazy">
-        </div>
+        <div class="outbound-pillar-banner">01 · AFRICA</div>
         <div class="outbound-pillar-body">
           <div>
             <span class="outbound-pillar-badge" data-i18n="out_p1_tag">EXOTIC AFRICA</span>
@@ -1887,9 +1882,7 @@ footer strong {
       </div>
 
       <div class="outbound-pillar-card reveal">
-        <div class="outbound-pillar-media">
-          <img src="file_000000009eec82119b1fa3bf0834d77d.png" alt="Dubai and Middle East" loading="lazy">
-        </div>
+        <div class="outbound-pillar-banner">02 · MIDDLE EAST</div>
         <div class="outbound-pillar-body">
           <div>
             <span class="outbound-pillar-badge" data-i18n="out_p2_tag">MIDDLE EAST</span>
@@ -1901,13 +1894,13 @@ footer strong {
 
       <div class="outbound-pillar-card reveal">
         <div class="outbound-pillar-media">
-          <img src="Screenshot_20261201_191014_Chrome.jpg" alt="Great Times Tours and Travel Partner" loading="lazy">
+          <img src="./Screenshot_20261201_191014_Chrome.jpg" alt="Regional Partnership" loading="lazy" onerror="this.style.display='none'">
         </div>
         <div class="outbound-pillar-body">
           <div>
             <span class="outbound-pillar-badge" data-i18n="out_p3_tag">REGIONAL PARTNERSHIP</span>
-            <h3 data-i18n="out_p3_title">Great Times Tours &amp; Travel</h3>
-            <p data-i18n="out_p3_desc">Active collaboration in East Africa to deliver dependable on-ground coordination.</p>
+            <h3 data-i18n="out_p3_title">On-Ground Network</h3>
+            <p data-i18n="out_p3_desc">Active collaboration in East Africa and the Middle East to deliver dependable on-ground coordination.</p>
           </div>
         </div>
       </div>
@@ -1922,7 +1915,7 @@ footer strong {
       <article class="destination-card reveal">
         <div class="destination-media">
           <span class="region-tag" data-i18n="reg_ea">EAST AFRICA</span>
-          <img src="IMG-20260624-WA0009.jpg" alt="Kenya" loading="lazy">
+          <img src="./IMG-20260624-WA0009.jpg" alt="Kenya" loading="lazy" onerror="this.style.display='none'">
         </div>
         <div class="destination-body">
           <div>
@@ -1936,7 +1929,7 @@ footer strong {
       <article class="destination-card reveal">
         <div class="destination-media">
           <span class="region-tag" data-i18n="reg_ea">EAST AFRICA</span>
-          <img src="file_00000000311482119bb9a60fa70fd6ab.png" alt="Uganda" loading="lazy">
+          <img src="./file_00000000311482119bb9a60fa70fd6ab.png" alt="Uganda" loading="lazy" onerror="this.style.display='none'">
         </div>
         <div class="destination-body">
           <div>
@@ -1950,7 +1943,7 @@ footer strong {
       <article class="destination-card reveal">
         <div class="destination-media">
           <span class="region-tag" data-i18n="reg_ea">EAST AFRICA</span>
-          <img src="file_000000009090821195a8fd0b1d17a9ba.png" alt="Tanzania" loading="lazy">
+          <img src="./file_000000009090821195a8fd0b1d17a9ba.png" alt="Tanzania" loading="lazy" onerror="this.style.display='none'">
         </div>
         <div class="destination-body">
           <div>
@@ -1964,7 +1957,7 @@ footer strong {
       <article class="destination-card reveal">
         <div class="destination-media">
           <span class="region-tag" data-i18n="reg_na">NORTH AFRICA</span>
-          <img src="file_00000000488882119be3ce6b40bf8e3e.png" alt="Egypt" loading="lazy">
+          <img src="./file_00000000488882119be3ce6b40bf8e3e.png" alt="Egypt" loading="lazy" onerror="this.style.display='none'">
         </div>
         <div class="destination-body">
           <div>
@@ -1978,7 +1971,7 @@ footer strong {
       <article class="destination-card reveal">
         <div class="destination-media">
           <span class="region-tag" data-i18n="reg_me">MIDDLE EAST</span>
-          <img src="file_000000009eec82119b1fa3bf0834d77d.png" alt="Dubai" loading="lazy">
+          <img src="./file_000000009eec82119b1fa3bf0834d77d.png" alt="Dubai" loading="lazy" onerror="this.style.display='none'">
         </div>
         <div class="destination-body">
           <div>
@@ -1992,7 +1985,7 @@ footer strong {
       <article class="destination-card reveal">
         <div class="destination-media">
           <span class="region-tag" data-i18n="reg_me">MIDDLE EAST</span>
-          <img src="file_00000000a33c8211894fcb81bf6c32e8.png" alt="Jordan" loading="lazy">
+          <img src="./file_00000000a33c8211894fcb81bf6c32e8.png" alt="Jordan" loading="lazy" onerror="this.style.display='none'">
         </div>
         <div class="destination-body">
           <div>
@@ -2006,10 +1999,9 @@ footer strong {
 
     <div class="outbound-closing reveal">
       <div class="brand-statement" data-i18n="out_statement">Independent with local support — or accompanied by a representative.</div>
-      <p data-i18n="out_closing_desc">Explore our East Africa partner website or send your travel dates directly for a custom proposal.</p>
+      <p data-i18n="out_closing_desc">Send your travel dates directly for a tailored international proposal.</p>
       <div class="hero-buttons">
-        <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener" class="button" data-i18n="out_partner_btn">Great Times Tours &amp; Travel</a>
-        <a href="#booking" class="button-outline" data-i18n="out_custom_btn">Request Custom Route</a>
+        <a href="#booking" class="button" data-i18n="out_custom_btn">Request Custom Route</a>
       </div>
     </div>
   </section>
@@ -2021,10 +2013,6 @@ footer strong {
       <p data-i18n="ch_sub">Discreet flight coordination and seamless ground-to-air journeys.</p>
     </div>
 
-    <div class="charter-hero-photo reveal">
-      <img src="Screenshot_20261209_000414_ChatGPT.jpg" alt="Private Jet and Chauffeur Transfer" loading="lazy">
-    </div>
-
     <div class="charter-intro-box reveal">
       <p data-i18n="ch_intro">
         We coordinate private aviation requests and point-to-point itineraries for clients valuing time, privacy, and direct routing between Georgia, the Middle East, and Africa.
@@ -2033,9 +2021,6 @@ footer strong {
 
     <div class="charter-services-grid">
       <div class="charter-card reveal">
-        <div class="charter-card-media">
-          <img src="Screenshot_20261209_000414_ChatGPT.jpg" alt="Bespoke Charter Routing" loading="lazy">
-        </div>
         <div class="charter-card-body">
           <span class="charter-num">01</span>
           <h3 data-i18n="ch_s1_title">Charter Coordination</h3>
@@ -2044,9 +2029,6 @@ footer strong {
       </div>
 
       <div class="charter-card reveal">
-        <div class="charter-card-media">
-          <img src="Screenshot_20261204_224628_Facebook.jpg" alt="Ground Transfers" loading="lazy">
-        </div>
         <div class="charter-card-body">
           <span class="charter-num">02</span>
           <h3 data-i18n="ch_s2_title">Tarmac &amp; Ground Transfers</h3>
@@ -2055,9 +2037,6 @@ footer strong {
       </div>
 
       <div class="charter-card reveal">
-        <div class="charter-card-media">
-          <img src="Screenshot_20261106_164300_ChatGPT.jpg" alt="Multi-Stop Journeys" loading="lazy">
-        </div>
         <div class="charter-card-body">
           <span class="charter-num">03</span>
           <h3 data-i18n="ch_s3_title">Multi-Stop Itineraries</h3>
@@ -2176,7 +2155,7 @@ footer strong {
 
         <div class="form-actions">
           <button type="button" class="button-whatsapp" id="btnWhatsapp" data-i18n="btn_wa">Send via WhatsApp</button>
-          <button type="button" class="button-email" id="btnEmail" data-i18n="btn_email">Send to tworoots.travel.georgia@gmail.com</button>
+          <button type="button" class="button-email" id="btnEmail" data-i18n="btn_email">Send via Email</button>
         </div>
       </form>
     </div>
@@ -2190,7 +2169,7 @@ footer strong {
     </div>
 
     <div class="contact-cards reveal">
-      <a href="mailto:tworoots.travel.georgia@gmail.com" class="contact-pill">
+      <a href="mailto:tworoots.travel.georgia@gmail.com?subject=Two%20Roots%20Travel%20Georgia%20Inquiry" class="contact-pill">
         <span data-i18n="lbl_email_short">Email</span>
         <strong>tworoots.travel.georgia@gmail.com</strong>
       </a>
@@ -2202,19 +2181,17 @@ footer strong {
 
     <div class="contact-quick-btns reveal">
       <a href="https://wa.me/995599426782" target="_blank" rel="noopener" class="button-whatsapp" data-i18n="open_wa">Open WhatsApp</a>
-      <a href="mailto:tworoots.travel.georgia@gmail.com?subject=Two%20Roots%20Travel%20Georgia%20Inquiry" class="button-email" data-i18n="open_email">Email tworoots.travel.georgia@gmail.com</a>
     </div>
   </section>
 
   <section class="ecosystem">
     <div class="ecosystem-hub-card reveal">
-      <img src="Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots Ecosystem Logo" class="ecosystem-logo-img">
+      <div class="ecosystem-emblem">TR</div>
       <h3 data-i18n="eco_title">Two Roots Travel Georgia</h3>
       <p data-i18n="eco_desc">Connecting local Georgian roots with international destinations, regional partners, and tailored travel logistics.</p>
       <div class="ecosystem-links">
         <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener" data-i18n="eco_link_1">Chargali Legacy</a>
         <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener" data-i18n="eco_link_2">Two Roots Natakhtari</a>
-        <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener" data-i18n="eco_link_3">Great Times Tours &amp; Travel</a>
       </div>
     </div>
   </section>
@@ -2222,7 +2199,7 @@ footer strong {
 </main>
 
 <footer>
-  <strong data-i18n="footer_brand">TWO ROOTS TRAVEL GEORGIA</strong> · tworoots.travel.georgia@gmail.com · +995 599 42 67 82
+  <strong data-i18n="footer_brand">TWO ROOTS TRAVEL GEORGIA</strong> · +995 599 42 67 82
 </footer>
 
 <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
@@ -2398,8 +2375,8 @@ footer strong {
       out_p2_title: "Desert & Modernity",
       out_p2_desc: "Seamless travel across Dubai and Jordan blending heritage, desert landscapes, and comfort.",
       out_p3_tag: "REGIONAL PARTNERSHIP",
-      out_p3_title: "Great Times Tours & Travel",
-      out_p3_desc: "Active collaboration in East Africa to deliver dependable on-ground coordination.",
+      out_p3_title: "On-Ground Network",
+      out_p3_desc: "Active collaboration in East Africa and the Middle East to deliver dependable on-ground coordination.",
       dest_header_title: "Featured Destinations",
       dest_header_sub: "Select a destination to include it in your personal itinerary request.",
       reg_ea: "EAST AFRICA",
@@ -2424,8 +2401,7 @@ footer strong {
       dest_jo_desc: "Desert horizons, ancient sites, and calm hospitality.",
       dest_jo_cta: "Plan Jordan Trip →",
       out_statement: "Independent with local support — or accompanied by a representative.",
-      out_closing_desc: "Explore our East Africa partner website or send your travel dates directly for a custom proposal.",
-      out_partner_btn: "Great Times Tours & Travel",
+      out_closing_desc: "Send your travel dates directly for a tailored international proposal.",
       out_custom_btn: "Request Custom Route",
       ch_eyebrow: "PRIVATE AVIATION · CHARTER",
       ch_title: "Private Aviation & Exclusive Travel",
@@ -2484,21 +2460,19 @@ footer strong {
       lbl_notes: "Notes & Preferences",
       ph_notes: "Tell us about your interests, pace, or questions...",
       btn_wa: "Send via WhatsApp",
-      btn_email: "Send to tworoots.travel.georgia@gmail.com",
+      btn_email: "Send via Email",
       wa_opening: "Opening WhatsApp with your inquiry details...",
-      email_opening: "Opening your email client to tworoots.travel.georgia@gmail.com...",
+      email_opening: "Opening your email client...",
       cnt_eyebrow: "DIRECT CONTACT",
       cnt_title: "Connect With Us",
       cnt_sub: "Reach Two Roots Travel Georgia directly via email, WhatsApp, or phone.",
       lbl_email_short: "Email",
       lbl_phone_short: "WhatsApp / Phone",
       open_wa: "Open WhatsApp",
-      open_email: "Email tworoots.travel.georgia@gmail.com",
       eco_title: "Two Roots Travel Georgia",
       eco_desc: "Connecting local Georgian roots with international destinations, regional partners, and tailored travel logistics.",
       eco_link_1: "Chargali Legacy",
       eco_link_2: "Two Roots Natakhtari",
-      eco_link_3: "Great Times Tours & Travel",
       footer_brand: "TWO ROOTS TRAVEL GEORGIA"
     },
     ka: {
@@ -2574,8 +2548,8 @@ footer strong {
       out_p2_title: "უდაბნო და თანამედროვეობა",
       out_p2_desc: "კომფორტული მოგზაურობა დუბაისა და იორდანეში — ისტორიის, უდაბნოს ხედებისა და სიმშვიდის შერწყმა.",
       out_p3_tag: "რეგიონული პარტნიორობა",
-      out_p3_title: "Great Times Tours & Travel",
-      out_p3_desc: "აქტიური თანამშრომლობა აღმოსავლეთ აფრიკაში ადგილზე საიმედო კოორდინაციისთვის.",
+      out_p3_title: "ადგილობრივი ქსელი",
+      out_p3_desc: "აქტიური თანამშრომლობა აღმოსავლეთ აფრიკასა და ახლო აღმოსავლეთში საიმედო კოორდინაციისთვის.",
       dest_header_title: "გამორჩეული მიმართულებები",
       dest_header_sub: "აირჩიეთ მიმართულება, რათა ჩასვათ თქვენი მოგზაურობის მოთხოვნაში.",
       reg_ea: "აღმოსავლეთ აფრიკა",
@@ -2600,8 +2574,7 @@ footer strong {
       dest_jo_desc: "უდაბნოს ჰორიზონტები, უძველესი ძეგლები და მშვიდი მასპინძლობა.",
       dest_jo_cta: "იორდანეს დაგეგმვა →",
       out_statement: "დამოუკიდებლად ადგილობრივი მხარდაჭერით — ან თანმხლები წარმომადგენლით.",
-      out_closing_desc: "ეწვიეთ ჩვენი აღმოსავლეთ აფრიკის პარტნიორის საიტს ან გამოგვიგზავნეთ თარიღები ინდივიდუალური შეთავაზებისთვის.",
-      out_partner_btn: "Great Times Tours & Travel",
+      out_closing_desc: "გამოგვიგზავნეთ სასურველი თარიღები ინდივიდუალური საერთაშორისო შეთავაზებისთვის.",
       out_custom_btn: "ინდივიდუალური მარშრუტის მოთხოვნა",
       ch_eyebrow: "კერძო ავიაცია · ჩარტერი",
       ch_title: "კერძო ავიაცია და ექსკლუზიური მგზავრობა",
@@ -2660,21 +2633,19 @@ footer strong {
       lbl_notes: "შენიშვნები და სურვილები",
       ph_notes: "მოგვიყევით თქვენი ინტერესების, ტემპის ან კითხვების შესახებ...",
       btn_wa: "გაგზავნა WhatsApp-ით",
-      btn_email: "გაგზავნა tworoots.travel.georgia@gmail.com-ზე",
+      btn_email: "გაგზავნა ელფოსტით",
       wa_opening: "იხსნება WhatsApp თქვენი მოთხოვნის დეტალებით...",
-      email_opening: "იხსნება საფოსტო კლიენტი მისამართზე tworoots.travel.georgia@gmail.com...",
+      email_opening: "იხსნება საფოსტო კლიენტი...",
       cnt_eyebrow: "პირდაპირი კონტაქტი",
       cnt_title: "დაგვიკავშირდით",
       cnt_sub: "დაუკავშირდით Two Roots Travel Georgia-ს პირდაპირ ელფოსტით, WhatsApp-ით ან ტელეფონით.",
       lbl_email_short: "ელფოსტა",
       lbl_phone_short: "WhatsApp / ტელეფონი",
       open_wa: "WhatsApp-ის გახსნა",
-      open_email: "მიწერა tworoots.travel.georgia@gmail.com-ზე",
       eco_title: "Two Roots Travel Georgia",
       eco_desc: "ადგილობრივი ქართული ფესვების დაკავშირება საერთაშორისო მიმართულებებთან, რეგიონულ პარტნიორებთან და გამართულ ლოგისტიკასთან.",
       eco_link_1: "ჩარგლის მემკვიდრეობა",
       eco_link_2: "Two Roots ნატახტარი",
-      eco_link_3: "Great Times Tours & Travel",
       footer_brand: "TWO ROOTS TRAVEL GEORGIA"
     },
     ru: {
@@ -2750,8 +2721,8 @@ footer strong {
       out_p2_title: "Пустыня и современность",
       out_p2_desc: "Комфортные поездки в Дубай и Иорданию, сочетающие традиции, пустыни и сервис.",
       out_p3_tag: "РЕГИОНАЛЬНОЕ ПАРТНЁРСТВО",
-      out_p3_title: "Great Times Tours & Travel",
-      out_p3_desc: "Активное партнёрство в Восточной Африке для надёжной координации на месте.",
+      out_p3_title: "Надёжная сеть на местах",
+      out_p3_desc: "Активное сотрудничество в Восточной Африке и на Ближнем Востоке для надёжной координации.",
       dest_header_title: "Популярные направления",
       dest_header_sub: "Выберите направление, чтобы включить его в заявку на маршрут.",
       reg_ea: "ВОСТОЧНАЯ АФРИКА",
@@ -2776,8 +2747,7 @@ footer strong {
       dest_jo_desc: "Горизонты пустыни, древние памятники и спокойное гостеприимство.",
       dest_jo_cta: "Спланировать Иорданию →",
       out_statement: "Самостоятельно с местной поддержкой — или в сопровождении представителя.",
-      out_closing_desc: "Перейдите на сайт партнёра в Восточной Африке или отправьте даты для индивидуального предложения.",
-      out_partner_btn: "Great Times Tours & Travel",
+      out_closing_desc: "Отправьте желаемые даты поездки для индивидуального международного предложения.",
       out_custom_btn: "Запросить маршрут",
       ch_eyebrow: "ЧАСТНАЯ АВИАЦИЯ · ЧАРТЕР",
       ch_title: "Частная авиация и эксклюзивные поездки",
@@ -2836,21 +2806,19 @@ footer strong {
       lbl_notes: "Пожелания и примечания",
       ph_notes: "Расскажите об интересах, темпе поездки или вопросах...",
       btn_wa: "Отправить в WhatsApp",
-      btn_email: "Отправить на tworoots.travel.georgia@gmail.com",
+      btn_email: "Отправить по Email",
       wa_opening: "Открывается WhatsApp с данными вашей заявки...",
-      email_opening: "Открывается почтовый клиент для tworoots.travel.georgia@gmail.com...",
+      email_opening: "Открывается почтовый клиент...",
       cnt_eyebrow: "ПРЯМОЙ КОНТАКТ",
       cnt_title: "Свяжитесь с нами",
       cnt_sub: "Свяжитесь с Two Roots Travel Georgia напрямую по email, в WhatsApp или по телефону.",
       lbl_email_short: "Email",
       lbl_phone_short: "WhatsApp / Телефон",
       open_wa: "Открыть WhatsApp",
-      open_email: "Написать на tworoots.travel.georgia@gmail.com",
       eco_title: "Two Roots Travel Georgia",
       eco_desc: "Связываем грузинские корни с международными направлениями, партнёрами и логистикой путешествий.",
       eco_link_1: "Chargali Legacy",
       eco_link_2: "Two Roots Natakhtari",
-      eco_link_3: "Great Times Tours & Travel",
       footer_brand: "TWO ROOTS TRAVEL GEORGIA"
     },
     ar: {
@@ -2926,8 +2894,8 @@ footer strong {
       out_p2_title: "الصحراء والحداثة",
       out_p2_desc: "رحلات سلسة في دبي والأردن تجمع بين التراث والصحراء والراحة.",
       out_p3_tag: "شراكة إقليمية",
-      out_p3_title: "Great Times Tours & Travel",
-      out_p3_desc: "تعاون نشط في شرق أفريقيا لتقديم تنسيق ميداني موثوق.",
+      out_p3_title: "شبكة ميدانية موثوقة",
+      out_p3_desc: "تعاون نشط في شرق أفريقيا والشرق الأوسط لتقديم تنسيق ميداني موثوق.",
       dest_header_title: "وجهات مختارة",
       dest_header_sub: "اختر وجهة لإضافتها إلى طلب برنامجك السياحي الخاص.",
       reg_ea: "شرق أفريقيا",
@@ -2952,8 +2920,7 @@ footer strong {
       dest_jo_desc: "آفاق صحراوية ومواقع أثرية وحفاوة استقبال هادئة.",
       dest_jo_cta: "خطط لرحلة الأردن ←",
       out_statement: "رحلة مستقلة بدعم محلي — أو بمرافقة ممثل.",
-      out_closing_desc: "تصفح موقع شريكنا في شرق أفريقيا أو أرسل مواعيد سفرك مباشرة للحصول على عرض مخصص.",
-      out_partner_btn: "Great Times Tours & Travel",
+      out_closing_desc: "أرسل مواعيد سفرك مباشرة للحصول على عرض دولي مخصص.",
       out_custom_btn: "اطلب مساراً مخصصاً",
       ch_eyebrow: "الطيران الخاص · رحلات عارضة",
       ch_title: "الطيران الخاص والسفر الحصري",
@@ -3012,21 +2979,19 @@ footer strong {
       lbl_notes: "ملاحظات وتفضيلات",
       ph_notes: "أخبرنا عن اهتماماتك أو إيقاع الرحلة أو أسئلتك...",
       btn_wa: "إرسال عبر واتساب",
-      btn_email: "إرسال إلى tworoots.travel.georgia@gmail.com",
+      btn_email: "إرسال عبر البريد الإلكتروني",
       wa_opening: "جارٍ فتح واتساب مع تفاصيل استفسارك...",
-      email_opening: "جارٍ فتح البريد الإلكتروني إلى tworoots.travel.georgia@gmail.com...",
+      email_opening: "جارٍ فتح البريد الإلكتروني...",
       cnt_eyebrow: "تواصل مباشر",
       cnt_title: "تواصل معنا",
       cnt_sub: "تواصل مع Two Roots Travel Georgia مباشرة عبر البريد الإلكتروني أو واتساب أو الهاتف.",
       lbl_email_short: "البريد الإلكتروني",
       lbl_phone_short: "واتساب / الهاتف",
       open_wa: "فتح واتساب",
-      open_email: "مراسلة tworoots.travel.georgia@gmail.com",
       eco_title: "Two Roots Travel Georgia",
       eco_desc: "نربط الجذور الجورجية بالوجهات الدولية والشركاء الإقليميين ولوجستيات السفر المصممة بعناية.",
       eco_link_1: "Chargali Legacy",
       eco_link_2: "Two Roots Natakhtari",
-      eco_link_3: "Great Times Tours & Travel",
       footer_brand: "TWO ROOTS TRAVEL GEORGIA"
     }
   };
@@ -3074,7 +3039,7 @@ footer strong {
       const text = collectInquiryText();
       const subject = encodeURIComponent("Two Roots Travel Georgia — Travel Inquiry");
       const body = encodeURIComponent(text);
-      showFeedback(strings.email_opening || `Opening your email client to ${TARGET_EMAIL}...`);
+      showFeedback(strings.email_opening || "Opening your email client...");
       window.location.href = `mailto:${TARGET_EMAIL}?subject=${subject}&body=${body}`;
     });
   }
@@ -3105,4 +3070,4 @@ footer strong {
 })();
 </script>
 </body>
-          </html>
+</html>
