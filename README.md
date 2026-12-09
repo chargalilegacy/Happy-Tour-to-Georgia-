@@ -37,18 +37,13 @@ Place all image files in the **same directory** as `index.html` and keep exact f
 ```text
 .
 ├── index.html
-├── Screenshot_20261130_091925_ChatGPT.jpg
-├── Screenshot_20261209_000414_ChatGPT.jpg
-├── Screenshot_20261201_192622_Gallery.jpg
+├── README.md
+├── 4.jpg
 ├── Screenshot_20261106_164300_ChatGPT.jpg
-├── file_00000000d518820e9dc464b24bda4ee4.png
-├── file_0000000063d4821195e5cd40c747a1d5.png
-├── file_0000000014408211b33bac4432c295f6.png
+├── Screenshot_20261130_091925_ChatGPT.jpg
+├── Screenshot_20261201_192622_Gallery.jpg
 ├── Screenshot_20261204_224628_Facebook.jpg
-├── Screenshot_20261201_191014_Chrome.jpg
-├── IMG-20260624-WA0009.jpg
-├── file_00000000311482119bb9a60fa70fd6ab.png
-├── file_000000009090821195a8fd0b1d17a9ba.png
-├── file_00000000488882119be3ce6b40bf8e3e.png
-├── file_000000009eec82119b1fa3bf0834d77d.png
-└── file_00000000a33c8211894fcb81bf6c32e8.png
+├── Screenshot_20261209_000150_ChatGPT.jpg
+├── Screenshot_20261209_000347_ChatGPT.jpg
+├── Screenshot_20261209_000414_ChatGPT.jpg
+└── file_000000000f1082119dbb6fe2ac5ca8ed.png
