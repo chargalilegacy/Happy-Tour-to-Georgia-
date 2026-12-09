@@ -339,7 +339,7 @@ nav a:hover::after {
   font-size: clamp(40px, 6.2vw, 72px);
   font-weight: 600;
   line-height: 1.06;
-  margin-bottom: 18px;
+  margin-bottom: 22px;
   text-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
 }
 
@@ -354,6 +354,23 @@ nav a:hover::after {
 
 [lang="ka"] .hero h1 span {
   font-style: normal;
+}
+
+.hero-media-banner {
+  max-width: 780px;
+  margin: 0 auto 24px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1.5px solid rgba(201, 166, 107, 0.48);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.38);
+  background: var(--emerald-950);
+}
+
+.hero-media-banner img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  display: block;
 }
 
 .hero-lead {
@@ -1535,6 +1552,9 @@ footer strong {
         <span data-i18n="hero_h1_main">Two Roots Travel Georgia.</span>
         <span data-i18n="hero_h1_sub">Inbound, Outbound &amp; Private Aviation.</span>
       </h1>
+      <div class="hero-media-banner">
+        <img src="Screenshot_20261209_000414_ChatGPT.jpg" alt="Two Roots Travel Georgia Private Aviation &amp; Chauffeur Service">
+      </div>
       <p class="hero-lead" data-i18n="hero_lead">From Georgia to the world — and from the world to Georgia.</p>
       <p class="hero-desc" data-i18n="hero_p1">We create personalized travel experiences that combine individual planning, trusted local partners, and authentic impressions.</p>
       <p class="hero-desc-secondary" data-i18n="hero_p2">Discover Georgia with its culture, traditions, and warm hospitality, travel across the Middle East and Africa, or arrange private jet charter flights tailored to your schedule.</p>
