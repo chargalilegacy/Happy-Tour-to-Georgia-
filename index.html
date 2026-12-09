@@ -1242,6 +1242,12 @@ section {
   gap: 6px;
 }
 
+.form-group label {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--emerald-900);
+}
+
 .form-group.full {
   grid-column: 1 / -1;
 }
@@ -1372,6 +1378,7 @@ textarea {
 .contact-pill strong {
   font-size: 16px;
   color: #ffffff;
+  word-break: break-word;
 }
 
 .contact-quick-btns {
@@ -1628,1390 +1635,738 @@ footer strong {
         <img src="Screenshot_20261209_000414_ChatGPT.jpg" alt="Two Roots Travel Georgia Private Aviation &amp; Chauffeur Service">
       </div>
       <p class="hero-lead" data-i18n="hero_lead">From Georgia to the world — and from the world to Georgia.</p>
-      <p class="hero-desc" data-i18n="hero_p1">We create personalized travel experiences that combine individual planning, trusted local partners, and authentic impressions.</p>
-      <p class="hero-desc-secondary" data-i18n="hero_p2">Discover Georgia with its culture, traditions, and warm hospitality, travel across the Middle East and Africa, or arrange private jet charter flights tailored to your schedule.</p>
+      <p class="hero-desc" data-i18n="hero_desc">
+        Personalized inbound journeys across Georgia, carefully curated outbound travel to the Middle East and Africa, and discreet private aviation charters.
+      </p>
+      <p class="hero-desc-secondary" data-i18n="hero_desc_sec">
+        Every itinerary is built around authentic local hosting, seamless logistics, and unhurried personal service.
+      </p>
 
       <div class="hero-pillars">
         <a href="#tours" class="pillar-pill">
-          <small data-i18n="pillar1_badge">01 — INBOUND TRAVEL</small>
-          <strong data-i18n="pillar1_title">Discover Georgia</strong>
-          <span data-i18n="pillar1_sub">Caucasus Mountains, Wine, Heritage &amp; Hospitality</span>
+          <small>01 · INBOUND</small>
+          <strong>Georgia</strong>
+          <span>Mountains, heritage, wine &amp; hospitality</span>
         </a>
         <a href="#outbound" class="pillar-pill">
-          <small data-i18n="pillar2_badge">02 — OUTBOUND TRAVEL</small>
-          <strong data-i18n="pillar2_title">Travel Beyond Georgia</strong>
-          <span data-i18n="pillar2_sub">Middle East &amp; Africa Curated Journeys</span>
+          <small>02 · OUTBOUND</small>
+          <strong>Middle East &amp; Africa</strong>
+          <span>Tailored regional &amp; exotic journeys</span>
         </a>
         <a href="#charter" class="pillar-pill">
-          <small data-i18n="pillar3_badge">03 — PRIVATE AVIATION</small>
-          <strong data-i18n="pillar3_title">Private Jet Charter</strong>
-          <span data-i18n="pillar3_sub">Executive, Corporate &amp; VIP Charter Flights</span>
+          <small>03 · AVIATION</small>
+          <strong>Private Aviation</strong>
+          <span>Bespoke charter flights &amp; transfers</span>
         </a>
       </div>
 
       <div class="hero-buttons">
-        <a href="#booking" class="button" data-i18n="hero_cta">Plan Your Journey</a>
-        <a href="#charter" class="button-outline" data-i18n="hero_cta_charter">Private Jet Charter</a>
-        <a href="https://wa.me/995599426782" target="_blank" rel="noopener" class="button-whatsapp" data-i18n="hero_whatsapp">WhatsApp Direct</a>
+        <a href="#booking" class="button" data-i18n="cta_book">Plan a Journey</a>
+        <a href="mailto:tworoots.travel.georgia@gmail.com" class="button-outline">tworoots.travel.georgia@gmail.com</a>
       </div>
     </div>
   </section>
 
-  <section class="intro reveal">
-    <div class="intro-card">
-      <p class="intro-text" data-i18n="intro_text">
-        Two Roots Travel Georgia unites deep local Georgian roots with an international partner network — offering bespoke inbound experiences across Georgia, curated outbound journeys to the Middle East and Africa, and licensed private jet charter coordination.
+  <section class="intro" id="about">
+    <div class="intro-card reveal">
+      <p class="intro-text" data-i18n="intro_quote">
+        “Rooted in Georgian hospitality, connected to regional and global partners — crafting journeys with care, clarity, and discretion.”
       </p>
 
       <div class="local-team-grid">
         <div class="local-team-item">
-          <strong data-i18n="team1_t">Tailored Planning</strong>
-          <span data-i18n="team1_d">Every itinerary and flight route is built around your dates, pace, and priorities.</span>
+          <strong>Local Guides</strong>
+          <span>Storytelling, history &amp; regional insight across Georgia.</span>
         </div>
         <div class="local-team-item">
-          <strong data-i18n="team2_t">Licensed Partners</strong>
-          <span data-i18n="team2_d">Vetted local guides, hospitality hosts, and certified aviation operators.</span>
+          <strong>Trusted Drivers</strong>
+          <span>Safe mountain &amp; highway transfers with local familiarity.</span>
         </div>
         <div class="local-team-item">
-          <strong data-i18n="team3_t">VIP Ground Support</strong>
-          <span data-i18n="team3_d">Seamless coordination of private transfers, chauffeurs, and concierge care.</span>
+          <strong>Personal Hosting</strong>
+          <span>Warm Georgian welcome from arrival to departure.</span>
         </div>
         <div class="local-team-item">
-          <strong data-i18n="team4_t">24/7 Direct Access</strong>
-          <span data-i18n="team4_d">Personal communication via WhatsApp and direct desk support throughout your trip.</span>
+          <strong>Bespoke Coordination</strong>
+          <span>Flexible pacing tailored to individuals, families &amp; executives.</span>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="tours reveal" id="tours">
-    <div class="section-heading">
-      <small data-i18n="inbound_eyebrow">01 · INBOUND TOURISM</small>
-      <h2 data-i18n="inbound_title">Discover Georgia</h2>
-      <p data-i18n="inbound_sub">Authentic journeys through ancient monasteries, high Caucasus valleys, and UNESCO-listed winemaking heritage.</p>
+  <section class="tours" id="tours">
+    <div class="section-heading reveal">
+      <small>INBOUND · GEORGIA</small>
+      <h2>Discover Georgia</h2>
+      <p>Private routes shaped by high mountain valleys, literary heritage, and living traditions.</p>
     </div>
 
     <div class="tour-grid">
-      <article class="tour-card">
+      <article class="tour-card reveal">
         <div class="tour-card-media">
-          <span class="duration-pill" data-i18n="tour1_dur">Full Day · Private</span>
-          <img src="file_0000000063d4821195e5cd40c747a1d5.png" alt="Kazbegi and High Caucasus" loading="lazy">
+          <span class="duration-pill">CHARGALI · PSHAVI</span>
+          <img src="Screenshot_20261201_192622_Gallery.jpg" alt="Chargali and Vazha-Pshavela" loading="lazy">
         </div>
         <div class="tour-info">
-          <div>
-            <h3 data-i18n="tour1_title">Kazbegi &amp; High Caucasus</h3>
-            <p data-i18n="tour1_desc">Journey along the scenic Georgian Military Highway to Ananuri Fortress, Gudauri viewpoints, and Gergeti Trinity Church beneath Mount Kazbek.</p>
-          </div>
-          <a href="#booking" class="tour-link" data-tour="Kazbegi & High Caucasus" data-i18n="book_tour">Request Itinerary →</a>
+          <h3>Chargali &amp; Vazha-Pshavela</h3>
+          <p>Explore the mountain home of Vazha-Pshavela, walk peaceful highland trails, and connect with the poetic spirit of Pshavi.</p>
+          <a href="#booking" class="tour-link">Request This Route →</a>
         </div>
       </article>
 
-      <article class="tour-card">
+      <article class="tour-card reveal">
         <div class="tour-card-media">
-          <span class="duration-pill" data-i18n="tour_pshavi_dur">Nature • Culture • Authentic Experience</span>
-          <img src="Screenshot_20261106_164300_ChatGPT.jpg" alt="Pshavi Chargali The World of Vazha-Pshavela" loading="lazy">
+          <span class="duration-pill">HIGH CAUCASUS</span>
+          <img src="Screenshot_20261106_164300_ChatGPT.jpg" alt="Kazbegi and Mountain Views" loading="lazy">
         </div>
         <div class="tour-info">
-          <div>
-            <h3 data-i18n="tour_pshavi_title">Pshavi • Chargali • The World of Vazha-Pshavela</h3>
-            <p data-i18n="tour_pshavi_desc">Discover Georgia’s mountainous beauty, the breathtaking landscapes of the Caucasus, eco-tourism and Georgian culture. Explore Chargali, the birthplace of the great Georgian poet Vazha-Pshavela.</p>
-          </div>
-          <a href="#booking" class="tour-link" data-tour="Pshavi • Chargali • The World of Vazha-Pshavela" data-i18n="book_tour">Request Itinerary →</a>
+          <h3>Kazbegi &amp; Mountain Vistas</h3>
+          <p>Dramatic peaks, crisp alpine air, and unhurried routes through Georgia’s iconic northern highlands.</p>
+          <a href="#booking" class="tour-link">Request This Route →</a>
         </div>
       </article>
 
-      <article class="tour-card">
+      <article class="tour-card reveal">
         <div class="tour-card-media">
-          <span class="duration-pill" data-i18n="tour2_dur">1–2 Days · Wine &amp; Culture</span>
-          <img src="file_00000000d518820e9dc464b24bda4ee4.png" alt="Kakheti Heritage" loading="lazy">
+          <span class="duration-pill">HOSPITALITY &amp; SUPRA</span>
+          <img src="file_00000000d518820e9dc464b24bda4ee4.png" alt="Georgian Supra and Hospitality" loading="lazy">
         </div>
         <div class="tour-info">
-          <div>
-            <h3 data-i18n="tour2_title">Kakheti Royal Wine Heritage</h3>
-            <p data-i18n="tour2_desc">Explore Sighnaghi, Bodbe Monastery, and family Qvevri wine cellars with private tastings and traditional Georgian supra hospitality.</p>
-          </div>
-          <a href="#booking" class="tour-link" data-tour="Kakheti Royal Wine Heritage" data-i18n="book_tour">Request Itinerary →</a>
-        </div>
-      </article>
-
-      <article class="tour-card">
-        <div class="tour-card-media">
-          <span class="duration-pill" data-i18n="tour3_dur">Full Day · UNESCO Heritage</span>
-          <img src="Screenshot_20261204_224628_Facebook.jpg" alt="Mtskheta and Tbilisi" loading="lazy">
-        </div>
-        <div class="tour-info">
-          <div>
-            <h3 data-i18n="tour3_title">Mtskheta &amp; Old Tbilisi</h3>
-            <p data-i18n="tour3_desc">Walk through Georgia’s ancient spiritual capital at Jvari and Svetitskhoveli before discovering the sulfur bath district and old balconies of Tbilisi.</p>
-          </div>
-          <a href="#booking" class="tour-link" data-tour="Mtskheta & Old Tbilisi" data-i18n="book_tour">Request Itinerary →</a>
+          <h3>Supra &amp; Local Culture</h3>
+          <p>Authentic seasonal dishes, traditional toasts, and genuine hosting in welcoming family and village settings.</p>
+          <a href="#booking" class="tour-link">Request This Route →</a>
         </div>
       </article>
     </div>
 
-    <div class="signature-divider">
-      <span data-i18n="sig_badge">✦ SIGNATURE MULTI-DAY COLLECTIONS ✦</span>
+    <div class="signature-divider reveal">
+      <span>Signature Experiences Across Georgia</span>
     </div>
 
     <div class="tour-grid">
-      <article class="tour-card signature-card">
+      <article class="tour-card signature-card reveal">
         <div class="tour-card-media">
-          <span class="duration-pill">5 DAYS</span>
-          <img src="Screenshot_20261209_000150_ChatGPT.jpg" alt="Grand Georgia" loading="lazy">
+          <img src="file_0000000063d4821195e5cd40c747a1d5.png" alt="Horseback Riding in the Mountains" loading="lazy">
         </div>
         <div class="tour-info">
-          <div>
-            <h3 data-i18n="sig1_title">Grand Georgia Heritage (5 Days)</h3>
-            <p data-i18n="sig1_desc">A complete private introduction to Georgia combining Tbilisi, Mtskheta, Kakheti wine estates, and the dramatic peaks of Kazbegi.</p>
-            <ul class="sig-highlights">
-              <li data-i18n="sig1_h1">Private SUV/Mercedes V-Class &amp; bilingual guide</li>
-              <li data-i18n="sig1_h2">Boutique heritage hotels &amp; vineyard tastings</li>
-              <li data-i18n="sig1_h3">VIP airport meet &amp; assist in Tbilisi</li>
-            </ul>
-          </div>
-          <a href="#booking" class="tour-link" data-tour="Grand Georgia Heritage (5 Days)" data-i18n="book_sig">Inquire Signature Program →</a>
+          <h3>Mountain Horseback Rides</h3>
+          <p>Private rides across meadows and mountain paths adapted to your comfort and experience.</p>
+          <ul class="sig-highlights">
+            <li>Experienced local handlers</li>
+            <li>Scenic highland trails</li>
+          </ul>
+          <a href="#booking" class="tour-link">Inquire →</a>
         </div>
       </article>
 
-      <article class="tour-card signature-card">
+      <article class="tour-card signature-card reveal">
         <div class="tour-card-media">
-          <span class="duration-pill">7 DAYS</span>
-          <img src="file_00000000f4cc8211af25f80d98f37638.png" alt="Svaneti and Black Sea" loading="lazy">
+          <img src="file_0000000014408211b33bac4432c295f6.png" alt="River Rafting in Gorge" loading="lazy">
         </div>
         <div class="tour-info">
-          <div>
-            <h3 data-i18n="sig2_title">Svaneti &amp; Black Sea Expedition (7 Days)</h3>
-            <p data-i18n="sig2_desc">From medieval stone towers in Mestia and Ushguli to subtropical coastal retreats in Batumi and Adjara.</p>
-            <ul class="sig-highlights">
-              <li data-i18n="sig2_h1">UNESCO Upper Svaneti &amp; 4x4 glacier routes</li>
-              <li data-i18n="sig2_h2">Kutaisi canyons &amp; Batumi seaside boulevard</li>
-              <li data-i18n="sig2_h3">Optional domestic charter helicopter transfer</li>
-            </ul>
-          </div>
-          <a href="#booking" class="tour-link" data-tour="Svaneti & Black Sea Expedition (7 Days)" data-i18n="book_sig">Inquire Signature Program →</a>
+          <h3>River &amp; Gorge Adventures</h3>
+          <p>Guided river outings and valley exploration with safety-first local coordination.</p>
+          <ul class="sig-highlights">
+            <li>Certified local guidance</li>
+            <li>Full safety equipment</li>
+          </ul>
+          <a href="#booking" class="tour-link">Inquire →</a>
         </div>
       </article>
 
-      <article class="tour-card signature-card">
+      <article class="tour-card signature-card reveal">
         <div class="tour-card-media">
-          <span class="duration-pill">BESPOKE</span>
-          <img src="file_0000000078d48211abdd1b3c45919af6.png" alt="Executive Discovery" loading="lazy">
+          <img src="Screenshot_20261204_224628_Facebook.jpg" alt="Mountain Roads and Connections" loading="lazy">
         </div>
         <div class="tour-info">
-          <div>
-            <h3 data-i18n="sig3_title">Executive &amp; Investment Discovery</h3>
-            <p data-i18n="sig3_desc">Bespoke hospitality and site-visit logistics for business leaders, family offices, and delegations exploring Georgia.</p>
-            <ul class="sig-highlights">
-              <li data-i18n="sig3_h1">Discreet chauffeur &amp; executive schedule management</li>
-              <li data-i18n="sig3_h2">Private dining &amp; cultural immersion</li>
-              <li data-i18n="sig3_h3">Direct Two Roots Ecosystem coordination</li>
-            </ul>
-          </div>
-          <a href="#booking" class="tour-link" data-tour="Executive & Investment Discovery" data-i18n="book_sig">Inquire Signature Program →</a>
+          <h3>Custom Multi-Day Routes</h3>
+          <p>Bespoke combinations of culture, nature, and regional stops planned around your schedule.</p>
+          <ul class="sig-highlights">
+            <li>Flexible daily rhythm</li>
+            <li>Direct support via WhatsApp &amp; email</li>
+          </ul>
+          <a href="#booking" class="tour-link">Inquire →</a>
         </div>
       </article>
     </div>
   </section>
 
-  <section class="outbound-section reveal" id="outbound">
-    <div class="section-heading">
-      <small data-i18n="outbound_eyebrow">02 · OUTBOUND TOURISM</small>
-      <h2 data-i18n="outbound_title">Travel Beyond Georgia</h2>
-      <p data-i18n="outbound_sub">Curated international journeys across the Middle East and Africa — designed with trusted regional partners and end-to-end support.</p>
+  <section class="outbound-section" id="outbound">
+    <div class="section-heading reveal">
+      <small>OUTBOUND · INTERNATIONAL</small>
+      <h2>Middle East &amp; Exotic Africa</h2>
+      <p>Personally planned itineraries with trusted local partners or optional accompanying representation.</p>
     </div>
 
     <div class="outbound-pillars">
-      <div class="outbound-pillar-card">
+      <div class="outbound-pillar-card reveal">
         <div class="outbound-pillar-media">
-          <img src="file_0000000029c08211a896d6181f64331f.png" alt="Bespoke Holidays and Resorts" loading="lazy">
+          <img src="IMG-20260624-WA0009.jpg" alt="East Africa Safari" loading="lazy">
         </div>
         <div class="outbound-pillar-body">
           <div>
-            <span class="outbound-pillar-badge" data-i18n="out_p1_b">LEISURE &amp; LUXURY</span>
-            <h3 data-i18n="out_p1_t">Bespoke Holidays &amp; Resorts</h3>
-            <p data-i18n="out_p1_d">Handpicked beachfront resorts, desert retreats, and private cultural tours tailored for families, couples, and private groups.</p>
+            <span class="outbound-pillar-badge">EXOTIC AFRICA</span>
+            <h3>Safari &amp; Nature</h3>
+            <p>Curated routes in Kenya, Uganda, Tanzania, and Egypt with vetted regional operators.</p>
           </div>
         </div>
       </div>
 
-      <div class="outbound-pillar-card">
+      <div class="outbound-pillar-card reveal">
         <div class="outbound-pillar-media">
-          <img src="file_00000000c0d08211a300edb13079f07a.png" alt="East African Wildlife and Coast" loading="lazy">
+          <img src="file_000000009eec82119b1fa3bf0834d77d.png" alt="Dubai and Middle East" loading="lazy">
         </div>
         <div class="outbound-pillar-body">
           <div>
-            <span class="outbound-pillar-badge" data-i18n="out_p2_b">SAFARI &amp; EXPEDITIONS</span>
-            <h3 data-i18n="out_p2_t">East African Wildlife &amp; Coast</h3>
-            <p data-i18n="out_p2_d">Private safari lodges in Kenya and Tanzania paired with Indian Ocean island escapes in Zanzibar and Mombasa.</p>
+            <span class="outbound-pillar-badge">MIDDLE EAST</span>
+            <h3>Desert &amp; Modernity</h3>
+            <p>Seamless travel across Dubai and Jordan blending heritage, desert landscapes, and comfort.</p>
           </div>
         </div>
       </div>
 
-      <div class="outbound-pillar-card">
+      <div class="outbound-pillar-card reveal">
         <div class="outbound-pillar-media">
-          <img src="file_00000000f1a08211803ee8b1c248bcfe.png" alt="Business and MICE Executive Travel" loading="lazy">
+          <img src="Screenshot_20261201_191014_Chrome.jpg" alt="Great Times Tours and Travel Partner" loading="lazy">
         </div>
         <div class="outbound-pillar-body">
           <div>
-            <span class="outbound-pillar-badge" data-i18n="out_p3_b">BUSINESS &amp; MICE</span>
-            <h3 data-i18n="out_p3_t">Executive &amp; Corporate Travel</h3>
-            <p data-i18n="out_p3_d">Seamless flight, hotel, VIP fast-track, and ground logistics for delegations traveling between Georgia, the Gulf, and Africa.</p>
+            <span class="outbound-pillar-badge">REGIONAL PARTNERSHIP</span>
+            <h3>Great Times Tours &amp; Travel</h3>
+            <p>Active collaboration in East Africa to deliver dependable on-ground coordination.</p>
           </div>
         </div>
       </div>
     </div>
 
-    <div class="destinations-header">
-      <h3 data-i18n="dest_header">Featured International Destinations</h3>
-      <p data-i18n="dest_sub">Direct regional expertise connecting Tbilisi with iconic hubs across the Middle East and Africa.</p>
+    <div class="destinations-header reveal">
+      <h3>Featured Destinations</h3>
+      <p>Select a destination to include it in your personal itinerary request.</p>
     </div>
 
     <div class="destinations-grid">
-      <article class="destination-card">
+      <article class="destination-card reveal">
         <div class="destination-media">
-          <span class="region-tag" data-i18n="reg_me">MIDDLE EAST</span>
-          <img src="file_00000000e4b482119c3bd53e837c4a6c.png" alt="Dubai and Abu Dhabi UAE" loading="lazy">
+          <span class="region-tag">EAST AFRICA</span>
+          <img src="IMG-20260624-WA0009.jpg" alt="Kenya" loading="lazy">
         </div>
         <div class="destination-body">
-          <div>
-            <h4 data-i18n="dest1_t">Dubai &amp; Abu Dhabi, UAE</h4>
-            <p data-i18n="dest1_d">Five-star urban luxury, private desert safaris, yacht charters, and executive business travel coordination.</p>
-          </div>
-          <a href="#booking" class="tour-link" data-tour="Outbound: Dubai & Abu Dhabi, UAE" data-i18n="book_dest">Plan Trip →</a>
+          <h4>Kenya</h4>
+          <p>Wildlife reserves, savannahs, and tailored East African itineraries.</p>
+          <a href="#booking" class="tour-link" data-preset="Kenya">Plan Kenya Trip →</a>
         </div>
       </article>
 
-      <article class="destination-card">
+      <article class="destination-card reveal">
         <div class="destination-media">
-          <span class="region-tag" data-i18n="reg_af">EAST AFRICA</span>
-          <img src="file_0000000077b482118434acc202ad1e5d.png" alt="Kenya — Maasai Mara &amp; Nairobi" loading="lazy">
+          <span class="region-tag">EAST AFRICA</span>
+          <img src="file_00000000311482119bb9a60fa70fd6ab.png" alt="Uganda" loading="lazy">
         </div>
         <div class="destination-body">
-          <div>
-            <h4 data-i18n="dest2_t">Kenya — Maasai Mara &amp; Nairobi</h4>
-            <p data-i18n="dest2_d">Private fly-in safaris, luxury tented camps, Great Migration expeditions, and Diani Beach extensions.</p>
-          </div>
-          <a href="#booking" class="tour-link" data-tour="Outbound: Kenya — Maasai Mara & Nairobi" data-i18n="book_dest">Plan Trip →</a>
+          <h4>Uganda</h4>
+          <p>Lakes, lush landscapes, and distinctive adventure routes.</p>
+          <a href="#booking" class="tour-link" data-preset="Uganda">Plan Uganda Trip →</a>
         </div>
       </article>
 
-      <article class="destination-card">
+      <article class="destination-card reveal">
         <div class="destination-media">
-          <span class="region-tag" data-i18n="reg_me_af">MIDDLE EAST &amp; AFRICA</span>
-          <img src="file_00000000467c82118e74b4ad25751c59.png" alt="Egypt, Qatar & Zanzibar" loading="lazy">
+          <span class="region-tag">EAST AFRICA</span>
+          <img src="file_000000009090821195a8fd0b1d17a9ba.png" alt="Tanzania" loading="lazy">
         </div>
         <div class="destination-body">
-          <div>
-            <h4 data-i18n="dest3_t">Egypt, Qatar &amp; Zanzibar</h4>
-            <p data-i18n="dest3_d">Private Nile &amp; Cairo heritage journeys, Doha cultural stopovers, and turquoise Indian Ocean island retreats.</p>
-          </div>
-          <a href="#booking" class="tour-link" data-tour="Outbound: Egypt, Qatar & Zanzibar" data-i18n="book_dest">Plan Trip →</a>
+          <h4>Tanzania</h4>
+          <p>Iconic wildlife plains and coastal escapes.</p>
+          <a href="#booking" class="tour-link" data-preset="Tanzania">Plan Tanzania Trip →</a>
+        </div>
+      </article>
+
+      <article class="destination-card reveal">
+        <div class="destination-media">
+          <span class="region-tag">NORTH AFRICA</span>
+          <img src="file_00000000488882119be3ce6b40bf8e3e.png" alt="Egypt" loading="lazy">
+        </div>
+        <div class="destination-body">
+          <h4>Egypt</h4>
+          <p>Historic landmarks, Nile heritage, and Red Sea relaxation.</p>
+          <a href="#booking" class="tour-link" data-preset="Egypt">Plan Egypt Trip →</a>
+        </div>
+      </article>
+
+      <article class="destination-card reveal">
+        <div class="destination-media">
+          <span class="region-tag">MIDDLE EAST</span>
+          <img src="file_000000009eec82119b1fa3bf0834d77d.png" alt="Dubai" loading="lazy">
+        </div>
+        <div class="destination-body">
+          <h4>Dubai</h4>
+          <p>Contemporary architecture, desert experiences, and smooth transfers.</p>
+          <a href="#booking" class="tour-link" data-preset="Dubai">Plan Dubai Trip →</a>
+        </div>
+      </article>
+
+      <article class="destination-card reveal">
+        <div class="destination-media">
+          <span class="region-tag">MIDDLE EAST</span>
+          <img src="file_00000000a33c8211894fcb81bf6c32e8.png" alt="Jordan" loading="lazy">
+        </div>
+        <div class="destination-body">
+          <h4>Jordan</h4>
+          <p>Desert horizons, ancient sites, and calm hospitality.</p>
+          <a href="#booking" class="tour-link" data-preset="Jordan">Plan Jordan Trip →</a>
         </div>
       </article>
     </div>
 
-    <div class="outbound-closing">
-      <div class="brand-statement" data-i18n="out_statement">From Georgia to the world — and from the world to Georgia.</div>
-      <p data-i18n="out_closing_p">Whether you are departing Tbilisi for an international retreat or welcoming guests from abroad, Two Roots Travel Georgia manages every detail with precision.</p>
-      <a href="#booking" class="button" data-i18n="out_cta">Request Custom Route</a>
+    <div class="outbound-closing reveal">
+      <div class="brand-statement">Independent with local support — or accompanied by a representative.</div>
+      <p>Explore our East Africa partner website or send your travel dates directly for a custom proposal.</p>
+      <div class="hero-buttons">
+        <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener" class="button">Great Times Tours &amp; Travel</a>
+        <a href="#booking" class="button-outline">Request Custom Route</a>
+      </div>
     </div>
   </section>
 
-  <section class="charter-section reveal" id="charter">
-    <div class="section-heading">
-      <small data-i18n="charter_eyebrow">03 · PRIVATE JET CHARTER &amp; EXECUTIVE AVIATION</small>
-      <h2 data-i18n="charter_title">Private Jet Charter &amp; Executive Aviation</h2>
-      <p data-i18n="charter_lead">Your destination. Your time. Your private flight.</p>
+  <section class="charter-section" id="charter">
+    <div class="section-heading reveal">
+      <small>PRIVATE AVIATION · CHARTER</small>
+      <h2>Private Aviation &amp; Exclusive Travel</h2>
+      <p>Discreet flight coordination and seamless ground-to-air journeys.</p>
     </div>
 
-    <div class="charter-hero-photo">
-      <img src="file_000000001e6c821185f5e20e6c84b855.png" alt="Private Jet Charter and Executive Chauffeur" loading="lazy">
+    <div class="charter-hero-photo reveal">
+      <img src="Screenshot_20261209_000414_ChatGPT.jpg" alt="Private Jet and Chauffeur Transfer" loading="lazy">
     </div>
 
-    <div class="charter-intro-box">
-      <p data-i18n="charter_p1">Two Roots Travel Georgia expands its travel services and offers private jet charter coordination for business travelers, tourists, private individuals, and corporate groups.</p>
-      <p data-i18n="charter_p2">We work with professional aviation companies and licensed charter operators to source a suitable aircraft, select an optimal route, and coordinate each flight around your specific request.</p>
-      <p data-i18n="charter_p3">Our goal is to combine private aviation capabilities with personalized service, an international partner network, and end-to-end journey coordination.</p>
+    <div class="charter-intro-box reveal">
+      <p>
+        We coordinate private aviation requests and point-to-point itineraries for clients valuing time, privacy, and direct routing between Georgia, the Middle East, and Africa.
+      </p>
     </div>
 
     <div class="charter-services-grid">
-      <div class="charter-card">
+      <div class="charter-card reveal">
+        <div class="charter-card-media">
+          <img src="Screenshot_20261209_000414_ChatGPT.jpg" alt="Bespoke Charter Routing" loading="lazy">
+        </div>
         <div class="charter-card-body">
           <span class="charter-num">01</span>
-          <h3 data-i18n="charter_s1_t">Business &amp; Executive Flights</h3>
-          <p data-i18n="charter_s1_d">Private flight coordination for business leaders, investors, executives, and official delegations.</p>
+          <h3>Charter Coordination</h3>
+          <p>Tailored aircraft options based on passenger count, luggage, and schedule flexibility.</p>
         </div>
       </div>
 
-      <div class="charter-card">
+      <div class="charter-card reveal">
         <div class="charter-card-media">
-          <img src="file_000000000f1082119dbb6fe2ac5ca8ed.png" alt="Individual & Tourist Charters" loading="lazy">
+          <img src="Screenshot_20261204_224628_Facebook.jpg" alt="Ground Transfers" loading="lazy">
         </div>
         <div class="charter-card-body">
           <span class="charter-num">02</span>
-          <h3 data-i18n="charter_s2_t">Individual &amp; Tourist Charters</h3>
-          <p data-i18n="charter_s2_d">Private air travel arrangements for individual travelers, families, and leisure groups.</p>
+          <h3>Tarmac &amp; Ground Transfers</h3>
+          <p>Synchronized arrival and departure transfers connecting flights with private vehicles and stays.</p>
         </div>
       </div>
 
-      <div class="charter-card">
+      <div class="charter-card reveal">
+        <div class="charter-card-media">
+          <img src="Screenshot_20261106_164300_ChatGPT.jpg" alt="Multi-Stop Journeys" loading="lazy">
+        </div>
         <div class="charter-card-body">
           <span class="charter-num">03</span>
-          <h3 data-i18n="charter_s3_t">Corporate Charters</h3>
-          <p data-i18n="charter_s3_d">Air transport coordination for companies, teams, project groups, and international delegations.</p>
-        </div>
-      </div>
-
-      <div class="charter-card">
-        <div class="charter-card-body">
-          <span class="charter-num">04</span>
-          <h3 data-i18n="charter_s4_t">International Private Flights</h3>
-          <p data-i18n="charter_s4_d">Charter routing connecting Georgia, Europe, the Middle East, Africa, and other international destinations.</p>
-        </div>
-      </div>
-
-      <div class="charter-card">
-        <div class="charter-card-body">
-          <span class="charter-num">05</span>
-          <h3 data-i18n="charter_s5_t">VIP &amp; Personalized Travel</h3>
-          <p data-i18n="charter_s5_d">Coordination of private aviation, premium vehicles, chauffeur service, and ground transfers for a unified travel experience.</p>
+          <h3>Multi-Stop Itineraries</h3>
+          <p>Combined air and land programs across Georgia, Dubai, Jordan, and East Africa.</p>
         </div>
       </div>
     </div>
 
     <div class="charter-how-grid">
-      <div class="charter-panel">
-        <h3 data-i18n="charter_how_title">How Does Our Service Work?</h3>
-        <p data-i18n="charter_how_p1">Two Roots Travel Georgia receives your inquiry, processes flight details, and works with licensed aviation operators to source aircraft, compare options, and coordinate the charter flight.</p>
-        <p data-i18n="charter_how_p2">Each proposal is tailored based on the route, passenger count, travel date, aircraft category, and individual preferences.</p>
-        <p data-i18n="charter_how_p3">Flights are operated by an appropriately licensed and certified air carrier.</p>
+      <div class="charter-panel reveal">
+        <h3>How Flight Requests Work</h3>
+        <p>Share your route, preferred dates, and passenger details. We review operational feasibility and connect you with vetted aviation and ground options.</p>
+        <ul class="charter-req-list">
+          <li>Departure &amp; arrival cities</li>
+          <li>Preferred travel dates &amp; time window</li>
+          <li>Number of passengers &amp; baggage notes</li>
+        </ul>
       </div>
 
-      <div class="charter-panel">
-        <h3 data-i18n="charter_req_title">Request a Tailored Quote</h3>
-        <p data-i18n="charter_req_sub">To arrange a private flight, please share the following details:</p>
-        <ul class="charter-req-list">
-          <li data-i18n="charter_req_1">Departure city or airport;</li>
-          <li data-i18n="charter_req_2">Destination city or airport;</li>
-          <li data-i18n="charter_req_3">Preferred departure date;</li>
-          <li data-i18n="charter_req_4">Number of passengers;</li>
-          <li data-i18n="charter_req_5">Luggage volume;</li>
-          <li data-i18n="charter_req_6">Additional requests.</li>
-        </ul>
-        <p data-i18n="charter_req_foot">We review your request, source suitable aviation options, and present tailored terms.</p>
+      <div class="charter-panel reveal">
+        <h3>Direct Aviation Desk</h3>
+        <p>For direct flight and itinerary inquiries, reach out via email or WhatsApp:</p>
+        <p><strong>Email:</strong> tworoots.travel.georgia@gmail.com</p>
+        <p><strong>WhatsApp / Phone:</strong> +995 599 42 67 82</p>
       </div>
     </div>
 
-    <div class="charter-cta-wrap">
-      <a href="#booking" class="button" id="selectCharterBtn" data-i18n="charter_cta">Request a Quote</a>
+    <div class="charter-cta-wrap reveal">
+      <a href="#booking" class="button" data-preset="Private Aviation Charter">Request Charter Inquiry</a>
       <div class="charter-taglines">
-        <p data-i18n="charter_tagline_1">Your journey. Our partners. International possibilities.</p>
-        <p data-i18n="charter_tagline_2">From Georgia to the world — and from the world to Georgia.</p>
+        <p>Two Roots. One Journey.</p>
       </div>
     </div>
   </section>
 
-  <section class="about-section reveal" id="about">
-    <div class="section-heading">
-      <small data-i18n="about_eyebrow">OUR PHILOSOPHY</small>
-      <h2 data-i18n="about_title">Why Two Roots Travel Georgia</h2>
-      <p data-i18n="about_sub">Grounded in Georgian hospitality and connected to global aviation and travel standards.</p>
+  <section class="about-section">
+    <div class="section-heading reveal">
+      <small>OUR STANDARD</small>
+      <h2>How We Work</h2>
+      <p>Clarity, personal attention, and dependable local coordination at every stage.</p>
     </div>
 
     <div class="about-values-grid">
-      <div class="about-value-card">
-        <h3 data-i18n="val1_t">Authentic Local Roots</h3>
-        <p data-i18n="val1_d">Direct access to Georgia’s finest boutique stays, private winemakers, cultural historians, and regional hosts.</p>
+      <div class="about-value-card reveal">
+        <h3>Personal Planning</h3>
+        <p>No cookie-cutter templates — each trip is shaped around your pace, interests, and group needs.</p>
       </div>
-      <div class="about-value-card">
-        <h3 data-i18n="val2_t">International Network</h3>
-        <p data-i18n="val2_d">Trusted partnerships across the Middle East, Africa, and Europe for seamless outbound travel and private charter flights.</p>
+      <div class="about-value-card reveal">
+        <h3>Trusted Ground Network</h3>
+        <p>Working directly with local hosts, drivers, and regional partners we know and trust.</p>
       </div>
-      <div class="about-value-card">
-        <h3 data-i18n="val3_t">Single-Point Coordination</h3>
-        <p data-i18n="val3_d">One dedicated team managing air charter, ground chauffeurs, hotels, and custom itineraries from first inquiry to arrival.</p>
+      <div class="about-value-card reveal">
+        <h3>Direct Communication</h3>
+        <p>Fast, transparent replies via WhatsApp and email without unnecessary layers.</p>
       </div>
     </div>
   </section>
 
-  <section class="booking reveal" id="booking">
-    <div class="section-heading">
-      <small data-i18n="book_eyebrow">PERSONAL CONCIERGE DESK</small>
-      <h2 data-i18n="book_title">Plan Your Journey or Private Flight</h2>
-      <p data-i18n="book_sub">Share your travel or charter flight details below. Our team responds promptly via WhatsApp or Email.</p>
+  <section class="booking" id="booking">
+    <div class="section-heading reveal">
+      <small>INQUIRY &amp; BOOKING</small>
+      <h2>Plan Your Journey</h2>
+      <p>Fill out the form below and send your inquiry directly via WhatsApp or email.</p>
     </div>
 
     <div class="booking-wrapper">
-      <form class="booking-form" id="bookingForm">
+      <form class="booking-form reveal" id="bookingForm" onsubmit="return false;">
         <div class="form-group">
-          <input type="text" id="fullName" required placeholder="Full Name" data-i18n-placeholder="ph_name">
+          <label for="f_name">Full Name</label>
+          <input id="f_name" type="text" placeholder="Your name">
         </div>
 
         <div class="form-group">
-          <input type="text" id="contactInfo" required placeholder="WhatsApp / Phone or Email" data-i18n-placeholder="ph_contact">
+          <label for="f_contact">Your Phone or Email</label>
+          <input id="f_contact" type="text" placeholder="+995 ... or name@example.com">
         </div>
 
         <div class="form-group">
-          <select id="serviceType">
-            <option value="Inbound: Discover Georgia" data-i18n="opt_inbound">Inbound — Discover Georgia</option>
-            <option value="Outbound: Travel Beyond Georgia" data-i18n="opt_outbound">Outbound — Middle East &amp; Africa</option>
-            <option value="Private Jet Charter & Executive Aviation" data-i18n="opt_charter">Private Jet Charter &amp; Executive Aviation</option>
-            <option value="VIP Ground & Concierge Services" data-i18n="opt_vip">VIP &amp; Personalized Travel</option>
+          <label for="f_direction">Direction / Destination</label>
+          <select id="f_direction">
+            <option value="">Select direction</option>
+            <option value="Georgia — Inbound">Georgia — Inbound</option>
+            <option value="Middle East & Africa — Outbound">Middle East &amp; Africa — Outbound</option>
+            <option value="Kenya">Kenya</option>
+            <option value="Uganda">Uganda</option>
+            <option value="Tanzania">Tanzania</option>
+            <option value="Egypt">Egypt</option>
+            <option value="Dubai">Dubai</option>
+            <option value="Jordan">Jordan</option>
+            <option value="Private Aviation Charter">Private Aviation Charter</option>
           </select>
         </div>
 
         <div class="form-group">
-          <input type="date" id="travelDate">
+          <label for="f_dates">Travel Dates</label>
+          <input id="f_dates" type="text" placeholder="e.g. Flexible or specific dates">
         </div>
 
         <div class="charter-fields" id="charterFields">
           <div class="form-group">
-            <input type="text" id="departureAirport" placeholder="Departure City or Airport (e.g., Tbilisi TBS)" data-i18n-placeholder="ph_dep_airport">
+            <label for="f_route">Flight Route (From – To)</label>
+            <input id="f_route" type="text" placeholder="e.g. Tbilisi – Dubai">
           </div>
           <div class="form-group">
-            <input type="text" id="arrivalAirport" placeholder="Destination City or Airport (e.g., Dubai DXB)" data-i18n-placeholder="ph_arr_airport">
-          </div>
-          <div class="form-group">
-            <input type="number" id="passengersCount" min="1" placeholder="Number of Passengers" data-i18n-placeholder="ph_passengers">
-          </div>
-          <div class="form-group">
-            <input type="text" id="luggageVolume" placeholder="Luggage Volume / Pieces" data-i18n-placeholder="ph_luggage">
+            <label for="f_pax">Passengers</label>
+            <input id="f_pax" type="text" placeholder="e.g. 4 passengers">
           </div>
         </div>
 
         <div class="form-group full">
-          <textarea id="travelNotes" placeholder="Tell us about your preferred destinations, route, aircraft class, or special requests..." data-i18n-placeholder="ph_notes"></textarea>
+          <label for="f_notes">Notes &amp; Preferences</label>
+          <textarea id="f_notes" placeholder="Tell us about your interests, pace, or questions..."></textarea>
         </div>
+
+        <div class="form-feedback" id="formFeedback" role="status"></div>
 
         <div class="form-actions">
-          <button type="submit" class="button" data-i18n="btn_whatsapp_send">Send via WhatsApp</button>
-          <button type="button" class="button-email" id="sendEmailBtn" data-i18n="btn_email_send">Send via Email</button>
+          <button type="button" class="button-whatsapp" id="btnWhatsapp">Send via WhatsApp</button>
+          <button type="button" class="button-email" id="btnEmail">Send to tworoots.travel.georgia@gmail.com</button>
         </div>
-
-        <div class="form-feedback" id="formFeedback"></div>
       </form>
     </div>
   </section>
 
-  <section class="contact reveal" id="contact">
-    <div class="section-heading">
-      <small data-i18n="cont_eyebrow">DIRECT COMMUNICATION</small>
-      <h2 data-i18n="cont_title">Get in Touch</h2>
-      <p data-i18n="cont_sub">Available for private travel inquiries, corporate delegations, and charter flight requests.</p>
+  <section class="contact" id="contact">
+    <div class="section-heading reveal">
+      <small>DIRECT CONTACT</small>
+      <h2>Connect With Us</h2>
+      <p>Reach Two Roots Travel Georgia directly via email, WhatsApp, or phone.</p>
     </div>
 
-    <div class="contact-cards">
+    <div class="contact-cards reveal">
+      <a href="mailto:tworoots.travel.georgia@gmail.com" class="contact-pill">
+        <span>Email</span>
+        <strong>tworoots.travel.georgia@gmail.com</strong>
+      </a>
       <a href="https://wa.me/995599426782" target="_blank" rel="noopener" class="contact-pill">
-        <span>WhatsApp / Tel:</span>
-        <strong>+995599426782</strong>
+        <span>WhatsApp / Phone</span>
+        <strong>+995 599 42 67 82</strong>
       </a>
-
-      <a href="mailto:tworootstravel@gmail.com" class="contact-pill">
-        <span>Email:</span>
-        <strong>tworootstravel@gmail.com</strong>
-      </a>
-
-      <div class="contact-pill">
-        <span data-i18n="cont_loc_lbl">Base:</span>
-        <strong data-i18n="cont_loc_val">Tbilisi · Mtskheta, Georgia</strong>
-      </div>
     </div>
 
-    <div class="contact-quick-btns">
-      <a href="https://wa.me/995599426782" target="_blank" rel="noopener" class="button-whatsapp" data-i18n="hero_whatsapp">WhatsApp Direct</a>
-      <a href="mailto:tworootstravel@gmail.com" class="button-email" data-i18n="btn_email_direct">Email Desk</a>
+    <div class="contact-quick-btns reveal">
+      <a href="https://wa.me/995599426782" target="_blank" rel="noopener" class="button-whatsapp">Open WhatsApp</a>
+      <a href="mailto:tworoots.travel.georgia@gmail.com?subject=Two%20Roots%20Travel%20Georgia%20Inquiry" class="button-email">Email tworoots.travel.georgia@gmail.com</a>
     </div>
   </section>
 
-  <section class="ecosystem reveal" id="ecosystem">
-    <div class="section-heading">
-      <small data-i18n="eco_eyebrow">TWO ROOTS ECOSYSTEM</small>
-      <h2 data-i18n="eco_title">Connected Hospitality, Heritage &amp; Initiatives</h2>
-      <p data-i18n="eco_sub">Unified brand identity across Two Roots projects and initiatives.</p>
-    </div>
-
-    <div class="ecosystem-hub-card">
-      <img src="Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots Brand Emblem" class="ecosystem-logo-img">
-      <h3 data-i18n="eco_hub_title">Two Roots Brand Ecosystem</h3>
-      <p data-i18n="eco_hub_desc">A single brand symbol uniting regional hospitality, cultural heritage, and international travel initiatives.</p>
-    </div>
-
-    <div class="ecosystem-links">
-      <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener" data-i18n="eco_link1">TWO ROOTS NATAKHTARI</a>
-      <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener" data-i18n="eco_link2">CHARGALI LEGACY</a>
-      <a href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener" data-i18n="eco_link3">TRAVEL TWO ROOTS GEORGIA</a>
+  <section class="ecosystem">
+    <div class="ecosystem-hub-card reveal">
+      <img src="Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots Ecosystem Logo" class="ecosystem-logo-img">
+      <h3>Two Roots Travel Georgia</h3>
+      <p>Connecting local Georgian roots with international destinations, regional partners, and tailored travel logistics.</p>
+      <div class="ecosystem-links">
+        <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener">Chargali Legacy</a>
+        <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener">Two Roots Natakhtari</a>
+        <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener">Great Times Tours &amp; Travel</a>
+      </div>
     </div>
   </section>
 
 </main>
 
 <footer>
-  <p><strong>TWO ROOTS TRAVEL GEORGIA</strong> — <span data-i18n="footer_tag">From Georgia to the world — and from the world to Georgia.</span></p>
-  <p data-i18n="footer_copy">© 2026 Two Roots Travel Georgia. All rights reserved.</p>
+  <strong>TWO ROOTS TRAVEL GEORGIA</strong> · tworoots.travel.georgia@gmail.com · +995 599 42 67 82
 </footer>
 
 <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
 
 <script>
-const translations = {
-  en: {
-    nav_home: "Home",
-    nav_tours: "Discover Georgia",
-    nav_outbound: "Travel Beyond",
-    nav_charter: "Private Aviation",
-    nav_about: "About",
-    nav_contact: "Contact",
-    brand_eco: "ONE ECOSYSTEM",
-    hero_eyebrow: "One Brand · Three Strategic Directions",
-    hero_h1_main: "Two Roots Travel Georgia.",
-    hero_h1_sub: "Inbound, Outbound & Private Aviation.",
-    hero_lead: "From Georgia to the world — and from the world to Georgia.",
-    hero_p1: "We create personalized travel experiences that combine individual planning, trusted local partners, and authentic impressions.",
-    hero_p2: "Discover Georgia with its culture, traditions, and warm hospitality, travel across the Middle East and Africa, or arrange private jet charter flights tailored to your schedule.",
-    pillar1_badge: "01 — INBOUND TRAVEL",
-    pillar1_title: "Discover Georgia",
-    pillar1_sub: "Caucasus Mountains, Wine, Heritage & Hospitality",
-    pillar2_badge: "02 — OUTBOUND TRAVEL",
-    pillar2_title: "Travel Beyond Georgia",
-    pillar2_sub: "Middle East & Africa Curated Journeys",
-    pillar3_badge: "03 — PRIVATE AVIATION",
-    pillar3_title: "Private Jet Charter",
-    pillar3_sub: "Executive, Corporate & VIP Charter Flights",
-    hero_cta: "Plan Your Journey",
-    hero_cta_charter: "Private Jet Charter",
-    hero_whatsapp: "WhatsApp Direct",
-    intro_text: "Two Roots Travel Georgia unites deep local Georgian roots with an international partner network — offering bespoke inbound experiences across Georgia, curated outbound journeys to the Middle East and Africa, and licensed private jet charter coordination.",
-    team1_t: "Tailored Planning",
-    team1_d: "Every itinerary and flight route is built around your dates, pace, and priorities.",
-    team2_t: "Licensed Partners",
-    team2_d: "Vetted local guides, hospitality hosts, and certified aviation operators.",
-    team3_t: "VIP Ground Support",
-    team3_d: "Seamless coordination of private transfers, chauffeurs, and concierge care.",
-    team4_t: "24/7 Direct Access",
-    team4_d: "Personal communication via WhatsApp and direct desk support throughout your trip.",
-    inbound_eyebrow: "01 · INBOUND TOURISM",
-    inbound_title: "Discover Georgia",
-    inbound_sub: "Authentic journeys through ancient monasteries, high Caucasus valleys, and UNESCO-listed winemaking heritage.",
-    tour1_dur: "Full Day · Private",
-    tour1_title: "Kazbegi & High Caucasus",
-    tour1_desc: "Journey along the scenic Georgian Military Highway to Ananuri Fortress, Gudauri viewpoints, and Gergeti Trinity Church beneath Mount Kazbek.",
-    tour_pshavi_dur: "Nature • Culture • Authentic Experience",
-    tour_pshavi_title: "Pshavi • Chargali • The World of Vazha-Pshavela",
-    tour_pshavi_desc: "Discover Georgia’s mountainous beauty, the breathtaking landscapes of the Caucasus, eco-tourism and Georgian culture. Explore Chargali, the birthplace of the great Georgian poet Vazha-Pshavela.",
-    tour2_dur: "1–2 Days · Wine & Culture",
-    tour2_title: "Kakheti Royal Wine Heritage",
-    tour2_desc: "Explore Sighnaghi, Bodbe Monastery, and family Qvevri wine cellars with private tastings and traditional Georgian supra hospitality.",
-    tour3_dur: "Full Day · UNESCO Heritage",
-    tour3_title: "Mtskheta & Old Tbilisi",
-    tour3_desc: "Walk through Georgia’s ancient spiritual capital at Jvari and Svetitskhoveli before discovering the sulfur bath district and old balconies of Tbilisi.",
-    book_tour: "Request Itinerary →",
-    sig_badge: "✦ SIGNATURE MULTI-DAY COLLECTIONS ✦",
-    sig1_title: "Grand Georgia Heritage (5 Days)",
-    sig1_desc: "A complete private introduction to Georgia combining Tbilisi, Mtskheta, Kakheti wine estates, and the dramatic peaks of Kazbegi.",
-    sig1_h1: "Private SUV/Mercedes V-Class & bilingual guide",
-    sig1_h2: "Boutique heritage hotels & vineyard tastings",
-    sig1_h3: "VIP airport meet & assist in Tbilisi",
-    sig2_title: "Svaneti & Black Sea Expedition (7 Days)",
-    sig2_desc: "From medieval stone towers in Mestia and Ushguli to subtropical coastal retreats in Batumi and Adjara.",
-    sig2_h1: "UNESCO Upper Svaneti & 4x4 glacier routes",
-    sig2_h2: "Kutaisi canyons & Batumi seaside boulevard",
-    sig2_h3: "Optional domestic charter helicopter transfer",
-    sig3_title: "Executive & Investment Discovery",
-    sig3_desc: "Bespoke hospitality and site-visit logistics for business leaders, family offices, and delegations exploring Georgia.",
-    sig3_h1: "Discreet chauffeur & executive schedule management",
-    sig3_h2: "Private dining & cultural immersion",
-    sig3_h3: "Direct Two Roots Ecosystem coordination",
-    book_sig: "Inquire Signature Program →",
-    outbound_eyebrow: "02 · OUTBOUND TOURISM",
-    outbound_title: "Travel Beyond Georgia",
-    outbound_sub: "Curated international journeys across the Middle East and Africa — designed with trusted regional partners and end-to-end support.",
-    out_p1_b: "LEISURE & LUXURY",
-    out_p1_t: "Bespoke Holidays & Resorts",
-    out_p1_d: "Handpicked beachfront resorts, desert retreats, and private cultural tours tailored for families, couples, and private groups.",
-    out_p2_b: "SAFARI & EXPEDITIONS",
-    out_p2_t: "East African Wildlife & Coast",
-    out_p2_d: "Private safari lodges in Kenya and Tanzania paired with Indian Ocean island escapes in Zanzibar and Mombasa.",
-    out_p3_b: "BUSINESS & MICE",
-    out_p3_t: "Executive & Corporate Travel",
-    out_p3_d: "Seamless flight, hotel, VIP fast-track, and ground logistics for delegations traveling between Georgia, the Gulf, and Africa.",
-    dest_header: "Featured International Destinations",
-    dest_sub: "Direct regional expertise connecting Tbilisi with iconic hubs across the Middle East and Africa.",
-    reg_me: "MIDDLE EAST",
-    dest1_t: "Dubai & Abu Dhabi, UAE",
-    dest1_d: "Five-star urban luxury, private desert safaris, yacht charters, and executive business travel coordination.",
-    reg_af: "EAST AFRICA",
-    dest2_t: "Kenya — Maasai Mara & Nairobi",
-    dest2_d: "Private fly-in safaris, luxury tented camps, Great Migration expeditions, and Diani Beach extensions.",
-    reg_me_af: "MIDDLE EAST & AFRICA",
-    dest3_t: "Egypt, Qatar & Zanzibar",
-    dest3_d: "Private Nile & Cairo heritage journeys, Doha cultural stopovers, and turquoise Indian Ocean island retreats.",
-    book_dest: "Plan Trip →",
-    out_statement: "From Georgia to the world — and from the world to Georgia.",
-    out_closing_p: "Whether you are departing Tbilisi for an international retreat or welcoming guests from abroad, Two Roots Travel Georgia manages every detail with precision.",
-    out_cta: "Request Custom Route",
-    charter_eyebrow: "03 · PRIVATE JET CHARTER & EXECUTIVE AVIATION",
-    charter_title: "Private Jet Charter & Executive Aviation",
-    charter_lead: "Your destination. Your time. Your private flight.",
-    charter_p1: "Two Roots Travel Georgia expands its travel services and offers private jet charter coordination for business travelers, tourists, private individuals, and corporate groups.",
-    charter_p2: "We work with professional aviation companies and licensed charter operators to source a suitable aircraft, select an optimal route, and coordinate each flight around your specific request.",
-    charter_p3: "Our goal is to combine private aviation capabilities with personalized service, an international partner network, and end-to-end journey coordination.",
-    charter_s1_t: "Business & Executive Flights",
-    charter_s1_d: "Private flight coordination for business leaders, investors, executives, and official delegations.",
-    charter_s2_t: "Individual & Tourist Charters",
-    charter_s2_d: "Private air travel arrangements for individual travelers, families, and leisure groups.",
-    charter_s3_t: "Corporate Charters",
-    charter_s3_d: "Air transport coordination for companies, teams, project groups, and international delegations.",
-    charter_s4_t: "International Private Flights",
-    charter_s4_d: "Charter routing connecting Georgia, Europe, the Middle East, Africa, and other international destinations.",
-    charter_s5_t: "VIP & Personalized Travel",
-    charter_s5_d: "Coordination of private aviation, premium vehicles, chauffeur service, and ground transfers for a unified travel experience.",
-    charter_how_title: "How Does Our Service Work?",
-    charter_how_p1: "Two Roots Travel Georgia receives your inquiry, processes flight details, and works with licensed aviation operators to source aircraft, compare options, and coordinate the charter flight.",
-    charter_how_p2: "Each proposal is tailored based on the route, passenger count, travel date, aircraft category, and individual preferences.",
-    charter_how_p3: "Flights are operated by an appropriately licensed and certified air carrier.",
-    charter_req_title: "Request a Tailored Quote",
-    charter_req_sub: "To arrange a private flight, please share the following details:",
-    charter_req_1: "Departure city or airport;",
-    charter_req_2: "Destination city or airport;",
-    charter_req_3: "Preferred departure date;",
-    charter_req_4: "Number of passengers;",
-    charter_req_5: "Luggage volume;",
-    charter_req_6: "Additional requests.",
-    charter_req_foot: "We review your request, source suitable aviation options, and present tailored terms.",
-    charter_cta: "Request a Quote",
-    charter_tagline_1: "Your journey. Our partners. International possibilities.",
-    charter_tagline_2: "From Georgia to the world — and from the world to Georgia.",
-    about_eyebrow: "OUR PHILOSOPHY",
-    about_title: "Why Two Roots Travel Georgia",
-    about_sub: "Grounded in Georgian hospitality and connected to global aviation and travel standards.",
-    val1_t: "Authentic Local Roots",
-    val1_d: "Direct access to Georgia’s finest boutique stays, private winemakers, cultural historians, and regional hosts.",
-    val2_t: "International Network",
-    val2_d: "Trusted partnerships across the Middle East, Africa, and Europe for seamless outbound travel and private charter flights.",
-    val3_t: "Single-Point Coordination",
-    val3_d: "One dedicated team managing air charter, ground chauffeurs, hotels, and custom itineraries from first inquiry to arrival.",
-    book_eyebrow: "PERSONAL CONCIERGE DESK",
-    book_title: "Plan Your Journey or Private Flight",
-    book_sub: "Share your travel or charter flight details below. Our team responds promptly via WhatsApp or Email.",
-    ph_name: "Full Name",
-    ph_contact: "WhatsApp / Phone or Email",
-    opt_inbound: "Inbound — Discover Georgia",
-    opt_outbound: "Outbound — Middle East & Africa",
-    opt_charter: "Private Jet Charter & Executive Aviation",
-    opt_vip: "VIP & Personalized Travel",
-    ph_dep_airport: "Departure City or Airport (e.g., Tbilisi TBS)",
-    ph_arr_airport: "Destination City or Airport (e.g., Dubai DXB)",
-    ph_passengers: "Number of Passengers",
-    ph_luggage: "Luggage Volume / Pieces",
-    ph_notes: "Tell us about your preferred destinations, route, aircraft class, or special requests...",
-    btn_whatsapp_send: "Send via WhatsApp",
-    btn_email_send: "Send via Email",
-    cont_eyebrow: "DIRECT COMMUNICATION",
-    cont_title: "Get in Touch",
-    cont_sub: "Available for private travel inquiries, corporate delegations, and charter flight requests.",
-    cont_loc_lbl: "Base:",
-    cont_loc_val: "Tbilisi · Mtskheta, Georgia",
-    btn_email_direct: "Email Desk",
-    eco_eyebrow: "TWO ROOTS ECOSYSTEM",
-    eco_title: "Connected Hospitality, Heritage & Initiatives",
-    eco_sub: "Unified brand identity across Two Roots projects and initiatives.",
-    eco_hub_title: "Two Roots Brand Ecosystem",
-    eco_hub_desc: "A single brand symbol uniting regional hospitality, cultural heritage, and international travel initiatives.",
-    eco_link1: "TWO ROOTS NATAKHTARI",
-    eco_link2: "CHARGALI LEGACY",
-    eco_link3: "TRAVEL TWO ROOTS GEORGIA",
-    footer_tag: "From Georgia to the world — and from the world to Georgia.",
-    footer_copy: "© 2026 Two Roots Travel Georgia. All rights reserved."
-  },
+(function () {
+  const TARGET_EMAIL = "tworoots.travel.georgia@gmail.com";
+  const WA_NUMBER = "995599426782";
 
-  ka: {
-    nav_home: "მთავარი",
-    nav_tours: "აღმოაჩინე საქართველო",
-    nav_outbound: "საერთაშორისო ტურები",
-    nav_charter: "კერძო ავიაცია",
-    nav_about: "ჩვენ შესახებ",
-    nav_contact: "კონტაქტი",
-    brand_eco: "ერთი ეკოსისტემა",
-    hero_eyebrow: "ერთი ბრენდი · სამი სტრატეგიული მიმართულება",
-    hero_h1_main: "Two Roots Travel Georgia.",
-    hero_h1_sub: "შემომყვანი, გამყვანი ტურიზმი და კერძო ავიაცია.",
-    hero_lead: "საქართველოდან მსოფლიოსკენ — და მსოფლიოდან საქართველოსკენ.",
-    hero_p1: "ჩვენ ვქმნით პერსონალიზებულ სამოგზაურო გამოცდილებას, რომელიც აერთიანებს ინდივიდუალურ დაგეგმვას, სანდო ადგილობრივ პარტნიორებსა და ავთენტურ შთაბეჭდილებებს.",
-    hero_p2: "აღმოაჩინეთ საქართველო თავისი კულტურით, ტრადიციებითა და სტუმართმოყვარეობით, იმოგზაურეთ ახლო აღმოსავლეთსა და აფრიკაში, ან ისარგებლეთ კერძო ჩარტერული ფრენების ორგანიზებით.",
-    pillar1_badge: "01 — შემომყვანი ტურიზმი",
-    pillar1_title: "აღმოაჩინე საქართველო",
-    pillar1_sub: "კავკასიონი, ღვინო, კულტურული მემკვიდრეობა და სტუმართმოყვარეობა",
-    pillar2_badge: "02 — გამყვანი ტურიზმი",
-    pillar2_title: "მოგზაურობა საქართველოს ფარგლებს გარეთ",
-    pillar2_sub: "ახლო აღმოსავლეთისა და აფრიკის ინდივიდუალური მარშრუტები",
-    pillar3_badge: "03 — კერძო ავიაცია",
-    pillar3_title: "კერძო ავიაცია და ჩარტერული ფრენები",
-    pillar3_sub: "ბიზნეს, კორპორაციული და VIP ჩარტერული რეისები",
-    hero_cta: "დაგეგმე მოგზაურობა",
-    hero_cta_charter: "კერძო ჩარტერი",
-    hero_whatsapp: "WhatsApp კავშირი",
-    intro_text: "Two Roots Travel Georgia აერთიანებს ღრმა ქართულ ფესვებსა და საერთაშორისო პარტნიორულ ქსელს — გთავაზობთ ინდივიდუალურ ტურებს საქართველოში, ორგანიზებულ მოგზაურობებს ახლო აღმოსავლეთსა და აფრიკაში, და ლიცენზირებულ კერძო ჩარტერულ ფრენებს.",
-    team1_t: "ინდივიდუალური დაგეგმვა",
-    team1_d: "ყოველი მარშრუტი და ფრენა იგეგმება თქვენი თარიღების, ტემპისა და პრიორიტეტების მიხედვით.",
-    team2_t: "ლიცენზირებული პარტნიორები",
-    team2_d: "გამოცდილი გიდები, მასპინძლები და სერტიფიცირებული საავიაციო ოპერატორები.",
-    team3_t: "VIP სახმელეთო სერვისი",
-    team3_d: "პრემიუმ ტრანსფერების, მძღოლის მომსახურებისა და კონსიერჟის სრული კოორდინაცია.",
-    team4_t: "24/7 პირდაპირი კავშირი",
-    team4_d: "პერსონალური კომუნიკაცია WhatsApp-ით და სრული მხარდაჭერა მოგზაურობის განმავლობაში.",
-    inbound_eyebrow: "01 · შემომყვანი ტურიზმი",
-    inbound_title: "აღმოაჩინე საქართველო",
-    inbound_sub: "ავთენტური მოგზაურობა უძველეს მონასტრებში, მაღალმთიან კავკასიონსა და იუნესკოს ღვინის მემკვიდრეობის რეგიონებში.",
-    tour1_dur: "სრული დღე · ინდივიდუალური",
-    tour1_title: "ყაზბეგი და მაღალი კავკასიონი",
-    tour1_desc: "მოგზაურობა საქართველოს სამხედრო გზაზე: ანანურის ციხე, გუდაურის პანორამები და გერგეტის სამება მყინვარწვერის ფონზე.",
-    tour_pshavi_dur: "ბუნება • კულტურა • ავთენტური გამოცდილება",
-    tour_pshavi_title: "ფშავი • ჩარგალი • ვაჟა-ფშაველას სამყარო",
-    tour_pshavi_desc: "აღმოაჩინეთ საქართველოს მთიანეთის სილამაზე, კავკასიონის თვალწარმტაცი პეიზაჟები, ეკოტურიზმი და ქართული კულტურა. მოინახულეთ ჩარგალი — დიდი ქართველი პოეტის, ვაჟა-ფშაველას მშობლიური კუთხე.",
-    tour2_dur: "1–2 დღე · ღვინო და კულტურა",
-    tour2_title: "კახეთის სამეფო ღვინის მემკვიდრეობა",
-    tour2_desc: "სიღნაღი, ბოდბის მონასტერი და საოჯახო ქვევრის მარნები დეგუსტაციითა და ტრადიციული ქართული სუფრით.",
-    tour3_dur: "სრული დღე · UNESCO მემკვიდრეობა",
-    tour3_title: "მცხეთა და ძველი თბილისი",
-    tour3_desc: "საქართველოს უძველესი სულიერი დედაქალაქი — ჯვარი და სვეტიცხოველი, შემდეგ კი ძველი თბილისის გოგირდის აბანოები და აივნები.",
-    book_tour: "მარშრუტის მოთხოვნა →",
-    sig_badge: "✦ გამორჩეული მრავალდღიანი პროგრამები ✦",
-    sig1_title: "დიდი ქართული მემკვიდრეობა (5 დღე)",
-    sig1_desc: "საქართველოს სრულყოფილი გაცნობა: თბილისი, მცხეთა, კახეთის ღვინის მამულები და ყაზბეგის მწვერვალები.",
-    sig1_h1: "პერსონალური SUV / Mercedes V-Class და გიდი",
-    sig1_h2: "ბუტიკ-სასტუმროები და ღვინის დეგუსტაციები",
-    sig1_h3: "VIP დახვედრა და გაცილება თბილისის აეროპორტში",
-    sig2_title: "სვანეთი და შავი ზღვის ექსპედიცია (7 დღე)",
-    sig2_desc: "მესტიისა და უშგულის შუასაუკუნეების კოშკებიდან ბათუმისა და აჭარის სუბტროპიკულ სანაპირომდე.",
-    sig2_h1: "UNESCO-ს ზემო სვანეთი და 4x4 მარშრუტები",
-    sig2_h2: "ქუთაისის კანიონები და ბათუმის ბულვარი",
-    sig2_h3: "სურვილისამებრ შიდა ჩარტერული ვერტმფრენის ტრანსფერი",
-    sig3_title: "ბიზნეს და საინვესტიციო ვიზიტები",
-    sig3_desc: "პერსონალიზებული სტუმართმოყვარეობა და ლოგისტიკა ბიზნესლიდერებისა და საერთაშორისო დელეგაციებისთვის.",
-    sig3_h1: "პერსონალური მძღოლი და განრიგის კოორდინაცია",
-    sig3_h2: "პრივატული ვახშმები და კულტურული პროგრამა",
-    sig3_h3: "Two Roots ეკოსისტემის პირდაპირი მხარდაჭერა",
-    book_sig: "პროგრამის მოთხოვნა →",
-    outbound_eyebrow: "02 · გამყვანი ტურიზმი",
-    outbound_title: "მოგზაურობა საქართველოს ფარგლებს გარეთ",
-    outbound_sub: "ორგანიზებული საერთაშორისო ტურები ახლო აღმოსავლეთსა და აფრიკაში — სანდო რეგიონული პარტნიორების მხარდაჭერით.",
-    out_p1_b: "დასვენება და ლუქსი",
-    out_p1_t: "ინდივიდუალური კურორტები",
-    out_p1_d: "რჩეული სანაპირო კურორტები, უდაბნოს რეზორტები და კულტურული ტურები ოჯახებისა და კერძო ჯგუფებისთვის.",
-    out_p2_b: "საფარი და ექსპედიციები",
-    out_p2_t: "აღმოსავლეთ აფრიკის საფარი და სანაპირო",
-    out_p2_d: "კერძო საფარი-ლოჯები კენიასა და ტანზანიაში, კომბინირებული ზანზიბარისა და მომბასას კუნძულებთან.",
-    out_p3_b: "ბიზნესი და MICE",
-    out_p3_t: "აღმასრულებელი და კორპორაციული მგზავრობა",
-    out_p3_d: "ფრენების, სასტუმროების, VIP დახვედრისა და ტრანსპორტის სრული ლოგისტიკა საქართველოს, სპარსეთის ყურისა და აფრიკის მიმართულებით.",
-    dest_header: "პოპულარული საერთაშორისო მიმართულებები",
-    dest_sub: "პირდაპირი რეგიონული გამოცდილება, რომელიც აკავშირებს თბილისს ახლო აღმოსავლეთისა და აფრიკის მთავარ ცენტრებთან.",
-    reg_me: "ახლო აღმოსავლეთი",
-    dest1_t: "დუბაი და აბუ-დაბი, UAE",
-    dest1_d: "ხუთვარსკვლავიანი კომფორტი, კერძო უდაბნოს საფარი, იახტის ჩარტერი და ბიზნეს ვიზიტების კოორდინაცია.",
-    reg_af: "აღმოსავლეთ აფრიკა",
-    dest2_t: "კენია — მასაი მარა და ნაირობი",
-    dest2_d: "პერსონალური საფარი, ლუქს კემპები, დიდი მიგრაციის ექსპედიციები და დიანი ბიჩის სანაპირო.",
-    reg_me_af: "ახლო აღმოსავლეთი და აფრიკა",
-    dest3_t: "ეგვიპტე, კატარი და ზანზიბარი",
-    dest3_d: "კაიროსა და ნილოსის კულტურული მარშრუტები, დოჰა და ინდოეთის ოკეანის კუნძულები.",
-    book_dest: "ტურის დაგეგმვა →",
-    out_statement: "საქართველოდან მსოფლიოსკენ — და მსოფლიოდან საქართველოსკენ.",
-    out_closing_p: "მიემგზავრებით თბილისიდან საერთაშორისო მოგზაურობაში თუ მასპინძლობთ სტუმრებს საზღვარგარეთიდან — Two Roots Travel Georgia უზრუნველყოფს თითოეული დეტალის სიზუსტეს.",
-    out_cta: "ინდივიდუალური მარშრუტის მოთხოვნა",
-    charter_eyebrow: "03 · PRIVATE JET CHARTER & EXECUTIVE AVIATION",
-    charter_title: "კერძო ავიაცია და ჩარტერული ფრენები",
-    charter_lead: "თქვენი დანიშნულება. თქვენი დრო. თქვენი პირადი ფრენა.",
-    charter_p1: "Two Roots Travel Georgia აფართოებს სამოგზაურო მომსახურების მიმართულებებს და მომხმარებლებს სთავაზობს კერძო თვითმფრინავით მგზავრობის ორგანიზებას ბიზნესმოგზაურებისთვის, ტურისტებისთვის, კერძო პირებისა და კორპორაციული ჯგუფებისთვის.",
-    charter_p2: "ჩვენ ვთანამშრომლობთ პროფესიონალურ საავიაციო კომპანიებთან და ლიცენზირებულ ჩარტერულ ოპერატორებთან, რათა თითოეული კლიენტის მოთხოვნის შესაბამისად მოვიძიოთ შესაბამისი თვითმფრინავი, შევარჩიოთ ოპტიმალური მარშრუტი და მოვახდინოთ ფრენის ორგანიზება.",
-    charter_p3: "ჩვენი მიზანია, კერძო ავიაციის შესაძლებლობები გავაერთიანოთ ინდივიდუალურ მომსახურებასთან, საერთაშორისო პარტნიორულ ქსელთან და მოგზაურობის სრულ კოორდინაციასთან.",
-    charter_s1_t: "ბიზნეს და აღმასრულებელი ფრენები",
-    charter_s1_d: "კერძო ფრენების ორგანიზება ბიზნესმენებისთვის, ინვესტორებისთვის, ხელმძღვანელი პირებისა და საქმიანი დელეგაციებისთვის.",
-    charter_s2_t: "ინდივიდუალური და ტურისტული ჩარტერები",
-    charter_s2_d: "კერძო საჰაერო მოგზაურობის ორგანიზება ინდივიდუალური კლიენტებისთვის, ოჯახებისა და ტურისტული ჯგუფებისთვის.",
-    charter_s3_t: "კორპორაციული ჩარტერები",
-    charter_s3_d: "კომპანიების, თანამშრომლების, სამუშაო ჯგუფებისა და საერთაშორისო დელეგაციების საჰაერო ტრანსპორტირების ორგანიზება.",
-    charter_s4_t: "საერთაშორისო კერძო ფრენები",
-    charter_s4_d: "ჩარტერული მარშრუტების ორგანიზება საქართველოს, ევროპის, ახლო აღმოსავლეთის, აფრიკისა და სხვა საერთაშორისო მიმართულებების დასაკავშირებლად.",
-    charter_s5_t: "VIP და პერსონალიზებული მოგზაურობა",
-    charter_s5_d: "კერძო ავიაციის, პრემიუმ ავტომობილების, მძღოლის მომსახურებისა და სახმელეთო ტრანსპორტირების კოორდინაცია ერთიანი სამოგზაურო გამოცდილებისთვის.",
-    charter_how_title: "როგორ მუშაობს ჩვენი მომსახურება?",
-    charter_how_p1: "Two Roots Travel Georgia იღებს მომხმარებლის მოთხოვნას, ამუშავებს ფრენის დეტალებს და შესაბამის ლიცენზირებულ საავიაციო ოპერატორებთან თანამშრომლობით უზრუნველყოფს თვითმფრინავის მოძიებას, შეთავაზებების შედარებასა და ჩარტერული ფრენის ორგანიზებას.",
-    charter_how_p2: "თითოეული შეთავაზება განისაზღვრება მარშრუტის, მგზავრების რაოდენობის, თარიღის, თვითმფრინავის კლასისა და სხვა ინდივიდუალური მოთხოვნების მიხედვით.",
-    charter_how_p3: "ფრენას ასრულებს შესაბამისი ნებართვებისა და სერტიფიკატების მქონე საავიაციო ოპერატორი.",
-    charter_req_title: "მოითხოვეთ ინდივიდუალური შეთავაზება",
-    charter_req_sub: "კერძო ფრენის ორგანიზებისთვის მოგვაწოდეთ შემდეგი ინფორმაცია:",
-    charter_req_1: "გამგზავრების ქალაქი ან აეროპორტი;",
-    charter_req_2: "დანიშნულების ქალაქი ან აეროპორტი;",
-    charter_req_3: "სასურველი გამგზავრების თარიღი;",
-    charter_req_4: "მგზავრების რაოდენობა;",
-    charter_req_5: "ბარგის მოცულობა;",
-    charter_req_6: "დამატებითი მოთხოვნები.",
-    charter_req_foot: "ჩვენ შევისწავლით თქვენს მოთხოვნას, მოვიძიებთ შესაბამის საავიაციო შეთავაზებებს და წარმოგიდგენთ ინდივიდუალურ პირობებს.",
-    charter_cta: "მოითხოვეთ შეთავაზება",
-    charter_tagline_1: "თქვენი მოგზაურობა. ჩვენი პარტნიორები. საერთაშორისო შესაძლებლობები.",
-    charter_tagline_2: "საქართველოდან მსოფლიოსკენ — და მსოფლიოდან საქართველოსკენ.",
-    about_eyebrow: "ჩვენი ფილოსოფია",
-    about_title: "რატომ Two Roots Travel Georgia",
-    about_sub: "ქართულ სტუმართმოყვარეობაზე დაფუძნებული და საერთაშორისო საავიაციო და ტურისტულ სტანდარტებთან დაკავშირებული.",
-    val1_t: "ავთენტური ადგილობრივი ფესვები",
-    val1_d: "პირდაპირი წვდომა საქართველოს გამორჩეულ ბუტიკ-სასტუმროებთან, მეღვინეებთან და მასპინძლებთან.",
-    val2_t: "საერთაშორისო ქსელი",
-    val2_d: "სანდო პარტნიორობა ახლო აღმოსავლეთში, აფრიკასა და ევროპაში გამყვანი ტურებისა და კერძო ჩარტერებისთვის.",
-    val3_t: "ერთიანი კოორდინაცია",
-    val3_d: "ერთი გუნდი მართავს კერძო ავიაციას, მძღოლის სერვისს, სასტუმროებსა და ინდივიდუალურ პროგრამას.",
-    book_eyebrow: "პერსონალური კონსიერჟი",
-    book_title: "დაგეგმეთ მოგზაურობა ან კერძო ფრენა",
-    book_sub: "შეავსეთ მოთხოვნის ფორმა ქვემოთ. ჩვენი გუნდი ოპერატიულად გიპასუხებთ WhatsApp-ით ან ელფოსტით.",
-    ph_name: "სახელი და გვარი",
-    ph_contact: "WhatsApp / ტელეფონი ან ელფოსტა",
-    opt_inbound: "შემომყვანი — აღმოაჩინე საქართველო",
-    opt_outbound: "გამყვანი — ახლო აღმოსავლეთი და აფრიკა",
-    opt_charter: "კერძო ავიაცია და ჩარტერული ფრენები",
-    opt_vip: "VIP და პერსონალიზებული მოგზაურობა",
-    ph_dep_airport: "გამგზავრების ქალაქი ან აეროპორტი (მაგ. თბილისი TBS)",
-    ph_arr_airport: "დანიშნულების ქალაქი ან აეროპორტი (მაგ. დუბაი DXB)",
-    ph_passengers: "მგზავრების რაოდენობა",
-    ph_luggage: "ბარგის მოცულობა",
-    ph_notes: "მიუთითეთ სასურველი მიმართულება, მარშრუტი, თვითმფრინავის კლასი ან დამატებითი მოთხოვნები...",
-    btn_whatsapp_send: "გაგზავნა WhatsApp-ით",
-    btn_email_send: "გაგზავნა Email-ით",
-    cont_eyebrow: "პირდაპირი კომუნიკაცია",
-    cont_title: "დაგვიკავშირდით",
-    cont_sub: "ხელმისაწვდომი ვართ ინდივიდუალური მოგზაურობის, კორპორაციული დელეგაციებისა და ჩარტერული ფრენების მოთხოვნებისთვის.",
-    cont_loc_lbl: "ბაზა:",
-    cont_loc_val: "თბილისი · მცხეთა, საქართველო",
-    btn_email_direct: "ელფოსტის გაგზავნა",
-    eco_eyebrow: "TWO ROOTS ეკოსისტემა",
-    eco_title: "ერთიანი სტუმართმოყვარეობა, მემკვიდრეობა და ინიციატივები",
-    eco_sub: "გაერთიანებული ბრენდული იდენტობა Two Roots-ის პროექტებსა და ინიციატივებში.",
-    eco_hub_title: "Two Roots ბრენდის ეკოსისტემა",
-    eco_hub_desc: "ერთიანი ბრენდული სიმბოლო, რომელიც აერთიანებს რეგიონულ სტუმართმოყვარეობას, კულტურულ მემკვიდრეობას და საერთაშორისო სამოგზაურო ინიციატივებს.",
-    eco_link1: "TWO ROOTS NATAKHTARI",
-    eco_link2: "CHARGALI LEGACY",
-    eco_link3: "TRAVEL TWO ROOTS GEORGIA",
-    footer_tag: "საქართველოდან მსოფლიოსკენ — და მსოფლიოდან საქართველოსკენ.",
-    footer_copy: "© 2026 Two Roots Travel Georgia. ყველა უფლება დაცულია."
-  },
+  const header = document.getElementById("siteHeader");
+  const scrollProgress = document.getElementById("scrollProgress");
+  const backToTop = document.getElementById("backToTop");
+  const menuToggle = document.getElementById("menuToggle");
+  const mainNav = document.getElementById("mainNav");
+  const directionSelect = document.getElementById("f_direction");
+  const charterFields = document.getElementById("charterFields");
+  const feedbackEl = document.getElementById("formFeedback");
 
-  ru: {
-    nav_home: "Главная",
-    nav_tours: "Откройте Грузию",
-    nav_outbound: "Зарубежные туры",
-    nav_charter: "Частная авиация",
-    nav_about: "О нас",
-    nav_contact: "Контакты",
-    brand_eco: "ЕДИНАЯ ЭКОСИСТЕМА",
-    hero_eyebrow: "Один бренд · Три стратегических направления",
-    hero_h1_main: "Two Roots Travel Georgia.",
-    hero_h1_sub: "Въездной, выездной туризм и частная авиация.",
-    hero_lead: "Из Грузии в мир — и из мира в Грузию.",
-    hero_p1: "Мы создаем персонализированные путешествия, объединяющие индивидуальное планирование, надежных локальных партнеров и подлинные впечатления.",
-    hero_p2: "Откройте для себя Грузию с ее культурой и гостеприимством, путешествуйте по Ближнему Востоку и Африке или закажите частный чартерный рейс.",
-    pillar1_badge: "01 — ВЪЕЗДНОЙ ТУРИЗМ",
-    pillar1_title: "Откройте Грузию",
-    pillar1_sub: "Кавказские горы, виноделие, наследие и гостеприимство",
-    pillar2_badge: "02 — ВЫЕЗДНОЙ ТУРИЗМ",
-    pillar2_title: "Путешествия за пределы Грузии",
-    pillar2_sub: "Индивидуальные маршруты по Ближнему Востоку и Африке",
-    pillar3_badge: "03 — ЧАСТНАЯ АВИАЦИЯ",
-    pillar3_title: "Частные джеты и чартеры",
-    pillar3_sub: "Бизнес, корпоративные и VIP чартерные рейсы",
-    hero_cta: "Спланировать поездку",
-    hero_cta_charter: "Частный чартер",
-    hero_whatsapp: "Написать в WhatsApp",
-    intro_text: "Two Roots Travel Georgia объединяет глубокие грузинские корни с международной партнерской сетью — предлагая индивидуальные туры по Грузии, путешествия на Ближний Восток и в Африку, а также организацию частных чартерных рейсов.",
-    team1_t: "Индивидуальное планирование",
-    team1_d: "Каждый маршрут и рейс строится с учетом ваших дат, ритма и приоритетов.",
-    team2_t: "Лицензированные партнеры",
-    team2_d: "Проверенные гиды, принимающие стороны и сертифицированные авиаоператоры.",
-    team3_t: "VIP наземный сервис",
-    team3_d: "Координация премиум-трансферов, персональных водителей и консьерж-поддержки.",
-    team4_t: "Прямая связь 24/7",
-    team4_d: "Персональное общение в WhatsApp и поддержка на протяжении всего путешествия.",
-    inbound_eyebrow: "01 · ВЪЕЗДНОЙ ТУРИЗМ",
-    inbound_title: "Откройте Грузию",
-    inbound_sub: "Аутентичные маршруты по древним монастырям, высокогорным долинам Кавказа и винодельческим регионам ЮНЕСКО.",
-    tour1_dur: "Полный день · Индивидуально",
-    tour1_title: "Казбеги и Высокий Кавказ",
-    tour1_desc: "Путешествие по Военно-Грузинской дороге: крепость Ананури, панорамы Гудаури и Троицкая церковь в Гергети у подножия Казбека.",
-    tour_pshavi_dur: "Природа • Культура • Аутентичный опыт",
-    tour_pshavi_title: "Пшави • Чаргали • Мир Важи-Пшавелы",
-    tour_pshavi_desc: "Откройте для себя горную красоту Грузии, захватывающие пейзажи Кавказа, экотуризм и грузинскую культуру. Посетите Чаргали — родину великого грузинского поэта Важи-Пшавелы.",
-    tour2_dur: "1–2 дня · Вино и культура",
-    tour2_title: "Винное наследие Кахетии",
-    tour2_desc: "Сигнахи, монастырь Бодбе и семейные винные погреба квеври с дегустациями и традиционным грузинским застольем.",
-    tour3_dur: "Полный день · Наследие ЮНЕСКО",
-    tour3_title: "Мцхета и Старый Тбилиси",
-    tour3_desc: "Древняя духовная столица Грузии — Джвари и Светицховели, а также серные бани и резные балконы Старого Тбилиси.",
-    book_tour: "Запросить маршрут →",
-    sig_badge: "✦ АВТОРСКИЕ МНОГОДНЕВНЫЕ ПРОГРАММЫ ✦",
-    sig1_title: "Великое наследие Грузии (5 дней)",
-    sig1_desc: "Полное знакомство с Грузией: Тбилиси, Мцхета, винные поместья Кахетии и вершины Казбеги.",
-    sig1_h1: "Персональный SUV / Mercedes V-Class и гид",
-    sig1_h2: "Бутик-отели и винные дегустации",
-    sig1_h3: "VIP-встреча и сопровождение в аэропорту Тбилиси",
-    sig2_title: "Сванетия и Черное море (7 дней)",
-    sig2_desc: "От средневековых башен Местии и Ушгули до субтропического побережья Батуми и Аджарии.",
-    sig2_h1: "Верхняя Сванетия ЮНЕСКО и маршруты 4x4",
-    sig2_h2: "Каньоны Кутаиси и бульвар Батуми",
-    sig2_h3: "Опциональный чартерный вертолетный трансфер",
-    sig3_title: "Бизнес и инвестиционные визиты",
-    sig3_desc: "Индивидуальная логистика и гостеприимство для бизнес-лидеров и делегаций, изучающих Грузию.",
-    sig3_h1: "Персональный водитель и управление графиком",
-    sig3_h2: "Приватные ужины и культурная программа",
-    sig3_h3: "Прямая координация экосистемы Two Roots",
-    book_sig: "Запросить программу →",
-    outbound_eyebrow: "02 · ВЫЕЗДНОЙ ТУРИЗМ",
-    outbound_title: "Путешествия за пределы Грузии",
-    outbound_sub: "Индивидуальные международные туры по Ближнему Востоку и Африке при поддержке надежных региональных партнеров.",
-    out_p1_b: "ОТДЫХ И ЛЮКС",
-    out_p1_t: "Индивидуальные курорты",
-    out_p1_d: "Отобранные пляжные курорты, отели в пустыне и частные культурные туры для семей и частных групп.",
-    out_p2_b: "САФАРИ И ЭКСПЕДИЦИИ",
-    out_p2_t: "Сафари и побережье Восточной Африки",
-    out_p2_d: "Частные сафари-лоджи в Кении и Танзании в сочетании с отдыхом на островах Занзибар и Момбаса.",
-    out_p3_b: "БИЗНЕС И MICE",
-    out_p3_t: "Деловые и корпоративные поездки",
-    out_p3_d: "Полная логистика перелетов, отелей, VIP-сопровождения и трансферов между Грузией, странами Залива и Африкой.",
-    dest_header: "Ключевые международные направления",
-    dest_sub: "Прямая региональная экспертиза, связывающая Тбилиси с главными центрами Ближнего Востока и Африки.",
-    reg_me: "БЛИЖНИЙ ВОСТОК",
-    dest1_t: "Дубай и Абу-Даби, ОАЭ",
-    dest1_d: "Пятизвездочный комфорт, частное сафари в пустыне, чартер яхт и координация деловых поездок.",
-    reg_af: "ВОСТОЧНАЯ АФРИКА",
-    dest2_t: "Кения — Масаи-Мара и Найроби",
-    dest2_d: "Частные сафари, люксовые кемпы, экспедиции Великой миграции и отдых на побережье Диани.",
-    reg_me_af: "БЛИЖНИЙ ВОСТОК И АФРИКА",
-    dest3_t: "Египет, Катар и Занзибар",
-    dest3_d: "Культурные маршруты Каира и Нила, остановки в Дохе и пляжный отдых на островах Индийского океана.",
-    book_dest: "Спланировать тур →",
-    out_statement: "Из Грузии в мир — и из мира в Грузию.",
-    out_closing_p: "Отправляетесь ли вы из Тбилиси в международное путешествие или принимаете гостей из-за рубежа — Two Roots Travel Georgia обеспечит точность каждой детали.",
-    out_cta: "Запросить индивидуальный маршрут",
-    charter_eyebrow: "03 · PRIVATE JET CHARTER & EXECUTIVE AVIATION",
-    charter_title: "Частная авиация и чартерные рейсы",
-    charter_lead: "Ваше направление. Ваше время. Ваш личный рейс.",
-    charter_p1: "Two Roots Travel Georgia расширяет направления туристических услуг и предлагает организацию перелетов на частных самолетах для бизнес-путешественников, туристов, частных лиц и корпоративных групп.",
-    charter_p2: "Мы сотрудничаем с профессиональными авиакомпаниями и лицензированными чартерными операторами, чтобы подобрать подходящий самолет, оптимальный маршрут и организовать перелет в соответствии с запросом каждого клиента.",
-    charter_p3: "Наша цель — объединить возможности частной авиации с индивидуальным сервисом, международной партнерской сетью и полной координацией путешествия.",
-    charter_s1_t: "Бизнес и представительские рейсы",
-    charter_s1_d: "Организация частных перелетов для бизнесменов, инвесторов, руководителей и деловых делегаций.",
-    charter_s2_t: "Индивидуальные и туристические чартеры",
-    charter_s2_d: "Организация частных авиапутешествий для индивидуальных клиентов, семей и туристических групп.",
-    charter_s3_t: "Корпоративные чартеры",
-    charter_s3_d: "Организация авиаперевозок для компаний, сотрудников, рабочих групп и международных делегаций.",
-    charter_s4_t: "Международные частные рейсы",
-    charter_s4_d: "Организация чартерных маршрутов, связывающих Грузию, Европу, Ближний Восток, Африку и другие международные направления.",
-    charter_s5_t: "VIP и персонализированные путешествия",
-    charter_s5_d: "Координация частной авиации, автомобилей премиум-класса, услуг водителя и наземного трансфера для единого опыта путешествия.",
-    charter_how_title: "Как работает наш сервис?",
-    charter_how_p1: "Two Roots Travel Georgia принимает запрос клиента, обрабатывает детали перелета и в сотрудничестве с лицензированными авиационными операторами обеспечивает подбор самолета, сравнение предложений и организацию чартерного рейса.",
-    charter_how_p2: "Каждое предложение формируется с учетом маршрута, количества пассажиров, даты, класса воздушного судна и других индивидуальных пожеланий.",
-    charter_how_p3: "Рейс выполняется авиационным оператором, имеющим соответствующие разрешения и сертификаты.",
-    charter_req_title: "Запросите индивидуальное предложение",
-    charter_req_sub: "Для организации частного рейса предоставьте следующую информацию:",
-    charter_req_1: "Город или аэропорт вылета;",
-    charter_req_2: "Город или аэропорт назначения;",
-    charter_req_3: "Желаемая дата вылета;",
-    charter_req_4: "Количество пассажиров;",
-    charter_req_5: "Объем багажа;",
-    charter_req_6: "Дополнительные пожелания.",
-    charter_req_foot: "Мы изучим ваш запрос, подберем актуальные авиационные предложения и представим индивидуальные условия.",
-    charter_cta: "Запросить расчет чартера",
-    charter_tagline_1: "Ваше путешествие. Наши партнеры. Международные возможности.",
-    charter_tagline_2: "Из Грузии в мир — и из мира в Грузию.",
-    about_eyebrow: "НАША ФИЛОСОФИЯ",
-    about_title: "Почему Two Roots Travel Georgia",
-    about_sub: "Основано на грузинском гостеприимстве и связано с мировыми стандартами авиации и туризма.",
-    val1_t: "Подлинные локальные корни",
-    val1_d: "Прямой доступ к лучшим бутик-отелям Грузии, частным винодельням, историкам и принимающим сторонам.",
-    val2_t: "Международная сеть",
-    val2_d: "Надежное партнерство на Ближнем Востоке, в Африке и Европе для выездного туризма и частных чартеров.",
-    val3_t: "Единая координация",
-    val3_d: "Одна команда управляет авиачартером, персональными водителями, отелями и индивидуальной программой.",
-    book_eyebrow: "ПЕРСОНАЛЬНЫЙ КОНСЬЕРЖ",
-    book_title: "Спланируйте поездку или частный рейс",
-    book_sub: "Заполните форму ниже. Наша команда оперативно ответит в WhatsApp или по электронной почте.",
-    ph_name: "Имя и фамилия",
-    ph_contact: "WhatsApp / Телефон или Email",
-    opt_inbound: "Въездной туризм — Откройте Грузию",
-    opt_outbound: "Выездной туризм — Ближний Восток и Африка",
-    opt_charter: "Частная авиация и чартерные рейсы",
-    opt_vip: "VIP и персонализированные путешествия",
-    ph_dep_airport: "Город или аэропорт вылета (напр. Тбилиси TBS)",
-    ph_arr_airport: "Город или аэропорт назначения (напр. Дубай DXB)",
-    ph_passengers: "Количество пассажиров",
-    ph_luggage: "Объем / количество багажа",
-    ph_notes: "Укажите желаемое направление, маршрут, класс самолета или особые пожелания...",
-    btn_whatsapp_send: "Отправить в WhatsApp",
-    btn_email_send: "Отправить по Email",
-    cont_eyebrow: "ПРЯМАЯ СВЯЗЬ",
-    cont_title: "Связаться с нами",
-    cont_sub: "Доступны для запросов по индивидуальным турам, корпоративным делегациям и чартерным рейсам.",
-    cont_loc_lbl: "База:",
-    cont_loc_val: "Тбилиси · Мцхета, Грузия",
-    btn_email_direct: "Написать на Email",
-    eco_eyebrow: "ЭКОСИСТЕМА TWO ROOTS",
-    eco_title: "Единое гостеприимство, наследие и инициативы",
-    eco_sub: "Единая брендовая идентичность проектов и инициатив Two Roots.",
-    eco_hub_title: "Экосистема бренда Two Roots",
-    eco_hub_desc: "Единый символ бренда, объединяющий региональное гостеприимство, культурное наследие и международные инициативы.",
-    eco_link1: "TWO ROOTS NATAKHTARI",
-    eco_link2: "CHARGALI LEGACY",
-    eco_link3: "TRAVEL TWO ROOTS GEORGIA",
-    footer_tag: "Из Грузии в мир — и из мира в Грузию.",
-    footer_copy: "© 2026 Two Roots Travel Georgia. Все права защищены."
-  },
+  function onScroll() {
+    const scrollTop = window.scrollY || document.documentElement.scrollTop;
+    const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
 
-  ar: {
-    nav_home: "الرئيسية",
-    nav_tours: "اكتشف جورجيا",
-    nav_outbound: "السفر الدولي",
-    nav_charter: "الطيران الخاص",
-    nav_about: "من نحن",
-    nav_contact: "تواصل معنا",
-    brand_eco: "منظومة واحدة",
-    hero_eyebrow: "علامة واحدة · ثلاثة مسارات استراتيجية",
-    hero_h1_main: "Two Roots Travel Georgia.",
-    hero_h1_sub: "السياحة الوافدة، السياحة الخارجية والطيران الخاص.",
-    hero_lead: "من جورجيا إلى العالم — ومن العالم إلى جورجيا.",
-    hero_p1: "نصمم تجارب سفر مخصصة تجمع بين التخطيط الفردي والشركاء المحليين الموثوقين والانطباعات الأصيلة.",
-    hero_p2: "اكتشف جورجيا بثقافتها وتقاليدها وكرم ضيافتها، أو سافر عبر الشرق الأوسط وأفريقيا، أو نظّم رحلات طيران خاصة مصممة وفق جدولك.",
-    pillar1_badge: "01 — السياحة الوافدة",
-    pillar1_title: "اكتشف جورجيا",
-    pillar1_sub: "جبال القوقاز، التراث الثقافي وكرم الضيافة",
-    pillar2_badge: "02 — السياحة الخارجية",
-    pillar2_title: "السفر خارج جورجيا",
-    pillar2_sub: "رحلات مختارة إلى الشرق الأوسط وأفريقيا",
-    pillar3_badge: "03 — الطيران الخاص",
-    pillar3_title: "تأجير الطائرات الخاصة",
-    pillar3_sub: "رحلات رجال الأعمال والشركات وكبار الشخصيات",
-    hero_cta: "خطط لرحلتك",
-    hero_cta_charter: "الطيران الخاص",
-    hero_whatsapp: "تواصل عبر واتساب",
-    intro_text: "تجمع Two Roots Travel Georgia بين الجذور الجورجية الأصيلة وشبكة الشركاء الدوليين — لتقديم تجارب سياحية مخصصة في جورجيا، ورحلات منظمة إلى الشرق الأوسط وأفريقيا، وتنسيق رحلات الطيران الخاص المرخصة.",
-    team1_t: "تخطيط مخصص",
-    team1_d: "يتم تصميم كل مسار ورحلة طيران وفق تواريخك وأولوياتك الخاصة.",
-    team2_t: "شركاء مرخصون",
-    team2_d: "مرشدون محليون معتمدون ومشغلو طيران خاص مرخصون.",
-    team3_t: "دعم أرضي لكبار الشخصيات",
-    team3_d: "تنسيق متكامل للسيارات الفاخرة والسائقين وخدمات الكونسيرج.",
-    team4_t: "تواصل مباشر 24/7",
-    team4_d: "متابعة شخصية عبر واتساب ودعم مباشر طوال رحلتك.",
-    inbound_eyebrow: "01 · السياحة الوافدة",
-    inbound_title: "اكتشف جورجيا",
-    inbound_sub: "رحلات أصيلة عبر الأديرة التاريخية ووديان القوقاز الشاهقة والتراث الجورجي العريق.",
-    tour1_dur: "يوم كامل · خاص",
-    tour1_title: "كازبيجي وأعالي القوقاز",
-    tour1_desc: "رحلة عبر الطريق العسكري الجورجي إلى قلعة أنانوري وإطلالات غوداوري وكنيسة غيرغيتي عند سفح جبل كازبيك.",
-    tour_pshavi_dur: "الطبيعة • الثقافة • تجربة أصيلة",
-    tour_pshavi_title: "بشافي • تشارغالي • عالم فاجا-بشافيللا",
-    tour_pshavi_desc: "اكتشف جمال جبال جورجيا ومناظر القوقاز الخلابة والسياحة البيئية والثقافة الجورجية. استكشف تشارغالي، مسقط رأس الشاعر الجورجي الكبير فاجا-بشافيللا.",
-    tour2_dur: "1–2 يوم · ثقافة وطبيعة",
-    tour2_title: "تراث كاخيتي والضيافة الريفية",
-    tour2_desc: "استكشف مدينة سيغناغي ودير بودبي والضيافة الجورجية الأصيلة في منطقة كاخيتي.",
-    tour3_dur: "يوم كامل · تراث اليونسكو",
-    tour3_title: "متسخيتا وتبليسي القديمة",
-    tour3_desc: "جولة في العاصمة الروحية القديمة لجورجيا في جفاري وسفيتيتسخوفيلي ثم استكشاف أحياء تبليسي التاريخية.",
-    book_tour: "اطلب البرنامج ←",
-    sig_badge: "✦ برامج متعددة الأيام مختارة ✦",
-    sig1_title: "تراث جورجيا الكبير (5 أيام)",
-    sig1_desc: "تجربة خاصة متكاملة تجمع بين تبليسي ومتسخيتا وكاخيتي وقمم كازبيجي.",
-    sig1_h1: "سيارة دفع رباعي / مرسيدس V-Class خاصة مع مرشد",
-    sig1_h2: "فنادق بوتيك وتجارب ضيافة أصيلة",
-    sig1_h3: "استقبال ومساعدة VIP في مطار تبليسي",
-    sig2_title: "سفانيتي وساحل البحر الأسود (7 أيام)",
-    sig2_desc: "من الأبراج الحجرية التاريخية في ميستيا وأوشغولي إلى منتجعات باتومي الساحلية.",
-    sig2_h1: "منطقة سفانيتي المدرجة في اليونسكو ومسارات 4x4",
-    sig2_h2: "أودية كوتايسي وكورنيش باتومي البحري",
-    sig2_h3: "إمكانية توفير نقل مروحية خاصة عند الطلب",
-    sig3_title: "برامج رجال الأعمال والاستثمار",
-    sig3_desc: "خدمات ضيافة ولوجستيات زيارات ميدانية مخصصة لرجال الأعمال والوفود الرسمية في جورجيا.",
-    sig3_h1: "سائق خاص وإدارة دقيقة لجدول المواعيد",
-    sig3_h2: "مآدب خاصة وتجارب ثقافية راقية",
-    sig3_h3: "تنسيق مباشر ضمن منظومة Two Roots",
-    book_sig: "استفسر عن البرنامج ←",
-    outbound_eyebrow: "02 · السياحة الخارجية",
-    outbound_title: "السفر خارج جورجيا",
-    outbound_sub: "رحلات دولية منسقة عبر الشرق الأوسط وأفريقيا بالتعاون مع شركاء إقليميين موثوقين.",
-    out_p1_b: "الاستجمام والفخامة",
-    out_p1_t: "منتجعات وعطلات مخصصة",
-    out_p1_d: "منتجعات شاطئية وصحراوية مختارة وجولات ثقافية خاصة للعائلات والمجموعات.",
-    out_p2_b: "السفاري والمغامرات",
-    out_p2_t: "سفاري شرق أفريقيا والسواحل",
-    out_p2_d: "نُزل سفاري فاخرة في كينيا وتنزانيا مع إقامات استجمام في زنجبار ومومباسا.",
-    out_p3_b: "الأعمال والوفود",
-    out_p3_t: "سفر رجال الأعمال والشركات",
-    out_p3_d: "تنسيق متكامل للطيران والفنادق وخدمات VIP والنقل الأرضي بين جورجيا والخليج وأفريقيا.",
-    dest_header: "وجهات دولية مختارة",
-    dest_sub: "خبرة إقليمية مباشرة تربط تبليسي بأبرز الوجهات في الشرق الأوسط وأفريقيا.",
-    reg_me: "الشرق الأوسط",
-    dest1_t: "دبي وأبوظبي، الإمارات",
-    dest1_d: "فخامة حضرية من فئة خمس نجوم، رحلات سفاري صحراوية خاصة، وتنسيق سفر رجال الأعمال.",
-    reg_af: "شرق أفريقيا",
-    dest2_t: "كينيا — ماساي مارا ونيروبي",
-    dest2_d: "رحلات سفاري خاصة ومخيمات فاخرة وتجارب استثنائية على شواطئ دياني.",
-    reg_me_af: "الشرق الأوسط وأفريقيا",
-    dest3_t: "مصر، قطر وزنجبار",
-    dest3_d: "رحلات القاهرة والنيل الثقافية، توقفات الدوحة، ومنتجعات المحيط الهندي في زنجبار.",
-    book_dest: "خطط للرحلة ←",
-    out_statement: "من جورجيا إلى العالم — ومن العالم إلى جورجيا.",
-    out_closing_p: "سواء كنت تغادر تبليسي في رحلة دولية أو تستقبل ضيوفاً من الخارج، تدير Two Roots Travel Georgia كل التفاصيل بدقة.",
-    out_cta: "اطلب مساراً مخصصاً",
-    charter_eyebrow: "03 · PRIVATE JET CHARTER & EXECUTIVE AVIATION",
-    charter_title: "الطيران الخاص والرحلات العارضة (تشارتر)",
-    charter_lead: "وجهتك. وقتك. رحلتك الخاصة.",
-    charter_p1: "توسّع Two Roots Travel Georgia خدماتها السياحية لتقدم تنظيم السفر بالطائرات الخاصة لرجال الأعمال والسياح والأفراد والمجموعات المؤسسية.",
-    charter_p2: "نتعاون مع شركات طيران محترفة ومشغلي رحلات عارضة مرخصين لتوفير الطائرة المناسبة واختيار المسار الأمثل وتنظيم الرحلة وفق متطلبات كل عميل.",
-    charter_p3: "هدفنا هو دمج إمكانات الطيران الخاص مع الخدمة الشخصية وشبكة الشركاء الدوليين والتنسيق الكامل للسفر.",
-    charter_s1_t: "رحلات الأعمال والمديرين التنفيذيين",
-    charter_s1_d: "تنظيم رحلات خاصة لرجال الأعمال والمستثمرين وكبار التنفيذيين والوفود الرسمية.",
-    charter_s2_t: "الرحلات الخاصة والسياحية",
-    charter_s2_d: "تنظيم السفر الجوي الخاص للعملاء الأفراد والعائلات والمجموعات السياحية.",
-    charter_s3_t: "رحلات الشركات والمجموعات",
-    charter_s3_d: "تنظيم النقل الجوي للشركات وفرق العمل والوفود الدولية.",
-    charter_s4_t: "الرحلات الدولية الخاصة",
-    charter_s4_d: "تنظيم مسارات طيران خاص تربط جورجيا وأوروبا والشرق الأوسط وأفريقيا ومختلف الوجهات العالمية.",
-    charter_s5_t: "السفر المخصص وخدمات VIP",
-    charter_s5_d: "تنسيق الطيران الخاص والسيارات الفاخرة وخدمة السائق والنقل الأرضي لتجربة سفر متكاملة.",
-    charter_how_title: "كيف تعمل خدمتنا؟",
-    charter_how_p1: "تستقبل Two Roots Travel Georgia طلب العميل وتعالج تفاصيل الرحلة، وبالتعاون مع مشغلي الطيران المرخصين تتولى البحث عن الطائرة ومقارنة العروض وتنظيم الرحلة الخاصة.",
-    charter_how_p2: "يتم تحديد كل عرض بناءً على المسار وعدد الركاب والتاريخ وفئة الطائرة والمتطلبات الفردية الأخرى.",
-    charter_how_p3: "يتم تشغيل الرحلة بواسطة مشغل طيران مرخص يمتلك التصاريح والشهادات اللازمة.",
-    charter_req_title: "اطلب عرض سعر مخصص",
-    charter_req_sub: "لتنظيم رحلة طيران خاصة، يرجى تزويدنا بالمعلومات التالية:",
-    charter_req_1: "مدينة أو مطار المغادرة؛",
-    charter_req_2: "مدينة أو مطار الوصول؛",
-    charter_req_3: "تاريخ المغادرة المفضل؛",
-    charter_req_4: "عدد الركاب؛",
-    charter_req_5: "حجم الأمتعة؛",
-    charter_req_6: "أي متطلبات إضافية.",
-    charter_req_foot: "ندرس طلبك ونبحث عن عروض الطيران المناسبة ونقدم لك شروطاً مخصصة.",
-    charter_cta: "اطلب عرض طيران خاص",
-    charter_tagline_1: "رحلتك. شركاؤنا. فرص دولية.",
-    charter_tagline_2: "من جورجيا إلى العالم — ومن العالم إلى جورجيا.",
-    about_eyebrow: "فلسفتنا",
-    about_title: "لماذا Two Roots Travel Georgia",
-    about_sub: "متجذرون في الضيافة الجورجية ومتصلون بأعلى معايير الطيران والسفر الدولية.",
-    val1_t: "جذور محلية أصيلة",
-    val1_d: "وصول مباشر إلى أفضل الفنادق البوتيكية والمضيفين والخبراء الثقافيين في جورجيا.",
-    val2_t: "شبكة شركاء دولية",
-    val2_d: "شراكات موثوقة في الشرق الأوسط وأفريقيا وأوروبا للسفر الخارجي والطيران الخاص.",
-    val3_t: "تنسيق من نقطة واحدة",
-    val3_d: "فريق واحد يدير الطيران الخاص والسائقين والفنادق والبرامج المخصصة من البداية حتى الوصول.",
-    book_eyebrow: "مكتب الكونسيرج الشخصي",
-    book_title: "خطط لرحلتك أو طائرتك الخاصة",
-    book_sub: "شارك تفاصيل رحلتك أو طلب الطيران الخاص أدناه. يرد فريقنا بسرعة عبر واتساب أو البريد الإلكتروني.",
-    ph_name: "الاسم الكامل",
-    ph_contact: "واتساب / الهاتف أو البريد الإلكتروني",
-    opt_inbound: "السياحة الوافدة — اكتشف جورجيا",
-    opt_outbound: "السياحة الخارجية — الشرق الأوسط وأفريقيا",
-    opt_charter: "الطيران الخاص والرحلات العارضة (تشارتر)",
-    opt_vip: "السفر المخصص وخدمات VIP",
-    ph_dep_airport: "مدينة أو مطار المغادرة (مثال: تبليسي TBS)",
-    ph_arr_airport: "مدينة أو مطار الوصول (مثال: دبي DXB)",
-    ph_passengers: "عدد الركاب",
-    ph_luggage: "حجم / عدد الأمتعة",
-    ph_notes: "أخبرنا عن وجهتك المفضلة أو المسار أو فئة الطائرة أو أي طلبات خاصة...",
-    btn_whatsapp_send: "إرسال عبر واتساب",
-    btn_email_send: "إرسال عبر البريد الإلكتروني",
-    cont_eyebrow: "تواصل مباشر",
-    cont_title: "ابقَ على تواصل",
-    cont_sub: "متاحون لاستفسارات السفر الخاص ووفود الشركات وطلبات الطيران الخاص.",
-    cont_loc_lbl: "المقر:",
-    cont_loc_val: "تبليسي · متسخيتا، جورجيا",
-    btn_email_direct: "راسلنا عبر البريد",
-    eco_eyebrow: "منظومة TWO ROOTS",
-    eco_title: "ضيافة وتراث ومبادرات متكاملة",
-    eco_sub: "هوية علامة تجارية موحدة تجمع مشاريع ومبادرات Two Roots.",
-    eco_hub_title: "منظومة علامة Two Roots",
-    eco_hub_desc: "رمز موحد يجمع الضيافة الإقليمية والتراث الثقافي ومبادرات السفر الدولية.",
-    eco_link1: "TWO ROOTS NATAKHTARI",
-    eco_link2: "CHARGALI LEGACY",
-    eco_link3: "TRAVEL TWO ROOTS GEORGIA",
-    footer_tag: "من جورجيا إلى العالم — ومن العالم إلى جورجيا.",
-    footer_copy: "© 2026 Two Roots Travel Georgia. جميع الحقوق محفوظة."
+    if (scrollProgress) scrollProgress.style.width = pct + "%";
+    if (header) header.classList.toggle("scrolled", scrollTop > 40);
+    if (backToTop) backToTop.classList.toggle("visible", scrollTop > 420);
   }
-};
 
-let currentLang = "en";
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
 
-function setLanguage(lang) {
-  currentLang = translations[lang] ? lang : "en";
-  const dict = translations[currentLang];
+  if (backToTop) {
+    backToTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+  }
 
-  document.documentElement.lang = currentLang;
-  document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+  if (menuToggle && mainNav) {
+    menuToggle.addEventListener("click", () => {
+      mainNav.classList.toggle("open");
+    });
+    mainNav.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => mainNav.classList.remove("open"));
+    });
+  }
 
-  document.querySelectorAll("[data-i18n]").forEach((el) => {
-    const key = el.getAttribute("data-i18n");
-    if (dict[key]) {
-      el.textContent = dict[key];
-    }
-  });
+  function syncCharterFields() {
+    if (!directionSelect || !charterFields) return;
+    const isCharter = directionSelect.value === "Private Aviation Charter";
+    charterFields.classList.toggle("active", isCharter);
+  }
 
-  document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
-    const key = el.getAttribute("data-i18n-placeholder");
-    if (dict[key]) {
-      el.setAttribute("placeholder", dict[key]);
-    }
-  });
+  if (directionSelect) {
+    directionSelect.addEventListener("change", syncCharterFields);
+    syncCharterFields();
+  }
 
-  document.querySelectorAll(".lang-btn").forEach((btn) => {
-    btn.classList.toggle("active", btn.getAttribute("data-lang") === currentLang);
-  });
-}
-
-document.querySelectorAll(".lang-btn").forEach((btn) => {
-  btn.addEventListener("click", () => {
-    setLanguage(btn.getAttribute("data-lang"));
-  });
-});
-
-const menuToggle = document.getElementById("menuToggle");
-const mainNav = document.getElementById("mainNav");
-menuToggle.addEventListener("click", () => {
-  mainNav.classList.toggle("open");
-});
-
-mainNav.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => {
-    mainNav.classList.remove("open");
-  });
-});
-
-const siteHeader = document.getElementById("siteHeader");
-const scrollProgress = document.getElementById("scrollProgress");
-const backToTop = document.getElementById("backToTop");
-
-window.addEventListener("scroll", () => {
-  const scrollTop = window.scrollY;
-  const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-  const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-
-  scrollProgress.style.width = progress + "%";
-  siteHeader.classList.toggle("scrolled", scrollTop > 40);
-  backToTop.classList.toggle("visible", scrollTop > 450);
-});
-
-backToTop.addEventListener("click", () => {
-  window.scrollTo({ top: 0, behavior: "smooth" });
-});
-
-const revealObserver = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("visible");
+  document.querySelectorAll("[data-preset]").forEach(el => {
+    el.addEventListener("click", () => {
+      const preset = el.getAttribute("data-preset");
+      if (directionSelect && preset) {
+        const optionExists = Array.from(directionSelect.options).some(opt => opt.value === preset);
+        if (optionExists) {
+          directionSelect.value = preset;
+          syncCharterFields();
+        } else {
+          const notes = document.getElementById("f_notes");
+          if (notes && !notes.value.includes(preset)) {
+            notes.value = notes.value ? `${preset}\n${notes.value}` : preset;
+          }
+        }
       }
     });
-  },
-  { threshold: 0.1 }
-);
+  });
 
-document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));
+  function collectInquiryText() {
+    const name = (document.getElementById("f_name")?.value || "").trim();
+    const contact = (document.getElementById("f_contact")?.value || "").trim();
+    const direction = (document.getElementById("f_direction")?.value || "").trim();
+    const dates = (document.getElementById("f_dates")?.value || "").trim();
+    const route = (document.getElementById("f_route")?.value || "").trim();
+    const pax = (document.getElementById("f_pax")?.value || "").trim();
+    const notes = (document.getElementById("f_notes")?.value || "").trim();
 
-const serviceSelect = document.getElementById("serviceType");
-const charterFields = document.getElementById("charterFields");
-const travelNotes = document.getElementById("travelNotes");
+    return [
+      "Two Roots Travel Georgia — Inquiry",
+      name ? `Name: ${name}` : "",
+      contact ? `Contact: ${contact}` : "",
+      direction ? `Direction: ${direction}` : "",
+      dates ? `Dates: ${dates}` : "",
+      route ? `Flight Route: ${route}` : "",
+      pax ? `Passengers: ${pax}` : "",
+      notes ? `Notes: ${notes}` : ""
+    ].filter(Boolean).join("\n");
+  }
 
-function toggleCharterFields() {
-  const isCharter = serviceSelect.value === "Private Jet Charter & Executive Aviation";
-  charterFields.classList.toggle("active", isCharter);
-}
+  function showFeedback(msg) {
+    if (!feedbackEl) return;
+    feedbackEl.textContent = msg;
+    feedbackEl.classList.add("show");
+  }
 
-serviceSelect.addEventListener("change", toggleCharterFields);
+  const btnWhatsapp = document.getElementById("btnWhatsapp");
+  if (btnWhatsapp) {
+    btnWhatsapp.addEventListener("click", () => {
+      const text = collectInquiryText();
+      showFeedback("Opening WhatsApp with your inquiry details...");
+      window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+    });
+  }
 
-document.querySelectorAll("[data-tour]").forEach((btn) => {
-  btn.addEventListener("click", () => {
-    const tourName = btn.getAttribute("data-tour");
-    if (tourName.startsWith("Outbound:")) {
-      serviceSelect.value = "Outbound: Travel Beyond Georgia";
-    } else {
-      serviceSelect.value = "Inbound: Discover Georgia";
+  const btnEmail = document.getElementById("btnEmail");
+  if (btnEmail) {
+    btnEmail.addEventListener("click", () => {
+      const text = collectInquiryText();
+      const subject = encodeURIComponent("Two Roots Travel Georgia — Travel Inquiry");
+      const body = encodeURIComponent(text);
+      showFeedback(`Opening your email client to ${TARGET_EMAIL}...`);
+      window.location.href = `mailto:${TARGET_EMAIL}?subject=${subject}&body=${body}`;
+    });
+  }
+
+  const langButtons = document.querySelectorAll(".lang-btn");
+  const UI_STRINGS = {
+    en: {
+      dir: "ltr",
+      brand_eco: "ONE ECOSYSTEM",
+      nav_home: "Home",
+      nav_tours: "Discover Georgia",
+      nav_outbound: "Travel Beyond",
+      nav_charter: "Private Aviation",
+      nav_about: "About",
+      nav_contact: "Contact",
+      hero_eyebrow: "One Brand · Three Strategic Directions",
+      hero_h1_main: "Two Roots Travel Georgia.",
+      hero_h1_sub: "Inbound, Outbound & Private Aviation.",
+      hero_lead: "From Georgia to the world — and from the world to Georgia.",
+      hero_desc: "Personalized inbound journeys across Georgia, carefully curated outbound travel to the Middle East and Africa, and discreet private aviation charters.",
+      hero_desc_sec: "Every itinerary is built around authentic local hosting, seamless logistics, and unhurried personal service.",
+      cta_book: "Plan a Journey",
+      intro_quote: "“Rooted in Georgian hospitality, connected to regional and global partners — crafting journeys with care, clarity, and discretion.”"
+    },
+    ka: {
+      dir: "ltr",
+      brand_eco: "ერთი ეკოსისტემა",
+      nav_home: "მთავარი",
+      nav_tours: "საქართველო",
+      nav_outbound: "საერთაშორისო",
+      nav_charter: "კერძო ავიაცია",
+      nav_about: "ჩვენ შესახებ",
+      nav_contact: "კონტაქტი",
+      hero_eyebrow: "ერთი ბრენდი · სამი მიმართულება",
+      hero_h1_main: "Two Roots Travel Georgia.",
+      hero_h1_sub: "შემომყვანი, გამყვანი ტურიზმი და კერძო ავიაცია.",
+      hero_lead: "საქართველოდან მსოფლიოში — და მსოფლიოდან საქართველოში.",
+      hero_desc: "ინდივიდუალური მოგზაურობები საქართველოში, დაგეგმილი მარშრუტები ახლო აღმოსავლეთსა და აფრიკაში და კერძო ავიაციის ჩარტერული რეისები.",
+      hero_desc_sec: "თითოეული მარშრუტი იქმნება ადგილობრივი მასპინძლობის, გამართული ლოგისტიკისა და ყურადღებიანი სერვისის გათვალისწინებით.",
+      cta_book: "დაგეგმე მოგზაურობა",
+      intro_quote: "„ქართულ მასპინძლობასა და საერთაშორისო პარტნიორობაზე დაფუძნებული მოგზაურობები — ზრუნვით, სიცხადითა და კონფიდენციალურობით.“"
+    },
+    ru: {
+      dir: "ltr",
+      brand_eco: "ЕДИНАЯ ЭКОСИСТЕМА",
+      nav_home: "Главная",
+      nav_tours: "Грузия",
+      nav_outbound: "За рубеж",
+      nav_charter: "Частная авиация",
+      nav_about: "О нас",
+      nav_contact: "Контакты",
+      hero_eyebrow: "Один бренд · Три направления",
+      hero_h1_main: "Two Roots Travel Georgia.",
+      hero_h1_sub: "Въездной, выездной туризм и частная авиация.",
+      hero_lead: "Из Грузии в мир — и из мира в Грузию.",
+      hero_desc: "Индивидуальные путешествия по Грузии, маршруты на Ближний Восток и в Африку, а также чартерные рейсы частной авиации.",
+      hero_desc_sec: "Каждый маршрут строится на гостеприимстве, чёткой логистике и внимательном сервисе.",
+      cta_book: "Запланировать поездку",
+      intro_quote: "«Опираясь на грузинское гостеприимство и надёжных партнёров — создаём поездки с заботой и конфиденциальностью.»"
+    },
+    ar: {
+      dir: "rtl",
+      brand_eco: "منظومة واحدة",
+      nav_home: "الرئيسية",
+      nav_tours: "اكتشف جورجيا",
+      nav_outbound: "رحلات دولية",
+      nav_charter: "الطيران الخاص",
+      nav_about: "من نحن",
+      nav_contact: "تواصل معنا",
+      hero_eyebrow: "علامة واحدة · ثلاثة مسارات",
+      hero_h1_main: "Two Roots Travel Georgia.",
+      hero_h1_sub: "السياحة الداخلية والخارجية والطيران الخاص.",
+      hero_lead: "من جورجيا إلى العالم — ومن العالم إلى جورجيا.",
+      hero_desc: "رحلات خاصة في جورجيا، ومسارات مخططة إلى الشرق الأوسط وأفريقيا، ورحلات طيران خاص حسب الطلب.",
+      hero_desc_sec: "يُصمَّم كل برنامج بعناية حول الضيافة الأصيلة وتنسيق السفر السلس والخدمة الشخصية.",
+      cta_book: "خطط لرحلتك",
+      intro_quote: "«متجذرون في الضيافة الجورجية ومتصلون بشركاء موثوقين — نصمم رحلات تتسم بالاهتمام والوضوح والخصوصية.»"
     }
-    toggleCharterFields();
-    travelNotes.value = `Interested in: ${tourName}\n`;
-  });
-});
+  };
 
-const selectCharterBtn = document.getElementById("selectCharterBtn");
-if (selectCharterBtn) {
-  selectCharterBtn.addEventListener("click", () => {
-    serviceSelect.value = "Private Jet Charter & Executive Aviation";
-    toggleCharterFields();
-  });
-}
+  function setLanguage(lang) {
+    const strings = UI_STRINGS[lang] || UI_STRINGS.en;
+    document.documentElement.lang = lang;
+    document.documentElement.dir = strings.dir || "ltr";
 
-function buildInquiryMessage() {
-  const name = document.getElementById("fullName").value.trim();
-  const contact = document.getElementById("contactInfo").value.trim();
-  const service = serviceSelect.value;
-  const date = document.getElementById("travelDate").value;
-  const dep = document.getElementById("departureAirport").value.trim();
-  const arr = document.getElementById("arrivalAirport").value.trim();
-  const pax = document.getElementById("passengersCount").value.trim();
-  const luggage = document.getElementById("luggageVolume").value.trim();
-  const notes = travelNotes.value.trim();
+    langButtons.forEach(btn => {
+      btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+    });
 
-  const lines = [
-    "TWO ROOTS TRAVEL GEORGIA — INQUIRY",
-    `Service: ${service}`,
-    `Name: ${name || "-"}`,
-    `Contact: ${contact || "-"}`,
-    `Date: ${date || "-"}`
-  ];
-
-  if (service === "Private Jet Charter & Executive Aviation") {
-    lines.push(
-      `Departure Airport/City: ${dep || "-"}`,
-      `Destination Airport/City: ${arr || "-"}`,
-      `Passengers: ${pax || "-"}`,
-      `Luggage Volume: ${luggage || "-"}`
-    );
+    document.querySelectorAll("[data-i18n]").forEach(el => {
+      const key = el.getAttribute("data-i18n");
+      if (strings[key]) el.textContent = strings[key];
+    });
   }
 
-  if (notes) {
-    lines.push(`Details: ${notes}`);
+  langButtons.forEach(btn => {
+    btn.addEventListener("click", () => setLanguage(btn.getAttribute("data-lang")));
+  });
+
+  const revealEls = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    revealEls.forEach(el => obs.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add("visible"));
   }
-
-  return lines.join("\n");
-}
-
-const bookingForm = document.getElementById("bookingForm");
-const sendEmailBtn = document.getElementById("sendEmailBtn");
-const formFeedback = document.getElementById("formFeedback");
-
-bookingForm.addEventListener("submit", (e) => {
-  e.preventDefault();
-  const text = encodeURIComponent(buildInquiryMessage());
-  window.open(`https://wa.me/995599426782?text=${text}`, "_blank", "noopener");
-  formFeedback.textContent =
-    currentLang === "ka"
-      ? "იხსნება WhatsApp თქვენი შეტყობინებით..."
-      : currentLang === "ru"
-      ? "Открывается WhatsApp с вашим запросом..."
-      : currentLang === "ar"
-      ? "جارٍ فتح واتساب مع تفاصيل طلبك..."
-      : "Opening WhatsApp with your inquiry...";
-  formFeedback.classList.add("show");
-});
-
-sendEmailBtn.addEventListener("click", () => {
-  const subject = encodeURIComponent(`Two Roots Travel Georgia — ${serviceSelect.value}`);
-  const body = encodeURIComponent(buildInquiryMessage());
-  window.location.href = `mailto:tworootstravel@gmail.com?subject=${subject}&body=${body}`;
-  formFeedback.textContent =
-    currentLang === "ka"
-      ? "იხსნება თქვენი ელფოსტის პროგრამა..."
-      : currentLang === "ru"
-      ? "Открывается почтовый клиент..."
-      : currentLang === "ar"
-      ? "جارٍ فتح تطبيق البريد الإلكتروني..."
-      : "Opening your email client...";
-  formFeedback.classList.add("show");
-});
+})();
 </script>
 </body>
 </html>
