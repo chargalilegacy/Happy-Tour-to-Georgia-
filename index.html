@@ -28,8 +28,8 @@
   --radius-sm: 10px;
   --radius-md: 16px;
   --radius-lg: 24px;
-  --shadow-soft: 0 14px 36px rgba(10, 31, 29, 0.08);
-  --shadow-hover: 0 24px 52px rgba(10, 31, 29, 0.16);
+  --shadow-soft: 0 12px 28px rgba(10, 31, 29, 0.08);
+  --shadow-hover: 0 18px 38px rgba(10, 31, 29, 0.14);
   --font-display: 'Cormorant Garamond', 'Noto Sans Georgian', Georgia, serif;
   --font-sans: 'Plus Jakarta Sans', 'Noto Sans Georgian', -apple-system, BlinkMacSystemFont, sans-serif;
 }
@@ -88,7 +88,6 @@ h1, h2, h3, h4, .brand {
   height: 3px;
   z-index: 1200;
   background: linear-gradient(90deg, var(--gold-600), var(--gold-400));
-  transition: width 0.12s linear;
 }
 
 header {
@@ -100,19 +99,15 @@ header {
   justify-content: space-between;
   align-items: center;
   gap: 16px;
-  padding: 16px 5%;
-  background: rgba(10, 31, 29, 0.72);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid rgba(201, 166, 107, 0.16);
-  transition: all 0.35s ease;
+  padding: 15px 5%;
+  background: rgba(10, 31, 29, 0.92);
+  border-bottom: 1px solid rgba(201, 166, 107, 0.22);
 }
 
 header.scrolled {
   padding: 11px 5%;
-  background: rgba(10, 31, 29, 0.95);
-  border-bottom-color: rgba(201, 166, 107, 0.32);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  background: rgba(10, 31, 29, 0.97);
+  border-bottom-color: rgba(201, 166, 107, 0.35);
 }
 
 .brand-wrap {
@@ -170,7 +165,6 @@ nav a {
   text-transform: uppercase;
   padding: 4px 0;
   white-space: nowrap;
-  transition: color 0.25s ease;
 }
 
 [lang="ka"] nav a,
@@ -180,23 +174,8 @@ nav a {
   font-size: 13.5px;
 }
 
-nav a::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: -2px;
-  width: 0;
-  height: 1.5px;
-  background: var(--gold-400);
-  transition: width 0.28s ease;
-}
-
 nav a:hover {
   color: var(--gold-400);
-}
-
-nav a:hover::after {
-  width: 100%;
 }
 
 .header-actions {
@@ -226,11 +205,6 @@ nav a:hover::after {
   border-radius: 50px;
   cursor: pointer;
   font-family: inherit;
-  transition: all 0.22s ease;
-}
-
-.lang-btn:hover {
-  color: #ffffff;
 }
 
 .lang-btn.active {
@@ -247,13 +221,6 @@ nav a:hover::after {
   padding: 7px 14px;
   border-radius: 50px;
   color: #ffffff;
-  transition: all 0.25s ease;
-}
-
-.partner:hover {
-  background: rgba(201, 166, 107, 0.18);
-  border-color: var(--gold-400);
-  transform: translateY(-1px);
 }
 
 .partner small {
@@ -286,32 +253,20 @@ nav a:hover::after {
 
 .hero {
   position: relative;
-  min-height: 100vh;
+  min-height: 92vh;
   background: radial-gradient(circle at 20% 20%, var(--emerald-800), var(--emerald-950));
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
   color: #ffffff;
-  padding: 130px 5% 84px;
+  padding: 124px 5% 76px;
 }
 
 .hero-content {
   position: relative;
   z-index: 2;
   max-width: 980px;
-  animation: heroFadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-@keyframes heroFadeUp {
-  from {
-    opacity: 0;
-    transform: translateY(24px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
 }
 
 .eyebrow {
@@ -340,7 +295,6 @@ nav a:hover::after {
   font-weight: 600;
   line-height: 1.06;
   margin-bottom: 22px;
-  text-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
 }
 
 .hero h1 span {
@@ -362,7 +316,7 @@ nav a:hover::after {
   border-radius: var(--radius-lg);
   overflow: hidden;
   border: 1.5px solid rgba(201, 166, 107, 0.48);
-  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.38);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.32);
   background: var(--emerald-950);
 }
 
@@ -390,7 +344,6 @@ nav a:hover::after {
   color: rgba(255, 255, 255, 0.92);
   max-width: 780px;
   margin: 0 auto 12px;
-  font-weight: 400;
 }
 
 .hero p.hero-desc-secondary {
@@ -414,16 +367,9 @@ nav a:hover::after {
   border: 1px solid rgba(201, 166, 107, 0.36);
   border-radius: var(--radius-md);
   padding: 16px 18px;
-  transition: all 0.28s ease;
   display: flex;
   flex-direction: column;
   gap: 4px;
-}
-
-.pillar-pill:hover {
-  background: rgba(27, 70, 66, 0.82);
-  border-color: var(--gold-400);
-  transform: translateY(-3px);
 }
 
 .pillar-pill small {
@@ -476,7 +422,6 @@ nav a:hover::after {
   cursor: pointer;
   border: none;
   font-family: inherit;
-  transition: all 0.28s ease;
 }
 
 [lang="ka"] .button,
@@ -495,12 +440,6 @@ nav a:hover::after {
 .button {
   background: linear-gradient(135deg, var(--gold-400), var(--gold-500));
   color: var(--emerald-950);
-  box-shadow: 0 10px 24px rgba(201, 166, 107, 0.3);
-}
-
-.button:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 14px 30px rgba(201, 166, 107, 0.42);
 }
 
 .button-outline {
@@ -509,22 +448,9 @@ nav a:hover::after {
   border: 1.5px solid rgba(255, 255, 255, 0.55);
 }
 
-.button-outline:hover {
-  background: #ffffff;
-  color: var(--emerald-950);
-  border-color: #ffffff;
-  transform: translateY(-2px);
-}
-
 .button-whatsapp {
   background: #25d366;
   color: #0a1f1d;
-  box-shadow: 0 10px 24px rgba(37, 211, 102, 0.25);
-}
-
-.button-whatsapp:hover {
-  background: #20bd5a;
-  transform: translateY(-2px);
 }
 
 .button-email {
@@ -533,19 +459,14 @@ nav a:hover::after {
   border: 1.5px solid var(--gold-500);
 }
 
-.button-email:hover {
-  background: var(--emerald-800);
-  transform: translateY(-2px);
-}
-
 section {
-  padding: 96px 5%;
+  padding: 84px 5%;
 }
 
 .section-heading {
   text-align: center;
   max-width: 760px;
-  margin: 0 auto 44px;
+  margin: 0 auto 40px;
 }
 
 .section-heading small {
@@ -580,7 +501,7 @@ section {
 
 .outbound-feature-banner {
   max-width: 1060px;
-  margin: 0 auto 48px;
+  margin: 0 auto 44px;
   border-radius: var(--radius-lg);
   overflow: hidden;
   border: 1.5px solid var(--border);
@@ -590,15 +511,15 @@ section {
 
 .outbound-feature-banner img {
   width: 100%;
-  max-height: 460px;
+  max-height: 440px;
   object-fit: cover;
   display: block;
 }
 
 .intro {
   background: var(--ivory);
-  padding-top: 84px;
-  padding-bottom: 56px;
+  padding-top: 72px;
+  padding-bottom: 48px;
 }
 
 .intro-card {
@@ -607,7 +528,7 @@ section {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 48px 36px;
+  padding: 40px 32px;
   text-align: center;
   box-shadow: var(--shadow-soft);
 }
@@ -619,14 +540,13 @@ section {
   font-family: var(--font-display);
   font-weight: 500;
   max-width: 860px;
-  margin: 0 auto 30px;
+  margin: 0 auto 28px;
 }
 
 .local-team-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 16px;
-  margin-top: 12px;
   text-align: start;
 }
 
@@ -658,7 +578,7 @@ section {
 .tour-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 28px;
+  gap: 24px;
   max-width: 1240px;
   margin: 0 auto;
 }
@@ -671,25 +591,13 @@ section {
   border: 1px solid var(--border);
   display: flex;
   flex-direction: column;
-  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
-}
-
-.tour-card:hover {
-  transform: translateY(-8px);
-  box-shadow: var(--shadow-hover);
 }
 
 .tour-card-media {
   position: relative;
-  height: 225px;
+  height: 215px;
   overflow: hidden;
   background: linear-gradient(135deg, var(--emerald-900), var(--emerald-800));
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--gold-400);
-  font-family: var(--font-display);
-  font-size: 22px;
 }
 
 .tour-card-media img {
@@ -697,19 +605,13 @@ section {
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.tour-card:hover .tour-card-media img {
-  transform: scale(1.06);
 }
 
 .duration-pill {
   position: absolute;
   top: 14px;
   inset-inline-end: 14px;
-  background: rgba(10, 31, 29, 0.84);
-  backdrop-filter: blur(8px);
+  background: rgba(10, 31, 29, 0.88);
   color: var(--gold-400);
   border: 1px solid rgba(201, 166, 107, 0.4);
   padding: 5px 12px;
@@ -721,7 +623,7 @@ section {
 }
 
 .tour-info {
-  padding: 26px;
+  padding: 24px;
   display: flex;
   flex-direction: column;
   flex: 1;
@@ -729,7 +631,7 @@ section {
 }
 
 .tour-info h3 {
-  font-size: 26px;
+  font-size: 25px;
   color: var(--emerald-900);
   margin-bottom: 10px;
   line-height: 1.2;
@@ -753,7 +655,6 @@ section {
   border-bottom: 1.5px solid var(--gold-500);
   padding-bottom: 4px;
   align-self: flex-start;
-  transition: color 0.25s ease, border-color 0.25s ease;
 }
 
 [lang="ka"] .tour-link,
@@ -763,14 +664,9 @@ section {
   font-size: 13.5px;
 }
 
-.tour-link:hover {
-  color: var(--gold-600);
-  border-color: var(--emerald-900);
-}
-
 .signature-divider {
   max-width: 1240px;
-  margin: 68px auto 34px;
+  margin: 56px auto 28px;
   text-align: center;
   position: relative;
 }
@@ -841,7 +737,7 @@ section {
   grid-template-columns: repeat(3, 1fr);
   gap: 22px;
   max-width: 1240px;
-  margin: 0 auto 56px;
+  margin: 0 auto 48px;
 }
 
 .outbound-pillar-card {
@@ -852,7 +748,6 @@ section {
   box-shadow: var(--shadow-soft);
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
 }
 
 .outbound-pillar-media {
@@ -869,10 +764,7 @@ section {
 }
 
 .outbound-pillar-body {
-  padding: 24px 24px 26px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  padding: 22px 24px 24px;
   flex: 1;
 }
 
@@ -907,7 +799,7 @@ section {
 .destinations-header {
   text-align: center;
   max-width: 720px;
-  margin: 0 auto 32px;
+  margin: 0 auto 28px;
 }
 
 .destinations-header h3 {
@@ -926,7 +818,7 @@ section {
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
   max-width: 1240px;
-  margin: 0 auto 44px;
+  margin: 0 auto 40px;
 }
 
 .destination-card {
@@ -937,12 +829,6 @@ section {
   box-shadow: var(--shadow-soft);
   display: flex;
   flex-direction: column;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.destination-card:hover {
-  transform: translateY(-6px);
-  box-shadow: var(--shadow-hover);
 }
 
 .destination-media {
@@ -950,12 +836,6 @@ section {
   height: 170px;
   overflow: hidden;
   background: linear-gradient(135deg, var(--emerald-900), var(--emerald-800));
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--gold-400);
-  font-family: var(--font-display);
-  font-size: 20px;
 }
 
 .destination-media img {
@@ -969,7 +849,7 @@ section {
   position: absolute;
   bottom: 12px;
   inset-inline-start: 12px;
-  background: rgba(10, 31, 29, 0.86);
+  background: rgba(10, 31, 29, 0.88);
   color: var(--gold-400);
   border: 1px solid rgba(201, 166, 107, 0.45);
   padding: 4px 11px;
@@ -987,7 +867,7 @@ section {
 }
 
 .destination-body {
-  padding: 22px 24px 24px;
+  padding: 22px 24px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -1012,10 +892,9 @@ section {
   background: linear-gradient(135deg, var(--emerald-900), var(--emerald-950));
   color: #ffffff;
   border-radius: var(--radius-lg);
-  padding: 40px 32px;
+  padding: 36px 28px;
   text-align: center;
   border: 1px solid rgba(201, 166, 107, 0.35);
-  box-shadow: var(--shadow-soft);
 }
 
 .brand-statement {
@@ -1024,7 +903,6 @@ section {
   font-style: italic;
   color: var(--gold-400);
   margin-bottom: 10px;
-  line-height: 1.25;
 }
 
 [lang="ka"] .brand-statement {
@@ -1043,7 +921,8 @@ section {
   color: #ffffff;
 }
 
-.charter-section .section-heading small {
+.charter-section .section-heading small,
+.charter-section .section-heading p {
   color: var(--gold-400);
 }
 
@@ -1052,7 +931,6 @@ section {
 }
 
 .charter-section .section-heading p {
-  color: var(--gold-400);
   font-family: var(--font-display);
   font-size: clamp(20px, 2.4vw, 27px);
   font-style: italic;
@@ -1064,30 +942,27 @@ section {
 
 .charter-hero-photo {
   max-width: 860px;
-  margin: -22px auto 34px;
+  margin: -18px auto 30px;
   border-radius: var(--radius-lg);
   overflow: hidden;
   border: 1.5px solid rgba(201, 166, 107, 0.45);
-  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.38);
   background: var(--emerald-950);
 }
 
 .charter-hero-photo img {
   width: 100%;
-  max-height: 410px;
+  max-height: 400px;
   object-fit: cover;
   display: block;
 }
 
 .charter-intro-box {
   max-width: 1040px;
-  margin: 0 auto 48px;
+  margin: 0 auto 40px;
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(201, 166, 107, 0.3);
   border-radius: var(--radius-lg);
-  padding: 34px 32px;
-  display: grid;
-  gap: 14px;
+  padding: 28px;
 }
 
 .charter-intro-box p {
@@ -1101,7 +976,7 @@ section {
   grid-template-columns: repeat(3, 1fr);
   gap: 22px;
   max-width: 1240px;
-  margin: 0 auto 48px;
+  margin: 0 auto 40px;
 }
 
 .charter-card {
@@ -1111,16 +986,10 @@ section {
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  transition: transform 0.3s ease, border-color 0.3s ease;
-}
-
-.charter-card:hover {
-  transform: translateY(-5px);
-  border-color: var(--gold-400);
 }
 
 .charter-card-media {
-  height: 165px;
+  height: 170px;
   overflow: hidden;
   background: rgba(10, 31, 29, 0.65);
 }
@@ -1133,10 +1002,10 @@ section {
 }
 
 .charter-card-body {
-  padding: 24px 24px 26px;
+  padding: 22px 24px 24px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 
 .charter-num {
@@ -1149,7 +1018,6 @@ section {
 .charter-card h3 {
   font-size: 23px;
   color: #ffffff;
-  line-height: 1.25;
 }
 
 .charter-card p {
@@ -1160,35 +1028,35 @@ section {
 .charter-how-grid {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
-  gap: 26px;
+  gap: 24px;
   max-width: 1240px;
-  margin: 0 auto 44px;
+  margin: 0 auto 38px;
 }
 
 .charter-panel {
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(201, 166, 107, 0.3);
   border-radius: var(--radius-lg);
-  padding: 32px 28px;
+  padding: 28px;
 }
 
 .charter-panel h3 {
   font-size: 28px;
   color: var(--gold-400);
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 
 .charter-panel p {
   color: rgba(255, 255, 255, 0.88);
   font-size: 14.5px;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .charter-req-list {
   list-style: none;
   display: grid;
   gap: 9px;
-  margin: 14px 0 18px;
+  margin: 14px 0 12px;
 }
 
 .charter-req-list li {
@@ -1212,9 +1080,7 @@ section {
 }
 
 .charter-taglines {
-  margin-top: 22px;
-  display: grid;
-  gap: 6px;
+  margin-top: 20px;
 }
 
 .charter-taglines p {
@@ -1244,7 +1110,7 @@ section {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 28px 24px;
+  padding: 26px 24px;
   box-shadow: var(--shadow-soft);
 }
 
@@ -1270,7 +1136,7 @@ section {
 
 .booking-form {
   background: var(--surface);
-  padding: 40px 36px;
+  padding: 36px 32px;
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-soft);
   border: 1px solid var(--border);
@@ -1321,16 +1187,6 @@ textarea {
   font-family: inherit;
   font-size: 14.5px;
   color: var(--ink);
-  transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
-}
-
-input:focus,
-select:focus,
-textarea:focus {
-  outline: none;
-  background: #ffffff;
-  border-color: var(--emerald-800);
-  box-shadow: 0 0 0 3px rgba(27, 70, 66, 0.12);
 }
 
 textarea {
@@ -1394,12 +1250,6 @@ textarea {
   border-radius: var(--radius-md);
   padding: 18px 24px;
   min-width: 240px;
-  transition: transform 0.25s ease, border-color 0.25s ease;
-}
-
-.contact-pill:hover {
-  transform: translateY(-3px);
-  border-color: var(--gold-400);
 }
 
 .contact-pill span {
@@ -1434,13 +1284,13 @@ textarea {
 .ecosystem {
   background: var(--ivory);
   text-align: center;
-  padding-top: 76px;
-  padding-bottom: 76px;
+  padding-top: 68px;
+  padding-bottom: 68px;
 }
 
 .ecosystem-hub-card {
   max-width: 880px;
-  margin: 0 auto 28px;
+  margin: 0 auto;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
@@ -1459,7 +1309,6 @@ textarea {
   object-fit: cover;
   border: 2px solid var(--gold-500);
   background: var(--emerald-950);
-  box-shadow: 0 10px 24px rgba(10, 31, 29, 0.16);
 }
 
 .ecosystem-hub-card h3 {
@@ -1491,19 +1340,12 @@ textarea {
   font-weight: 700;
   letter-spacing: 1px;
   box-shadow: var(--shadow-soft);
-  transition: all 0.25s ease;
 }
 
 [lang="ka"] .ecosystem-links a,
 [dir="rtl"] .ecosystem-links a {
   letter-spacing: 0;
   font-size: 13.5px;
-}
-
-.ecosystem-links a:hover {
-  background: var(--emerald-900);
-  color: var(--gold-400);
-  transform: translateY(-2px);
 }
 
 footer {
@@ -1536,26 +1378,12 @@ footer strong {
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
   opacity: 0;
   visibility: hidden;
-  transform: translateY(12px);
-  transition: all 0.28s ease;
   z-index: 900;
 }
 
 .back-to-top.visible {
   opacity: 1;
   visibility: visible;
-  transform: translateY(0);
-}
-
-.reveal {
-  opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
 }
 
 @media (max-width: 1120px) {
@@ -1584,16 +1412,11 @@ footer strong {
     padding: 24px;
     gap: 16px;
     border-bottom: 1px solid rgba(201, 166, 107, 0.3);
-    transform: translateY(-130%);
-    opacity: 0;
-    pointer-events: none;
-    transition: all 0.3s ease;
+    display: none;
   }
 
   nav.open {
-    transform: translateY(0);
-    opacity: 1;
-    pointer-events: auto;
+    display: flex;
   }
 
   .hero-pillars,
@@ -1625,7 +1448,7 @@ footer strong {
   .intro-card,
   .charter-intro-box,
   .charter-panel {
-    padding: 26px 20px;
+    padding: 24px 18px;
   }
 }
 </style>
@@ -1717,7 +1540,7 @@ footer strong {
   </section>
 
   <section class="intro" id="about">
-    <div class="intro-card reveal">
+    <div class="intro-card">
       <p class="intro-text" data-i18n="intro_quote">
         „ქართულ მასპინძლობასა და სანდო პარტნიორებზე დაფუძნებული მოგზაურობები — ზრუნვით, სიცხადითა და კონფიდენციალურობით.“
       </p>
@@ -1744,17 +1567,17 @@ footer strong {
   </section>
 
   <section class="tours" id="tours">
-    <div class="section-heading reveal">
+    <div class="section-heading">
       <small data-i18n="tours_small">საქართველო</small>
       <h2 data-i18n="tours_h2">აღმოაჩინე საქართველო</h2>
       <p data-i18n="tours_p">კერძო მარშრუტები მაღალმთიან ხეობებში, ლიტერატურულ მემკვიდრეობასა და ცოცხალ ტრადიციებში.</p>
     </div>
 
     <div class="tour-grid">
-      <article class="tour-card reveal">
+      <article class="tour-card">
         <div class="tour-card-media">
           <span class="duration-pill" data-i18n="t1_pill">ჩარგალი · ფშავი</span>
-          <img src="Screenshot_20261201_192622_Gallery.jpg" alt="Chargali" loading="lazy">
+          <img src="Screenshot_20261201_192622_Gallery.jpg" alt="Chargali">
         </div>
         <div class="tour-info">
           <div>
@@ -1765,10 +1588,10 @@ footer strong {
         </div>
       </article>
 
-      <article class="tour-card reveal">
+      <article class="tour-card">
         <div class="tour-card-media">
           <span class="duration-pill" data-i18n="t2_pill">მაღალმთიანეთი</span>
-          <img src="Screenshot_20261106_164300_ChatGPT.jpg" alt="Kazbegi" loading="lazy">
+          <img src="Screenshot_20261106_164300_ChatGPT.jpg" alt="Kazbegi">
         </div>
         <div class="tour-info">
           <div>
@@ -1779,10 +1602,10 @@ footer strong {
         </div>
       </article>
 
-      <article class="tour-card reveal">
+      <article class="tour-card">
         <div class="tour-card-media">
           <span class="duration-pill" data-i18n="t3_pill">სუფრა და მასპინძლობა</span>
-          <img src="file_00000000d518820e9dc464b24bda4ee4.png" alt="Supra" loading="lazy">
+          <img src="file_00000000d518820e9dc464b24bda4ee4.png" alt="Supra">
         </div>
         <div class="tour-info">
           <div>
@@ -1794,14 +1617,14 @@ footer strong {
       </article>
     </div>
 
-    <div class="signature-divider reveal">
+    <div class="signature-divider">
       <span data-i18n="sig_div">გამორჩეული აქტივობები საქართველოში</span>
     </div>
 
     <div class="tour-grid">
-      <article class="tour-card signature-card reveal">
+      <article class="tour-card signature-card">
         <div class="tour-card-media">
-          <img src="file_0000000063d4821195e5cd40c747a1d5.png" alt="Horseback Riding" loading="lazy">
+          <img src="file_0000000063d4821195e5cd40c747a1d5.png" alt="Horseback Riding">
         </div>
         <div class="tour-info">
           <div>
@@ -1816,9 +1639,9 @@ footer strong {
         </div>
       </article>
 
-      <article class="tour-card signature-card reveal">
+      <article class="tour-card signature-card">
         <div class="tour-card-media">
-          <img src="file_0000000014408211b33bac4432c295f6.png" alt="River Rafting" loading="lazy">
+          <img src="file_0000000014408211b33bac4432c295f6.png" alt="River Rafting">
         </div>
         <div class="tour-info">
           <div>
@@ -1833,9 +1656,9 @@ footer strong {
         </div>
       </article>
 
-      <article class="tour-card signature-card reveal">
+      <article class="tour-card signature-card">
         <div class="tour-card-media">
-          <img src="Screenshot_20261204_224628_Facebook.jpg" alt="Custom Routes" loading="lazy">
+          <img src="Screenshot_20261204_224628_Facebook.jpg" alt="Custom Routes">
         </div>
         <div class="tour-info">
           <div>
@@ -1853,67 +1676,61 @@ footer strong {
   </section>
 
   <section class="outbound-section" id="outbound">
-    <div class="section-heading reveal">
+    <div class="section-heading">
       <small data-i18n="out_small">საერთაშორისო მიმართულებები</small>
       <h2 data-i18n="out_h2">ახლო აღმოსავლეთი და ეგზოტიკური აფრიკა</h2>
       <p data-i18n="out_p">პირადად დაგეგმილი მარშრუტები ადგილობრივი მხარდაჭერით ან თანმხლები წარმომადგენლით.</p>
     </div>
 
-    <div class="outbound-feature-banner reveal">
-      <img src="file_00000000f1a08211803ee8b1c248bcfe.png" alt="Two Roots Travel Georgia — Business, MICE &amp; Global Travel" loading="lazy">
+    <div class="outbound-feature-banner">
+      <img src="file_00000000f1a08211803ee8b1c248bcfe.png" alt="Two Roots Travel Georgia — Business, MICE &amp; Global Travel">
     </div>
 
     <div class="outbound-pillars">
-      <div class="outbound-pillar-card reveal">
+      <div class="outbound-pillar-card">
         <div class="outbound-pillar-media">
-          <img src="file_0000000077b482118434acc202ad1e5d.png" alt="Safari &amp; Nature" loading="lazy">
+          <img src="file_0000000077b482118434acc202ad1e5d.png" alt="Safari &amp; Nature">
         </div>
         <div class="outbound-pillar-body">
-          <div>
-            <span class="outbound-pillar-badge" data-i18n="op1_badge">ეგზოტიკური აფრიკა</span>
-            <h3 data-i18n="op1_h3">საფარი და ბუნება</h3>
-            <p data-i18n="op1_p">მარშრუტები კენიაში, უგანდაში, ტანზანიასა და ეგვიპტეში სანდო ადგილობრივი მხარდაჭერით.</p>
-          </div>
+          <span class="outbound-pillar-badge" data-i18n="op1_badge">ეგზოტიკური აფრიკა</span>
+          <h3 data-i18n="op1_h3">საფარი და ბუნება</h3>
+          <p data-i18n="op1_p">მარშრუტები კენიაში, უგანდაში, ტანზანიასა და ეგვიპტეში სანდო ადგილობრივი მხარდაჭერით.</p>
         </div>
       </div>
 
-      <div class="outbound-pillar-card reveal">
+      <div class="outbound-pillar-card">
         <div class="outbound-pillar-media">
-          <img src="file_00000000e4b482119c3bd53e837c4a6c.png" alt="Desert &amp; Modernity" loading="lazy">
+          <img src="file_00000000e4b482119c3bd53e837c4a6c.png" alt="Desert &amp; Modernity">
         </div>
         <div class="outbound-pillar-body">
-          <div>
-            <span class="outbound-pillar-badge" data-i18n="op2_badge">ახლო აღმოსავლეთი</span>
-            <h3 data-i18n="op2_h3">უდაბნო და თანამედროვეობა</h3>
-            <p data-i18n="op2_p">მარშრუტები დუბაისა და იორდანიაში კულტურის, ბუნებისა და კომფორტის შერწყმით.</p>
-          </div>
+          <span class="outbound-pillar-badge" data-i18n="op2_badge">ახლო აღმოსავლეთი</span>
+          <h3 data-i18n="op2_h3">უდაბნო და თანამედროვეობა</h3>
+          <p data-i18n="op2_p">მარშრუტები დუბაისა და იორდანიაში კულტურის, ბუნებისა და კომფორტის შერწყმით.</p>
         </div>
       </div>
 
-      <div class="outbound-pillar-card reveal">
+      <div class="outbound-pillar-card">
         <div class="outbound-pillar-media">
-          <img src="Screenshot_20261209_000150_ChatGPT.jpg" alt="Local Support &amp; Transfers" loading="lazy">
+          <img src="Screenshot_20261209_000150_ChatGPT.jpg" alt="Local Support &amp; Transfers">
         </div>
         <div class="outbound-pillar-body">
-          <div>
-            <span class="outbound-pillar-badge" data-i18n="op3_badge">კოორდინაცია</span>
-            <h3 data-i18n="op3_h3">ადგილობრივი მხარდაჭერა</h3>
-            <p data-i18n="op3_p">გამართული ლოგისტიკა და პირდაპირი კომუნიკაცია მგზავრობის ყველა ეტაპზე.</p>
-          </div>
+          <span class="outbound-pillar-badge" data-i18n="op3_badge">კოორდინაცია</span>
+          <h3 data-i18n="op3_h3">ადგილობრივი მხარდაჭერა</h3>
+          <p data-i18n="op3_p">გამართული ლოგისტიკა და პირდაპირი კომუნიკაცია მგზავრობის ყველა ეტაპზე.</p>
         </div>
       </div>
     </div>
 
-    <div class="destinations-header reveal">
+    <div class="destinations-header">
       <h3 data-i18n="dest_h3">მიმართულებები</h3>
       <p data-i18n="dest_p">აირჩიეთ სასურველი ქვეყანა ინდივიდუალური მოთხოვნის ფორმაში გადასასვლელად.</p>
     </div>
 
     <div class="destinations-grid">
-      <article class="destination-card reveal">
+      <article class="destination-card">
         <div class="destination-media">
           <span class="region-tag" data-i18n="reg_ea">აღმოსავლეთ აფრიკა</span>
-          <img src="file_0000000077b482118434acc202ad1e5d.png" alt="Kenya" loading="lazy">
+          <img src="file_0000000077b482118434acc202ad1e5d.png" alt="Kenya">
         </div>
         <div class="destination-body">
           <div>
@@ -1924,10 +1741,10 @@ footer strong {
         </div>
       </article>
 
-      <article class="destination-card reveal">
+      <article class="destination-card">
         <div class="destination-media">
           <span class="region-tag" data-i18n="reg_ea">აღმოსავლეთ აფრიკა</span>
-          <img src="file_00000000311482119bb9a60fa70fd6ab.png" alt="Uganda" loading="lazy">
+          <img src="file_00000000311482119bb9a60fa70fd6ab.png" alt="Uganda">
         </div>
         <div class="destination-body">
           <div>
@@ -1938,10 +1755,10 @@ footer strong {
         </div>
       </article>
 
-      <article class="destination-card reveal">
+      <article class="destination-card">
         <div class="destination-media">
           <span class="region-tag" data-i18n="reg_ea">აღმოსავლეთ აფრიკა</span>
-          <img src="file_000000009090821195a8fd0b1d17a9ba.png" alt="Tanzania" loading="lazy">
+          <img src="file_000000009090821195a8fd0b1d17a9ba.png" alt="Tanzania">
         </div>
         <div class="destination-body">
           <div>
@@ -1952,10 +1769,10 @@ footer strong {
         </div>
       </article>
 
-      <article class="destination-card reveal">
+      <article class="destination-card">
         <div class="destination-media">
           <span class="region-tag" data-i18n="reg_na">ჩრდილოეთ აფრიკა</span>
-          <img src="file_00000000488882119be3ce6b40bf8e3e.png" alt="Egypt" loading="lazy">
+          <img src="file_00000000488882119be3ce6b40bf8e3e.png" alt="Egypt">
         </div>
         <div class="destination-body">
           <div>
@@ -1966,10 +1783,10 @@ footer strong {
         </div>
       </article>
 
-      <article class="destination-card reveal">
+      <article class="destination-card">
         <div class="destination-media">
           <span class="region-tag" data-i18n="reg_me">ახლო აღმოსავლეთი</span>
-          <img src="file_00000000e4b482119c3bd53e837c4a6c.png" alt="Dubai" loading="lazy">
+          <img src="file_00000000e4b482119c3bd53e837c4a6c.png" alt="Dubai">
         </div>
         <div class="destination-body">
           <div>
@@ -1980,10 +1797,10 @@ footer strong {
         </div>
       </article>
 
-      <article class="destination-card reveal">
+      <article class="destination-card">
         <div class="destination-media">
           <span class="region-tag" data-i18n="reg_me">ახლო აღმოსავლეთი</span>
-          <img src="file_00000000a33c8211894fcb81bf6c32e8.png" alt="Jordan" loading="lazy">
+          <img src="file_00000000a33c8211894fcb81bf6c32e8.png" alt="Jordan">
         </div>
         <div class="destination-body">
           <div>
@@ -1995,7 +1812,7 @@ footer strong {
       </article>
     </div>
 
-    <div class="outbound-closing reveal">
+    <div class="outbound-closing">
       <div class="brand-statement" data-i18n="out_statement">ადგილობრივი მხარდაჭერით — ან თანმხლები წარმომადგენლით.</div>
       <p data-i18n="out_close_p">მოგვწერეთ სასურველი თარიღები და მიმართულება ინდივიდუალური შეთავაზებისთვის.</p>
       <div class="hero-buttons">
@@ -2005,26 +1822,26 @@ footer strong {
   </section>
 
   <section class="charter-section" id="charter">
-    <div class="section-heading reveal">
+    <div class="section-heading">
       <small data-i18n="ch_small">კერძო ავიაცია</small>
       <h2 data-i18n="ch_h2">კერძო ავიაცია და ექსკლუზიური მგზავრობა</h2>
       <p data-i18n="ch_p">კონფიდენციალური ფრენების კოორდინაცია და გამართული მარშრუტები.</p>
     </div>
 
-    <div class="charter-hero-photo reveal">
-      <img src="Screenshot_20261209_000414_ChatGPT.jpg" alt="Private Aviation" loading="lazy">
+    <div class="charter-hero-photo">
+      <img src="Screenshot_20261209_000414_ChatGPT.jpg" alt="Private Aviation">
     </div>
 
-    <div class="charter-intro-box reveal">
+    <div class="charter-intro-box">
       <p data-i18n="ch_intro">
         ვუზრუნველყოფთ კერძო ავიაციის მოთხოვნების კოორდინაციასა და ინდივიდუალურ მარშრუტებს საქართველოს, ახლო აღმოსავლეთისა და აფრიკის მიმართულებებით.
       </p>
     </div>
 
     <div class="charter-services-grid">
-      <div class="charter-card reveal">
+      <div class="charter-card">
         <div class="charter-card-media">
-          <img src="file_000000001e6c821185f5e20e6c84b855.png" alt="Charter Coordination" loading="lazy">
+          <img src="file_000000001e6c821185f5e20e6c84b855.png" alt="Charter Coordination">
         </div>
         <div class="charter-card-body">
           <span class="charter-num">01</span>
@@ -2033,9 +1850,9 @@ footer strong {
         </div>
       </div>
 
-      <div class="charter-card reveal">
+      <div class="charter-card">
         <div class="charter-card-media">
-          <img src="Screenshot_20261209_000150_ChatGPT.jpg" alt="Ground Transfers" loading="lazy">
+          <img src="Screenshot_20261209_000150_ChatGPT.jpg" alt="Ground Transfers">
         </div>
         <div class="charter-card-body">
           <span class="charter-num">02</span>
@@ -2044,9 +1861,9 @@ footer strong {
         </div>
       </div>
 
-      <div class="charter-card reveal">
+      <div class="charter-card">
         <div class="charter-card-media">
-          <img src="Screenshot_20261106_164300_ChatGPT.jpg" alt="Multi-Stop Itineraries" loading="lazy">
+          <img src="Screenshot_20261106_164300_ChatGPT.jpg" alt="Multi-Stop Itineraries">
         </div>
         <div class="charter-card-body">
           <span class="charter-num">03</span>
@@ -2057,7 +1874,7 @@ footer strong {
     </div>
 
     <div class="charter-how-grid">
-      <div class="charter-panel reveal">
+      <div class="charter-panel">
         <h3 data-i18n="chw_h3">როგორ მუშაობს მოთხოვნა</h3>
         <p data-i18n="chw_p">მოგვაწოდეთ მარშრუტი, თარიღები და მგზავრების დეტალები — გადავამოწმებთ შესაძლებლობებს და მოგაწვდით პასუხს.</p>
         <ul class="charter-req-list">
@@ -2067,7 +1884,7 @@ footer strong {
         </ul>
       </div>
 
-      <div class="charter-panel reveal">
+      <div class="charter-panel">
         <h3 data-i18n="chd_h3">პირდაპირი კავშირი</h3>
         <p data-i18n="chd_p">ფრენებისა და ინდივიდუალური მარშრუტების საკითხზე დაგვიკავშირდით:</p>
         <p><strong data-i18n="lbl_wa_short">WhatsApp / ტელეფონი:</strong> +995 599 42 67 82</p>
@@ -2075,7 +1892,7 @@ footer strong {
       </div>
     </div>
 
-    <div class="charter-cta-wrap reveal">
+    <div class="charter-cta-wrap">
       <a href="#booking" class="button" data-preset="Private Aviation Charter" data-i18n="ch_cta">ჩარტერის მოთხოვნა</a>
       <div class="charter-taglines">
         <p data-i18n="ch_tag">ორი ფესვი. ერთი გზა.</p>
@@ -2084,22 +1901,22 @@ footer strong {
   </section>
 
   <section class="about-section">
-    <div class="section-heading reveal">
+    <div class="section-heading">
       <small data-i18n="ab_small">ჩვენი სტანდარტი</small>
       <h2 data-i18n="ab_h2">როგორ ვმუშაობთ</h2>
       <p data-i18n="ab_p">სიცხადე, პირადი ყურადღება და სანდო ლოკალური კოორდინაცია.</p>
     </div>
 
     <div class="about-values-grid">
-      <div class="about-value-card reveal">
+      <div class="about-value-card">
         <h3 data-i18n="av1_h3">ინდივიდუალური დაგეგმვა</h3>
         <p data-i18n="av1_p">თითოეული მოგზაურობა იგეგმება სტუმრის ტემპის, ინტერესებისა და ჯგუფის საჭიროებების მიხედვით.</p>
       </div>
-      <div class="about-value-card reveal">
+      <div class="about-value-card">
         <h3 data-i18n="av2_h3">სანდო ქსელი</h3>
         <p data-i18n="av2_p">ვმუშაობთ გამოცდილ ადგილობრივ მასპინძლებთან, მძღოლებთან და პარტნიორებთან.</p>
       </div>
-      <div class="about-value-card reveal">
+      <div class="about-value-card">
         <h3 data-i18n="av3_h3">პირდაპირი კომუნიკაცია</h3>
         <p data-i18n="av3_p">სწრაფი და გასაგები კონტაქტი WhatsApp-ით და ელფოსტით ზედმეტი შუამავლების გარეშე.</p>
       </div>
@@ -2107,14 +1924,14 @@ footer strong {
   </section>
 
   <section class="booking" id="booking">
-    <div class="section-heading reveal">
+    <div class="section-heading">
       <small data-i18n="bk_small">მოთხოვნა და დაჯავშნა</small>
       <h2 data-i18n="bk_h2">დაგეგმე მოგზაურობა</h2>
       <p data-i18n="bk_p">შეავსეთ ფორმა და გამოგზავნეთ მოთხოვნა WhatsApp-ით ან ელფოსტით.</p>
     </div>
 
     <div class="booking-wrapper">
-      <form class="booking-form reveal" id="bookingForm" onsubmit="return false;">
+      <form class="booking-form" id="bookingForm" onsubmit="return false;">
         <div class="form-group">
           <label for="f_name" data-i18n="f_name_lbl">სახელი და გვარი</label>
           <input id="f_name" type="text" data-ph="f_name_ph" placeholder="თქვენი სახელი">
@@ -2173,13 +1990,13 @@ footer strong {
   </section>
 
   <section class="contact" id="contact">
-    <div class="section-heading reveal">
+    <div class="section-heading">
       <small data-i18n="ct_small">პირდაპირი კონტაქტი</small>
       <h2 data-i18n="ct_h2">დაგვიკავშირდით</h2>
       <p data-i18n="ct_p">პირდაპირი კავშირი WhatsApp-ით, ტელეფონით ან ელფოსტით.</p>
     </div>
 
-    <div class="contact-cards reveal">
+    <div class="contact-cards">
       <a href="https://wa.me/995599426782" target="_blank" rel="noopener" class="contact-pill">
         <span data-i18n="lbl_wa_short">WhatsApp / ტელეფონი</span>
         <strong>+995 599 42 67 82</strong>
@@ -2190,14 +2007,14 @@ footer strong {
       </a>
     </div>
 
-    <div class="contact-quick-btns reveal">
+    <div class="contact-quick-btns">
       <a href="https://wa.me/995599426782" target="_blank" rel="noopener" class="button-whatsapp" data-i18n="open_wa">WhatsApp-ის გახსნა</a>
       <a href="mailto:tworoots.travel.georgia@gmail.com?subject=Two%20Roots%20Travel%20Georgia%20Inquiry" class="button-email" data-i18n="open_em">ელფოსტის გაგზავნა</a>
     </div>
   </section>
 
   <section class="ecosystem">
-    <div class="ecosystem-hub-card reveal">
+    <div class="ecosystem-hub-card">
       <img src="Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots Ecosystem Logo" class="ecosystem-logo-img">
       <h3>Two Roots Travel Georgia</h3>
       <p data-i18n="eco_p">ადგილობრივი ფესვებისა და საერთაშორისო მიმართულებების დაკავშირება.</p>
@@ -2229,15 +2046,6 @@ footer strong {
   const directionSelect = document.getElementById("f_direction");
   const charterFields = document.getElementById("charterFields");
   const feedbackEl = document.getElementById("formFeedback");
-
-  document.querySelectorAll("img").forEach(img => {
-    img.addEventListener("error", () => {
-      const src = img.getAttribute("src") || "";
-      if (!src || src.includes("?v=")) return;
-      const sep = src.includes("?") ? "&" : "?";
-      img.setAttribute("src", `${src}${sep}v=${Date.now()}`);
-    }, { once: true });
-  });
 
   function onScroll() {
     const scrollTop = window.scrollY || document.documentElement.scrollTop;
@@ -2691,21 +2499,6 @@ footer strong {
       showFeedback(strings.fb_em);
       window.location.href = `mailto:${TARGET_EMAIL}?subject=${subject}&body=${body}`;
     });
-  }
-
-  const revealEls = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window) {
-    const obs = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          obs.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.1 });
-    revealEls.forEach(el => obs.observe(el));
-  } else {
-    revealEls.forEach(el => el.classList.add("visible"));
   }
 })();
 </script>
