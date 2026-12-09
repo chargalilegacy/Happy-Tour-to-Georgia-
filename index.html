@@ -1154,6 +1154,22 @@ section {
   margin: 0 auto;
 }
 
+.booking-media {
+  margin-bottom: 22px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1.5px solid var(--border);
+  box-shadow: var(--shadow-soft);
+  background: var(--surface);
+}
+
+.booking-media img {
+  width: 100%;
+  max-height: 340px;
+  object-fit: cover;
+  display: block;
+}
+
 .booking-form {
   background: var(--surface);
   padding: 36px 32px;
@@ -1207,6 +1223,14 @@ textarea {
   font-family: inherit;
   font-size: 14.5px;
   color: var(--ink);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--gold-600);
+  background: #ffffff;
 }
 
 textarea {
@@ -1934,7 +1958,7 @@ footer strong {
         </div>
         <div class="about-value-body">
           <h3 data-i18n="av1_h3">ინდივიდუალური დაგეგმვა</h3>
-          <p data-i18n="av1_p">თითოეული მოგზაურობა იგეგმება სტუმრის ტემპის, ინტერესებისა და ჯგუფის საჭიროებების მიხედვით.</p>
+          <p data-i18n="av1_p">თითოეული მოგზაურობა იგეგმება სტუმრის ტემპის, ინტერესებისა და ჯგუფის საჭიროებების მიხედვით</p>
         </div>
       </div>
 
@@ -1962,6 +1986,10 @@ footer strong {
     </div>
 
     <div class="booking-wrapper">
+      <div class="booking-media">
+        <img src="file_0000000029c08211a896d6181f64331f.png" alt="Plan Your Journey — Two Roots Travel Georgia">
+      </div>
+
       <form class="booking-form" id="bookingForm" onsubmit="return false;">
         <div class="form-group">
           <label for="f_name" data-i18n="f_name_lbl">სახელი და გვარი</label>
@@ -2128,6 +2156,10 @@ footer strong {
           }
         }
       }
+      const nameInput = document.getElementById("f_name");
+      if (nameInput) {
+        setTimeout(() => nameInput.focus({ preventScroll: true }), 180);
+      }
     });
   });
 
@@ -2210,7 +2242,8 @@ footer strong {
       ct_small: "პირდაპირი კონტაქტი", ct_h2: "დაგვიკავშირდით", ct_p: "პირდაპირი კავშირი WhatsApp-ით, ტელეფონით ან ელფოსტით.",
       open_wa: "WhatsApp-ის გახსნა", open_em: "ელფოსტის გაგზავნა",
       eco_p: "ადგილობრივი ფესვებისა და საერთაშორისო მიმართულებების დაკავშირება.",
-      fb_wa: "იხსნება WhatsApp...", fb_em: "იხსნება საფოსტო აპლიკაცია..."
+      fb_wa: "იხსნება WhatsApp...",
+      fb_em: "იხსნება საფოსტო აპლიკაცია... (tworoots.travel.georgia@gmail.com)"
     },
     en: {
       dir: "ltr",
@@ -2290,7 +2323,8 @@ footer strong {
       ct_small: "DIRECT CONTACT", ct_h2: "Get in Touch", ct_p: "Reach us directly via WhatsApp, phone, or email.",
       open_wa: "Open WhatsApp", open_em: "Send Email",
       eco_p: "Connecting local roots with international destinations.",
-      fb_wa: "Opening WhatsApp...", fb_em: "Opening email client..."
+      fb_wa: "Opening WhatsApp...",
+      fb_em: "Opening email client... (tworoots.travel.georgia@gmail.com)"
     },
     ru: {
       dir: "ltr",
@@ -2370,7 +2404,8 @@ footer strong {
       ct_small: "ПРЯМЫЕ КОНТАКТЫ", ct_h2: "Свяжитесь с нами", ct_p: "Прямая связь через WhatsApp, телефон или электронную почту.",
       open_wa: "Открыть WhatsApp", open_em: "Написать на Email",
       eco_p: "Связываем локальные корни с международными направлениями.",
-      fb_wa: "Открывается WhatsApp...", fb_em: "Открывается почтовый клиент..."
+      fb_wa: "Открывается WhatsApp...",
+      fb_em: "Открывается почтовый клиент... (tworoots.travel.georgia@gmail.com)"
     },
     ar: {
       dir: "rtl",
@@ -2450,7 +2485,8 @@ footer strong {
       ct_small: "تواصل مباشر", ct_h2: "تواصل معنا", ct_p: "تواصل معنا مباشرة عبر واتساب أو الهاتف أو البريد الإلكتروني.",
       open_wa: "فتح واتساب", open_em: "إرسال بريد إلكتروني",
       eco_p: "ربط الجذور المحلية بالوجهات الدولية.",
-      fb_wa: "جارٍ فتح واتساب...", fb_em: "جارٍ فتح البريد الإلكتروني..."
+      fb_wa: "جارٍ فتح واتساب...",
+      fb_em: "جارٍ فتح البريد الإلكتروني... (tworoots.travel.georgia@gmail.com)"
     }
   };
 
