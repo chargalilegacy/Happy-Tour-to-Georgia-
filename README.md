@@ -1,44 +1,46 @@
-# Two Roots Travel Georgia
+# TWO ROOTS TRAVEL GEORGIA
 
-> **From Georgia to the world — and from the world to Georgia.**  
-> *Two roots. One journey.*
+[![Two Roots Travel](https://img.shields.io/badge/TWO_ROOTS-Travel_Georgia-c9a66b?style=for-the-badge)](https://chargalilegacy.github.io/Two-Roots-Travel-Georgia/)
+[![Chargali Legacy](https://img.shields.io/badge/CHARGALI_LEGACY-Blog-0a1f1d?style=for-the-badge)](https://chargali-legacy.blogspot.com/?m=1)
+[![Chargali Select](https://img.shields.io/badge/CHARGALI_SELECT-Platform-11302d?style=for-the-badge)](https://chargalilegacy.github.io/chargali-select/)
 
-Official web platform for **Two Roots Travel Georgia** — an integrated travel and aviation brand connecting Georgian hospitality with international destinations across the Middle East and Africa.
+> **ერთი ბრენდი · სამი მიმართულება**  
+> **One Brand · Three Directions**
 
----
-
-## Overview
-
-**Two Roots Travel Georgia** operates across three core pillars within a single ecosystem:
-
-1. **Inbound Tourism (Georgia)**  
-   Bespoke private journeys across Georgia’s highlands, literary landmarks, and living culinary traditions — featuring routes through **Chargali (Vazha-Pshavela's homeland)**, **Kazbegi**, traditional **Supra** experiences, mountain horseback riding, and river rafting.
-2. **Outbound & International Routes (Middle East & Africa)**  
-   Personally coordinated regional and exotic itineraries across **Kenya**, **Uganda**, **Tanzania**, **Egypt**, **Dubai**, and **Jordan**, delivered with trusted local ground support or an accompanying representative.
-3. **Private Aviation & Exclusive Travel**  
-   Discreet charter flight coordination, synchronized ground transfers, and multi-stop regional air-and-land itineraries.
+Inbound journeys across Georgia, international itineraries across the Middle East and exotic Africa, and private aviation charter coordination — with four-language support (`KA`, `EN`, `RU`, `AR`) and RTL layout support for Arabic.
 
 ---
 
-## Key Features
+## Quick Links
 
-- **Multilingual Architecture (`KA` / `EN` / `RU` / `AR`):** Instant client-side language switching with full **RTL (Right-to-Left)** layout support for Arabic and localized typography (`Noto Sans Georgian`, `Cormorant Garamond`, `Plus Jakarta Sans`, `Tajawal`).
-- **Interactive Inquiry & Booking System:** Dynamic booking form with one-click destination presets, conditional flight route/passenger fields for private aviation requests, and direct dispatch via **WhatsApp** or **Email**.
-- **Responsive Editorial Design:** Built with a refined emerald and gold visual palette, smooth scroll progress indicator, mobile drawer navigation, and zero external framework dependencies.
-- **Two Roots Ecosystem Integration:** Connected with sister initiatives including **Chargali Legacy** and **Two Roots Natakhtari**.
+<p>
+  <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Chargali_Legacy-c9a66b?style=for-the-badge" alt="Chargali Legacy">
+  </a>
+  <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Two_Roots_Natakhtari-11302d?style=for-the-badge" alt="Two Roots Natakhtari">
+  </a>
+  <a href="https://chargalilegacy.github.io/chargali-select/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Chargali_Select-0a1f1d?style=for-the-badge" alt="Chargali Select">
+  </a>
+</p>
 
 ---
 
-## Project Structure
+## Sections & Features
 
-```text
-Two-Roots-Travel-Georgia/
-├── index.html                                      # Main multilingual single-page application
-├── README.md                                       # Project documentation
-├── Screenshot_20261130_091925_ChatGPT.jpg          # Two Roots brand emblem
-├── Screenshot_20261209_000414_ChatGPT.jpg          # Hero & Private Aviation showcase banner
-├── Screenshot_20261201_192622_Gallery.jpg          # Chargali & Vazha-Pshavela tour visual
-├── Screenshot_20261106_164300_ChatGPT.jpg          # Kazbegi & Highland vistas visual
-├── Screenshot_20261204_224628_Facebook.jpg         # Custom multi-day Georgia routes visual
-├── Screenshot_20261209_000150_ChatGPT.jpg          # VIP ground transfers & coordination visual
-└── file_*.png                                      # Curated destination, activity, and service assets
+* **Georgia Routes & Activities (`#tours`)** — Routes and signature activities (Chargali & Vazha-Pshavela, Kazbegi, Traditional Supra, Horseback Riding, River Rafting, Custom Routes) with preset selection into the booking form.
+* **Middle East & Exotic Africa (`#outbound`)** — Destinations including Kenya, Uganda, Tanzania, Egypt, Dubai, and Jordan, with fallback image handling for Uganda and Jordan cards.
+* **Private Aviation (`#charter`)** — Charter coordination, ground transfers, multi-stop itineraries, and conditional flight fields (`Flight Route` and `Passengers`) in the booking form.
+* **News Window (`#news`)** — Add and delete announcements stored in browser `localStorage` across all four languages.
+* **Booking & Direct Contact (`#booking`, `#contact`)** — Inquiry form sending pre-filled messages to WhatsApp (`+995 599 42 67 82`) or Email (`tworoots.travel.georgia@gmail.com`).
+* **Ecosystem Links** — Quick links to **Chargali Legacy**, **Two Roots Natakhtari**, and **Chargali Select**.
+
+---
+
+## Contact
+
+* **WhatsApp / Phone:** `+995 599 42 67 82`
+* **Email:** `tworoots.travel.georgia@gmail.com`
+
+**TWO ROOTS TRAVEL GEORGIA** · +995 599 42 67 82 · tworoots.travel.georgia@gmail.com
