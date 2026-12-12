@@ -23,6 +23,9 @@ Inbound journeys across Georgia, international itineraries across the Middle Eas
   <a href="https://chargalilegacy.github.io/chargali-select/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Chargali_Select-0a1f1d?style=for-the-badge" alt="Chargali Select">
   </a>
+  <a href="https://greattimestravel.co.ke/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Great_Times_Tours_%26_Travel-c9a66b?style=for-the-badge" alt="Great Times Tours & Travel">
+  </a>
 </p>
 
 ---
@@ -34,7 +37,7 @@ Inbound journeys across Georgia, international itineraries across the Middle Eas
 * **Private Aviation (`#charter`)** — Charter coordination, ground transfers, multi-stop itineraries, and conditional flight fields (`Flight Route` and `Passengers`) in the booking form.
 * **News Window (`#news`)** — Add and delete announcements stored in browser `localStorage` across all four languages.
 * **Booking & Direct Contact (`#booking`, `#contact`)** — Inquiry form sending pre-filled messages to WhatsApp (`+995 599 42 67 82`) or Email (`tworoots.travel.georgia@gmail.com`).
-* **Ecosystem Links** — Quick links to **Chargali Legacy**, **Two Roots Natakhtari**, and **Chargali Select**.
+* **Ecosystem Links** — Quick links to **Chargali Legacy**, **Two Roots Natakhtari**, **Chargali Select**, and East Africa partner **Great Times Tours & Travel** (`https://greattimestravel.co.ke/`).
 
 ---
 
