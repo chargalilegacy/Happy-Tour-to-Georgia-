@@ -1145,6 +1145,78 @@ section {
   color: var(--muted);
 }
 
+/* News Section */
+.news-section {
+  background: var(--ivory);
+}
+
+.news-box {
+  max-width: 880px;
+  margin: 0 auto;
+  background: var(--surface);
+  padding: 32px 28px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  border: 1px solid var(--border);
+}
+
+.news-form-grid {
+  display: grid;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.news-list-wrap {
+  display: grid;
+  gap: 12px;
+}
+
+.news-card {
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  background: var(--ivory);
+  border: 1px solid var(--border);
+  border-inline-start: 4px solid var(--gold-500);
+}
+
+.news-card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.news-card h3 {
+  font-size: 21px;
+  color: var(--emerald-900);
+  margin-bottom: 6px;
+}
+
+.news-card p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.news-del-btn {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--emerald-900);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.news-del-btn:hover {
+  background: var(--emerald-900);
+  color: #ffffff;
+}
+
 .booking {
   background: var(--sand);
 }
@@ -1485,7 +1557,8 @@ footer strong {
     grid-template-columns: 1fr;
   }
 
-  .booking-form {
+  .booking-form,
+  .news-box {
     padding: 26px 20px;
   }
 
@@ -1515,6 +1588,7 @@ footer strong {
     <a href="#tours" data-i18n="nav_tours">საქართველო</a>
     <a href="#outbound" data-i18n="nav_outbound">საერთაშორისო</a>
     <a href="#charter" data-i18n="nav_charter">კერძო ავიაცია</a>
+    <a href="#news" data-i18n="nav_news">სიახლეები</a>
     <a href="#about" data-i18n="nav_about">ჩვენ შესახებ</a>
     <a href="#contact" data-i18n="nav_contact">კონტაქტი</a>
   </nav>
@@ -1788,7 +1862,7 @@ footer strong {
       <article class="destination-card">
         <div class="destination-media">
           <span class="region-tag" data-i18n="reg_ea">აღმოსავლეთ აფრიკა</span>
-          <img src="file_00000000311482119bb9a60fa70fd6ab.png" alt="Uganda">
+          <img src="file_00000000311482119bb9a60fa70fd6ab.png" alt="Uganda" onerror="this.onerror=null;this.src='file_0000000077b482118434acc202ad1e5d.png';">
         </div>
         <div class="destination-body">
           <div>
@@ -1844,7 +1918,7 @@ footer strong {
       <article class="destination-card">
         <div class="destination-media">
           <span class="region-tag" data-i18n="reg_me">ახლო აღმოსავლეთი</span>
-          <img src="file_00000000a33c8211894fcb81bf6c32e8.png" alt="Jordan">
+          <img src="file_00000000a33c8211894fcb81bf6c32e8.png" alt="Jordan" onerror="this.onerror=null;this.src='file_00000000e4b482119c3bd53e837c4a6c.png';">
         </div>
         <div class="destination-body">
           <div>
@@ -1981,6 +2055,32 @@ footer strong {
     </div>
   </section>
 
+  <!-- NEWS WINDOW -->
+  <section class="news-section" id="news">
+    <div class="section-heading">
+      <small data-i18n="nw_small">სიახლეები</small>
+      <h2 data-i18n="nw_h2">სიახლეების ფანჯარა</h2>
+      <p data-i18n="nw_p">დაამატეთ ახალი განცხადება ან მარშრუტის განახლება.</p>
+    </div>
+
+    <div class="news-box">
+      <form class="news-form-grid" id="newsForm" onsubmit="return false;">
+        <div class="form-group">
+          <label for="newsTitleInput" data-i18n="nw_lbl_t">სათაური</label>
+          <input type="text" id="newsTitleInput" data-ph="nw_ph_t" placeholder="სათაური...">
+        </div>
+        <div class="form-group">
+          <label for="newsBodyInput" data-i18n="nw_lbl_b">ტექსტი</label>
+          <textarea id="newsBodyInput" data-ph="nw_ph_b" placeholder="ტექსტი..."></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="button" id="newsSubmitBtn" data-i18n="nw_btn">დამატება +</button>
+        </div>
+      </form>
+      <div class="news-list-wrap" id="newsList"></div>
+    </div>
+  </section>
+
   <section class="booking" id="booking">
     <div class="section-heading">
       <small data-i18n="bk_small">მოთხოვნა და დაჯავშნა</small>
@@ -2083,6 +2183,7 @@ footer strong {
       <div class="ecosystem-links">
         <a href="https://chargali-legacy.blogspot.com/?m=1" target="_blank" rel="noopener">Chargali Legacy</a>
         <a href="https://two-roots-mtskheta.github.io/two-roots-natakhtari-intl/" target="_blank" rel="noopener">Two Roots Natakhtari</a>
+        <a href="https://chargalilegacy.github.io/chargali-select/" target="_blank" rel="noopener">Chargali Select</a>
       </div>
     </div>
   </section>
@@ -2172,7 +2273,7 @@ footer strong {
       brand_eco: "ერთი ეკოსისტემა",
       partner_small: "პარტნიორი", partner_strong: "ნატახტარი",
       nav_home: "მთავარი", nav_tours: "საქართველო", nav_outbound: "საერთაშორისო",
-      nav_charter: "კერძო ავიაცია", nav_about: "ჩვენ შესახებ", nav_contact: "კონტაქტი",
+      nav_charter: "კერძო ავიაცია", nav_news: "სიახლეები", nav_about: "ჩვენ შესახებ", nav_contact: "კონტაქტი",
       hero_eyebrow: "ერთი ბრენდი · სამი მიმართულება",
       hero_h1_main: "Two Roots Travel Georgia",
       hero_h1_sub: "შემომყვანი, გამყვანი ტურიზმი და კერძო ავიაცია",
@@ -2232,6 +2333,9 @@ footer strong {
       av1_h3: "ინდივიდუალური დაგეგმვა", av1_p: "თითოეული მოგზაურობა იგეგმება სტუმრის ტემპის, ინტერესებისა და ჯგუფის საჭიროებების მიხედვით",
       av2_h3: "სანდო ქსელი", av2_p: "ვმუშაობთ გამოცდილ ადგილობრივ მასპინძლებთან, მძღოლებთან და პარტნიორებთან.",
       av3_h3: "პირდაპირი კომუნიკაცია", av3_p: "სწრაფი და გასაგები კონტაქტი WhatsApp-ით და ელფოსტით ზედმეტი შუამავლების გარეშე.",
+      nw_small: "სიახლეები", nw_h2: "სიახლეების ფანჯარა", nw_p: "დაამატეთ ახალი განცხადება ან მარშრუტის განახლება.",
+      nw_lbl_t: "სათაური", nw_ph_t: "სათაური...", nw_lbl_b: "ტექსტი", nw_ph_b: "ტექსტი...",
+      nw_btn: "დამატება +", nw_del: "წაშლა",
       bk_small: "მოთხოვნა და დაჯავშნა", bk_h2: "დაგეგმე მოგზაურობა", bk_p: "შეავსეთ ფორმა და გამოგზავნეთ მოთხოვნა WhatsApp-ით ან ელფოსტით.",
       f_name_lbl: "სახელი და გვარი", f_name_ph: "თქვენი სახელი",
       f_contact_lbl: "ტელეფონი ან ელფოსტა", f_contact_ph: "+995 ... ან name@example.com",
@@ -2253,7 +2357,7 @@ footer strong {
       brand_eco: "ONE ECOSYSTEM",
       partner_small: "PARTNER", partner_strong: "NATAKHTARI",
       nav_home: "Home", nav_tours: "Georgia", nav_outbound: "International",
-      nav_charter: "Private Aviation", nav_about: "About", nav_contact: "Contact",
+      nav_charter: "Private Aviation", nav_news: "News", nav_about: "About", nav_contact: "Contact",
       hero_eyebrow: "One Brand · Three Directions",
       hero_h1_main: "Two Roots Travel Georgia",
       hero_h1_sub: "Inbound, Outbound & Private Aviation",
@@ -2313,6 +2417,9 @@ footer strong {
       av1_h3: "Personal Planning", av1_p: "Every trip is planned around guest pace, interests, and group needs",
       av2_h3: "Trusted Network", av2_p: "Working with experienced local hosts, drivers, and partners.",
       av3_h3: "Direct Communication", av3_p: "Fast, clear replies via WhatsApp and email.",
+      nw_small: "NEWS", nw_h2: "News Window", nw_p: "Add a new announcement or route update.",
+      nw_lbl_t: "Title", nw_ph_t: "Title...", nw_lbl_b: "Details", nw_ph_b: "Details...",
+      nw_btn: "Add +", nw_del: "Delete",
       bk_small: "INQUIRY & BOOKING", bk_h2: "Plan Your Journey", bk_p: "Fill out the form and send via WhatsApp or email.",
       f_name_lbl: "Full Name", f_name_ph: "Your name",
       f_contact_lbl: "Phone or Email", f_contact_ph: "+995 ... or name@example.com",
@@ -2334,7 +2441,7 @@ footer strong {
       brand_eco: "ЕДИНАЯ ЭКОСИСТЕМА",
       partner_small: "ПАРТНЁР", partner_strong: "НАТАХТАРИ",
       nav_home: "Главная", nav_tours: "Грузия", nav_outbound: "Международные",
-      nav_charter: "Частная авиация", nav_about: "О нас", nav_contact: "Контакты",
+      nav_charter: "Частная авиация", nav_news: "Новости", nav_about: "О нас", nav_contact: "Контакты",
       hero_eyebrow: "Один бренд · Три направления",
       hero_h1_main: "Two Roots Travel Georgia",
       hero_h1_sub: "Въездной, выездной туризм и частная авиация",
@@ -2394,6 +2501,9 @@ footer strong {
       av1_h3: "Индивидуальное планирование", av1_p: "Каждая поездка планируется с учётом темпа гостя, интересов и потребностей группы",
       av2_h3: "Надёжная сеть", av2_p: "Работаем с проверенными принимающими сторонами, водителями и партнёрами.",
       av3_h3: "Прямая связь", av3_p: "Быстрые и понятные ответы через WhatsApp и электронную почту.",
+      nw_small: "НОВОСТИ", nw_h2: "Окно новостей", nw_p: "Добавьте новое объявление или обновление маршрута.",
+      nw_lbl_t: "Заголовок", nw_ph_t: "Заголовок...", nw_lbl_b: "Текст", nw_ph_b: "Текст...",
+      nw_btn: "Добавить +", nw_del: "Удалить",
       bk_small: "ЗАЯВКА И БРОНИРОВАНИЕ", bk_h2: "Запланируйте поездку", bk_p: "Заполните форму и отправьте через WhatsApp или email.",
       f_name_lbl: "Имя и фамилия", f_name_ph: "Ваше имя",
       f_contact_lbl: "Телефон или email", f_contact_ph: "+995 ... или name@example.com",
@@ -2415,7 +2525,7 @@ footer strong {
       brand_eco: "منظومة واحدة",
       partner_small: "شريك", partner_strong: "ناتاختاري",
       nav_home: "الرئيسية", nav_tours: "جورجيا", nav_outbound: "رحلات دولية",
-      nav_charter: "الطيران الخاص", nav_about: "من نحن", nav_contact: "تواصل معنا",
+      nav_charter: "الطيران الخاص", nav_news: "الأخبار", nav_about: "من نحن", nav_contact: "تواصل معنا",
       hero_eyebrow: "علامة واحدة · ثلاثة مسارات",
       hero_h1_main: "Two Roots Travel Georgia",
       hero_h1_sub: "السياحة الداخلية والخارجية والطيران الخاص",
@@ -2475,6 +2585,9 @@ footer strong {
       av1_h3: "تخطيط فردي", av1_p: "يُخطط لكل رحلة وفق وتيرة الضيف واهتماماته واحتياجات المجموعة",
       av2_h3: "شبكة موثوقة", av2_p: "نعمل مع مضيفين وسائقين وشركاء محليين ذوي خبرة.",
       av3_h3: "تواصل مباشر", av3_p: "ردود سريعة وواضحة عبر واتساب والبريد الإلكتروني.",
+      nw_small: "الأخبار", nw_h2: "نافذة الأخبار", nw_p: "أضف إعلاناً جديداً أو تحديثاً للمسار.",
+      nw_lbl_t: "العنوان", nw_ph_t: "العنوان...", nw_lbl_b: "التفاصيل", nw_ph_b: "التفاصيل...",
+      nw_btn: "إضافة +", nw_del: "حذف",
       bk_small: "الاستفسار والحجز", bk_h2: "خطط لرحلتك", bk_p: "املأ النموذج وأرسله عبر واتساب أو البريد الإلكتروني.",
       f_name_lbl: "الاسم الكامل", f_name_ph: "اسمك",
       f_contact_lbl: "الهاتف أو البريد الإلكتروني", f_contact_ph: "+995 ... أو name@example.com",
@@ -2492,6 +2605,90 @@ footer strong {
       fb_em: "جارٍ فتح البريد الإلكتروني... (tworoots.travel.georgia@gmail.com)"
     }
   };
+
+  const NEWS_STORAGE_KEY = "twoRootsTravelNews_v2";
+
+  function loadNews() {
+    try {
+      const raw = localStorage.getItem(NEWS_STORAGE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed)) return parsed;
+      }
+    } catch (e) {}
+    return [];
+  }
+
+  function saveNews(items) {
+    try {
+      localStorage.setItem(NEWS_STORAGE_KEY, JSON.stringify(items));
+    } catch (e) {}
+  }
+
+  function renderNews() {
+    const strings = UI_STRINGS[currentLang] || UI_STRINGS.ka;
+    const listEl = document.getElementById("newsList");
+    if (!listEl) return;
+    const items = loadNews();
+    listEl.innerHTML = "";
+    items.forEach(item => {
+      const card = document.createElement("article");
+      card.className = "news-card";
+
+      const meta = document.createElement("div");
+      meta.className = "news-card-meta";
+
+      const dateSpan = document.createElement("span");
+      dateSpan.textContent = item.date || "";
+
+      const delBtn = document.createElement("button");
+      delBtn.type = "button";
+      delBtn.className = "news-del-btn";
+      delBtn.textContent = strings.nw_del;
+      delBtn.addEventListener("click", () => {
+        const next = loadNews().filter(n => n.id !== item.id);
+        saveNews(next);
+        renderNews();
+      });
+
+      meta.appendChild(dateSpan);
+      meta.appendChild(delBtn);
+
+      const h3 = document.createElement("h3");
+      h3.textContent = item.title;
+
+      const p = document.createElement("p");
+      p.textContent = item.body;
+
+      card.appendChild(meta);
+      card.appendChild(h3);
+      card.appendChild(p);
+      listEl.appendChild(card);
+    });
+  }
+
+  const newsForm = document.getElementById("newsForm");
+  if (newsForm) {
+    newsForm.addEventListener("submit", () => {
+      const titleInput = document.getElementById("newsTitleInput");
+      const bodyInput = document.getElementById("newsBodyInput");
+      const title = (titleInput?.value || "").trim();
+      const body = (bodyInput?.value || "").trim();
+      if (!title || !body) return;
+
+      const items = loadNews();
+      items.unshift({
+        id: "nw-" + Date.now(),
+        title,
+        body,
+        date: new Date().toISOString().slice(0, 10)
+      });
+      saveNews(items);
+      titleInput.value = "";
+      bodyInput.value = "";
+      renderNews();
+    });
+  }
 
   let currentLang = "ka";
 
@@ -2514,6 +2711,8 @@ footer strong {
       const key = el.getAttribute("data-ph");
       if (strings[key] !== undefined) el.placeholder = strings[key];
     });
+
+    renderNews();
   }
 
   document.querySelectorAll(".lang-btn").forEach(btn => {
